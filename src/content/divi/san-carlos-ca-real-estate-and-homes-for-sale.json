@@ -1,0 +1,572 @@
+{
+ "slug": "san-carlos-ca-real-estate-and-homes-for-sale",
+ "title": "San Carlos CA Real Estate & Homes for Sale",
+ "wpId": 12866,
+ "modified": "2026-07-08T13:45:08",
+ "sections": [
+  {
+   "rows": [
+    {
+     "cols": [
+      {
+       "w": "1/2",
+       "items": [
+        {
+         "t": "text",
+         "html": "<h3 style=\"text-align: left;\"><span class=\"blue\">About</span></h3>",
+         "look": {
+          "h2": {
+           "f": "label",
+           "tt": "uppercase",
+           "s": 36
+          },
+          "h3": {
+           "ta": "left"
+          }
+         }
+        },
+        {
+         "t": "divider"
+        },
+        {
+         "t": "text",
+         "html": "<h2>Real Estate in San Carlos CA is very Competitive</h2>",
+         "look": {
+          "m": {
+           "pad": {
+            "b": 1
+           }
+          },
+          "b": {
+           "f": "heading",
+           "w": "400",
+           "c": "wp-gray",
+           "s": 35,
+           "ps": 35
+          },
+          "h2": {
+           "f": "heading",
+           "s": 35
+          }
+         }
+        },
+        {
+         "t": "text",
+         "html": "<p>San Carlos is a popular residential area on the Peninsula with homes priced in the mid-range. The community is highly desirable due to its well-performing school system, and is more affordable than neighboring areas such as Palo Alto and Menlo Park.</p>\n<p>The size and quality of homes can vary depending on the neighborhood and price range. In 2022, the value of homes ranged from $850,000 for a small condominium to $5,650,000 for a large detached home. The average sale price and medium price are both around $2,500,000, with the average home size being approximately 1,850 square feet.</p>",
+         "look": {
+          "b": {
+           "c": "wp-link",
+           "s": 16
+          },
+          "h4": {
+           "w": "700",
+           "s": 16
+          }
+         }
+        }
+       ],
+       "pct": 47.21
+      },
+      {
+       "w": "1/2",
+       "items": [
+        {
+         "t": "image",
+         "src": "https://sancarloslife.com/wp-content/uploads/2023/08/howard-park-san-carlos-ca-v.webp",
+         "alt": "",
+         "href": ""
+        }
+       ],
+       "pct": 47.21
+      }
+     ],
+     "rw": 80.01,
+     "mw": 1280,
+     "pad": [
+      27,
+      0,
+      27,
+      0
+     ]
+    }
+   ],
+   "look": {
+    "pad": {
+     "b": 1
+    }
+   },
+   "pad": [
+    55,
+    1
+   ]
+  },
+  {
+   "rows": [
+    {
+     "cols": [
+      {
+       "w": "4/4",
+       "items": [
+        {
+         "t": "text",
+         "html": "<h3 style=\"text-align: center;\"><span class=\"blue\">SELL</span> YOUR HOME</h3>",
+         "look": {
+          "m": {
+           "mt": -1
+          }
+         }
+        }
+       ],
+       "pct": 100.0
+      }
+     ],
+     "look": {
+      "pad": {
+       "t": 114,
+       "b": 3
+      }
+     },
+     "rw": 80.01,
+     "mw": 1280,
+     "pad": [
+      114,
+      0,
+      3,
+      0
+     ]
+    },
+    {
+     "cols": [
+      {
+       "w": "1/2",
+       "items": [
+        {
+         "t": "image",
+         "src": "https://sancarloslife.com/wp-content/uploads/2022/11/mark-martinho-and-viv-kelvin-of-vabrato-real-estate-services-c.jpg",
+         "alt": "",
+         "href": ""
+        }
+       ],
+       "pct": 47.21
+      },
+      {
+       "w": "1/2",
+       "items": [
+        {
+         "t": "text",
+         "html": "<h2>Get top dollar for it</h2>",
+         "look": {
+          "m": {
+           "pad": {
+            "b": 1
+           }
+          },
+          "b": {
+           "f": "heading",
+           "w": "400",
+           "c": "wp-gray",
+           "s": 35,
+           "ps": 35
+          },
+          "h2": {
+           "f": "heading",
+           "s": 35
+          }
+         }
+        },
+        {
+         "t": "text",
+         "html": "<p><span>Viv and Mark are not only the hosts of San Carlos Life, but they are also the brokers and owners of Vabrato – a local boutique firm serving San Carlos CA real estate. But wait there’s more, Viv is an interior designer and Mark is a General Contractor. </span></p>\n<p><span>They can show you how your San Carlos home could be upgraded so you can net more money when selling it and they can even do the upgrades for you.</span></p>",
+         "look": {
+          "b": {
+           "s": 16
+          }
+         }
+        },
+        {
+         "t": "button",
+         "text": "Sell My Home",
+         "href": "https://sancarloslife.com/sell-my-house/"
+        }
+       ],
+       "pct": 47.21
+      }
+     ],
+     "rw": 80.01,
+     "mw": 1280,
+     "pad": [
+      27,
+      0,
+      27,
+      0
+     ]
+    }
+   ],
+   "look": {
+    "pad": {
+     "t": 4
+    }
+   },
+   "pad": [
+    4,
+    0
+   ]
+  },
+  {
+   "rows": [
+    {
+     "cols": [
+      {
+       "w": "4/4",
+       "items": [
+        {
+         "t": "text",
+         "html": "<h3 style=\"text-align: center;\"><span class=\"blue\">BUY</span> A HOME</h3>",
+         "look": {
+          "m": {
+           "mt": -1
+          }
+         }
+        }
+       ],
+       "pct": 100.0
+      }
+     ],
+     "look": {
+      "pad": {
+       "t": 114,
+       "b": 3
+      }
+     },
+     "rw": 80.01,
+     "mw": 1280,
+     "pad": [
+      114,
+      0,
+      3,
+      0
+     ]
+    },
+    {
+     "cols": [
+      {
+       "w": "1/2",
+       "items": [
+        {
+         "t": "text",
+         "html": "<h2><span>Make your dream house a reality</span></h2>",
+         "look": {
+          "m": {
+           "pad": {
+            "b": 1
+           }
+          },
+          "b": {
+           "f": "heading",
+           "w": "400",
+           "c": "wp-gray",
+           "s": 35,
+           "ps": 35
+          },
+          "h2": {
+           "f": "heading",
+           "s": 35
+          }
+         }
+        },
+        {
+         "t": "text",
+         "html": "<p><span>Homes for sale in San Carlos CA are very unique; there is a great deal of variation in architecture, topography, age, views and prices.  </span></p>\n<p><span>If you’re looking to buy a home in the City of Good Living, then allow Mark and Viv to be your tour guides through this amazing town.  If you need help with financing, Mark and Viv can refer you to one of their trusted mortgage brokers to help you make that dream house a reality.</span></p>",
+         "look": {
+          "b": {
+           "s": 16
+          }
+         }
+        },
+        {
+         "t": "button",
+         "text": "Homes for Sale",
+         "href": "https://sancarloslife.com/homes-for-sale-in-san-carlos-ca/"
+        },
+        {
+         "t": "button",
+         "text": "Open Houses",
+         "href": "https://sancarloslife.com/open-houses-in-san-carlos-ca/"
+        }
+       ],
+       "pct": 47.21
+      },
+      {
+       "w": "1/2",
+       "items": [],
+       "pct": 47.21
+      }
+     ],
+     "rw": 80.01,
+     "mw": 1280,
+     "pad": [
+      27,
+      0,
+      27,
+      0
+     ]
+    }
+   ],
+   "look": {
+    "pad": {
+     "t": 4
+    }
+   },
+   "pad": [
+    4,
+    0
+   ]
+  },
+  {
+   "rows": [
+    {
+     "cols": [
+      {
+       "w": "4/4",
+       "items": [
+        {
+         "t": "text",
+         "html": "<h3 style=\"text-align: center;\"><span class=\"blue\">MARKET</span> UPDATES</h3>",
+         "look": {
+          "m": {
+           "mt": -1
+          }
+         }
+        }
+       ],
+       "pct": 100.0
+      }
+     ],
+     "look": {
+      "pad": {
+       "t": 114,
+       "b": 3
+      }
+     },
+     "rw": 80.01,
+     "mw": 1280,
+     "pad": [
+      114,
+      0,
+      3,
+      0
+     ]
+    }
+   ],
+   "look": {
+    "pad": {
+     "t": 4
+    }
+   },
+   "pad": [
+    4,
+    0
+   ]
+  },
+  {
+   "rows": [
+    {
+     "cols": [
+      {
+       "w": "1/2",
+       "items": [
+        {
+         "t": "image",
+         "src": "https://sancarloslife.com/wp-content/uploads/2022/11/Market-Updates-Photo-Bayview2.jpg",
+         "alt": "san carlos real estate market trends",
+         "href": ""
+        }
+       ],
+       "pct": 47.21
+      },
+      {
+       "w": "1/2",
+       "items": [
+        {
+         "t": "text",
+         "html": "<h2><span>What’s going on in real estate?</span></h2>",
+         "look": {
+          "m": {
+           "pad": {
+            "b": 1
+           }
+          },
+          "b": {
+           "f": "heading",
+           "w": "400",
+           "c": "wp-gray",
+           "s": 35,
+           "ps": 35
+          },
+          "h2": {
+           "f": "heading",
+           "s": 35
+          }
+         }
+        },
+        {
+         "t": "text",
+         "html": "<p>This is the place to find out! Whether it’s what homes are selling for in different neighborhoods or how much inventory is there to select from? All your market trends are available here.</p>",
+         "look": {
+          "b": {
+           "s": 16
+          }
+         }
+        },
+        {
+         "t": "button",
+         "text": "Market Updates",
+         "href": "https://sancarloslife.com/san-carlos-ca-real-estate-market-trends/"
+        }
+       ],
+       "pct": 47.21
+      }
+     ],
+     "rw": 80.01,
+     "mw": 1280,
+     "pad": [
+      27,
+      0,
+      27,
+      0
+     ]
+    }
+   ],
+   "look": {
+    "pad": {
+     "t": 4
+    }
+   },
+   "pad": [
+    4,
+    55
+   ]
+  },
+  {
+   "rows": [
+    {
+     "cols": [
+      {
+       "w": "4/4",
+       "items": [
+        {
+         "t": "faq",
+         "label": "REAL ESTATE <span class=\"navy\">QUESTIONS</span>",
+         "items": [
+          {
+           "q": "Is San Carlos a competitive real estate market?",
+           "html": "<p>Most of the time, yes — but it depends on what and where. A well-priced, well-prepared home in a sought-after part of town can draw multiple offers in a weekend. A dated home in a busier corridor can sit longer. Price point, condition, school assignment, and current inventory all move the needle.</p>"
+          },
+          {
+           "q": "Why do buyers choose San Carlos?",
+           "html": "<p>The short version: schools, downtown, and location. The longer version is that Caltrain, 101, and 280 are all close, the parks system is unusually good for a city this size, and you can choose between flat downtown-adjacent streets, hillside view homes, and condo and townhome options without leaving the city.</p>"
+          },
+          {
+           "q": "What kinds of homes are available?",
+           "html": "<p>Single-family homes dominate, but you'll also find condos and townhomes (more common closer to El Camino and downtown), hillside view homes on the west side, and a mix of original 1950s ranchers, fully remodeled properties, and newer builds. Lot sizes, layouts, and condition swing widely from one neighborhood to the next.</p>"
+          },
+          {
+           "q": "How much do homes cost in San Carlos?",
+           "html": "<p>Prices change with the market and vary a lot by neighborhood, condition, and view. Rather than quote a number that may be out of date by the time you read this, check our <a href=\"/real-estate-market-trends/\">San Carlos market trends page</a> for current medians and recent sales, then ask Mark or Viv for a property-specific take.</p>"
+          },
+          {
+           "q": "What should sellers know before listing?",
+           "html": "<p>Buyers here compare homes carefully. Before you list, get clear on pricing, decide what level of prep work makes sense (paint, light repairs, staging, or more), and have your inspections and disclosures lined up. First impressions matter — photos and the first weekend on market do a lot of the work.</p>"
+          },
+          {
+           "q": "What should buyers review before making an offer?",
+           "html": "<p>Disclosures, inspections, recent comparable sales, school assignment for that exact address, commute timing, and the home's own condition and any deferred maintenance. A local agent can flag things that don't show up in online listings, like a busy cut-through street or an upcoming HOA assessment.</p>"
+          },
+          {
+           "q": "Who can help me buy or sell here?",
+           "html": "<p>Mark Martinho and Vivienne Kelvin at Vabrato Real Estate are the team behind San Carlos Life. They handle pricing, prep, disclosures, offers, and timing for buyers and sellers across every San Carlos neighborhood. You can reach them through the contact page on this site or directly through Vabrato.</p>"
+          }
+         ]
+        }
+       ],
+       "pct": 100.0
+      }
+     ],
+     "rw": 80.01,
+     "mw": 1280,
+     "pad": [
+      27,
+      0,
+      27,
+      0
+     ]
+    }
+   ],
+   "pad": [
+    55,
+    55
+   ]
+  },
+  {
+   "rows": [
+    {
+     "cols": [
+      {
+       "w": "4/4",
+       "items": [
+        {
+         "t": "heading",
+         "level": 3,
+         "text": "Real Estate Blog",
+         "look": {
+          "h1": {
+           "ta": "center"
+          },
+          "h2": {
+           "ta": "center"
+          },
+          "h3": {
+           "ta": "center"
+          },
+          "h4": {
+           "ta": "center"
+          },
+          "h5": {
+           "ta": "center"
+          },
+          "h6": {
+           "ta": "center"
+          }
+         }
+        },
+        {
+         "t": "posts",
+         "layout": "grid",
+         "count": 6,
+         "category": "real-estate-blogs",
+         "meta": true,
+         "excerpt": true
+        }
+       ],
+       "pct": 100.0
+      }
+     ],
+     "rw": 80.01,
+     "mw": 1280,
+     "pad": [
+      27,
+      0,
+      27,
+      0
+     ]
+    }
+   ],
+   "pad": [
+    55,
+    55
+   ]
+  }
+ ],
+ "bare": true,
+ "banner": "https://sancarloslife.com/wp-content/uploads/san-carlos-ca-bay-area.png"
+}

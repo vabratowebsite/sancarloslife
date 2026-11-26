@@ -7,6 +7,8 @@ import { getPageSeo } from "@/lib/queries/pages";
 import { getSettings } from "@/lib/queries/settings";
 import { buildMetadata } from "@/lib/seo";
 import { editablePage, EditMarker, T, tx } from "@/lib/pageEdits";
+import { DiviPage } from "@/components/divi/DiviPage";
+import { diviLayout } from "@/lib/divi/layouts";
 
 const SLUG = "videos-of-san-carlos-ca";
 
@@ -21,6 +23,9 @@ export async function generateMetadata(): Promise<Metadata> {
 }
 
 export default async function VideosPage() {
+  // The live site's layout (src/content/divi); the code below is the earlier version (see the reminder list).
+  const layout = diviLayout("videos-of-san-carlos-ca");
+  if (layout) return <DiviPage layout={layout} />;
   await editablePage(SLUG, `/${SLUG}/`);
   const settings = await getSettings();
   const youtube = settings.social.find((s) => s.platform === "youtube")?.url;

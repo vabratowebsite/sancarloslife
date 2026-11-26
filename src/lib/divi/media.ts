@@ -16,8 +16,13 @@ const storageReady = Boolean(process.env.S3_BUCKET && process.env.S3_ACCESS_KEY_
 export function wpImage(src: string | undefined | null): string {
   if (!src) return "";
   if (!src.includes("/wp-content/uploads/")) return src;
-  const base = decodeURIComponent(src.split("?")[0].split("/").pop() ?? "");
+  const clean = decodeURIComponent(src.split("?")[0]);
+  const base = clean.split("/").pop() ?? "";
+  const rel = clean.split("/wp-content/uploads/")[1] ?? "";
   const hit = INDEX[base];
+  // The index is keyed by file name, and WordPress reuses names across months
+  // (2022/08/x.jpg and 2022/11/x.jpg are different photos): only trust a hit for the same month.
+  if (hit && rel && /^\d{4}\/\d{2}\//.test(rel) && hit.wp !== rel) return src;
   if (hit?.file && storageReady) return `/api/media/file/${encodeURIComponent(hit.file)}`;
   return hit ? WP_UPLOADS + hit.wp : src;
 }

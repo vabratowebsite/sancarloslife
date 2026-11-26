@@ -1,0 +1,264 @@
+{
+ "slug": "the-neighborhood",
+ "title": "The Neighborhoods",
+ "wpId": 774,
+ "modified": "2026-07-08T13:44:19",
+ "sections": [
+  {
+   "rows": [
+    {
+     "cols": [
+      {
+       "w": "1/3",
+       "items": [
+        {
+         "t": "cta",
+         "title": "",
+         "html": "<p style=\"text-align: center;\">ALDER MANOR</p>",
+         "button": {
+          "text": "Browse Neighborhood",
+          "href": "https://sancarloslife.com/alder-manor/"
+         },
+         "bg": "https://sancarloslife.com/wp-content/uploads/2022/08/alder-manor-in-san-carlos-ca-photo-by-vabrato-real-estate-services.jpg",
+         "look": {
+          "t": {
+           "ta": "left",
+           "f": "heading",
+           "c": "white",
+           "s": 35
+          },
+          "m": {
+           "pad": {
+            "t": 140,
+            "b": 0
+           },
+           "sh": 1
+          },
+          "h2": {
+           "f": "heading",
+           "c": "white",
+           "s": 35,
+           "ta": "left"
+          }
+         }
+        }
+       ],
+       "pct": 29.699
+      },
+      {
+       "w": "1/3",
+       "items": [
+        {
+         "t": "cta",
+         "title": "",
+         "html": "<p style=\"text-align: center;\">BEVERLEY TERRACE</p>",
+         "button": {
+          "text": "Browse Neighborhood",
+          "href": "https://sancarloslife.com/beverly-terrace/"
+         },
+         "bg": "https://sancarloslife.com/wp-content/uploads/2022/08/beverley-terraces-in-san-carlos-ca-photo-by-vabrato-real-estate-services.jpg",
+         "look": {
+          "t": {
+           "ta": "left",
+           "f": "heading",
+           "c": "white",
+           "s": 35
+          },
+          "m": {
+           "sh": 1,
+           "pad": {
+            "t": 140,
+            "b": 0
+           }
+          },
+          "h2": {
+           "f": "heading",
+           "c": "white",
+           "s": 35,
+           "ta": "left"
+          }
+         }
+        }
+       ],
+       "pct": 29.699
+      },
+      {
+       "w": "1/3",
+       "items": [
+        {
+         "t": "cta",
+         "title": "",
+         "html": "<p style=\"text-align: center;\">CLEARFIELD PARK</p>",
+         "button": {
+          "text": "Browse Neighborhood",
+          "href": "https://sancarloslife.com/clearfield-park/"
+         },
+         "bg": "https://sancarloslife.com/wp-content/uploads/2022/08/clearfield-park-in-san-carlos-ca-photo-by-vabrato-real-estate-services.jpg",
+         "look": {
+          "t": {
+           "ta": "left",
+           "f": "heading",
+           "c": "white",
+           "s": 35
+          },
+          "m": {
+           "sh": 1,
+           "pad": {
+            "t": 140,
+            "b": 0
+           }
+          },
+          "h2": {
+           "f": "heading",
+           "c": "white",
+           "s": 35,
+           "ta": "left"
+          }
+         }
+        }
+       ],
+       "pct": 29.699
+      }
+     ],
+     "rw": 89.97,
+     "mw": 1280,
+     "pad": [
+      27,
+      0,
+      27,
+      0
+     ]
+    },
+    {
+     "cols": [
+      {
+       "w": "1/3",
+       "items": [
+        {
+         "t": "cta",
+         "title": "",
+         "html": "<p style=\"text-align: center;\">CORDES</p>",
+         "button": {
+          "text": "Browse Neighborhood",
+          "href": "https://sancarloslife.com/cordes/"
+         },
+         "bg": "https://sancarloslife.com/wp-content/uploads/2022/08/cordes-in-san-carlos-ca-photo-by-vabrato-real-estate-services.jpg",
+         "look": {
+          "t": {
+           "ta": "left",
+           "f": "heading",
+           "c": "white",
+           "s": 35
+          },
+          "m": {
+           "sh": 1,
+           "pad": {
+            "t": 140,
+            "b": 0
+           }
+          },
+          "h2": {
+           "f": "heading",
+           "c": "white",
+           "s": 35,
+           "ta": "left"
+          }
+         }
+        }
+       ],
+       "pct": 29.699
+      },
+      {
+       "w": "1/3",
+       "items": [
+        {
+         "t": "cta",
+         "title": "",
+         "html": "<p style=\"text-align: center;\">EL SERENO</p>",
+         "button": {
+          "text": "Browse Neighborhood",
+          "href": "https://sancarloslife.com/el-sereno/"
+         },
+         "bg": "https://sancarloslife.com/wp-content/uploads/2022/08/el-sereno-corte-in-san-carlos-ca-photo-by-vabrato-real-estate-services.jpg",
+         "look": {
+          "t": {
+           "ta": "left",
+           "f": "heading",
+           "c": "white",
+           "s": 35
+          },
+          "m": {
+           "sh": 1,
+           "pad": {
+            "t": 140,
+            "b": 0
+           }
+          },
+          "h2": {
+           "f": "heading",
+           "c": "white",
+           "s": 35,
+           "ta": "left"
+          }
+         }
+        }
+       ],
+       "pct": 29.699
+      },
+      {
+       "w": "1/3",
+       "items": [
+        {
+         "t": "cta",
+         "title": "",
+         "html": "<p style=\"text-align: center;\">HOWARD PARK</p>",
+         "button": {
+          "text": "Browse Neighborhood",
+          "href": "https://sancarloslife.com/howard-park/"
+         },
+         "bg": "https://sancarloslife.com/wp-content/uploads/2022/08/howard-park-san-carlos-ca-v.jpg",
+         "look": {
+          "t": {
+           "ta": "left",
+           "f": "heading",
+           "c": "white",
+           "s": 35
+          },
+          "m": {
+           "sh": 1,
+           "pad": {
+            "t": 140,
+            "b": 0
+           }
+          },
+          "h2": {
+           "f": "heading",
+           "c": "white",
+           "s": 35,
+           "ta": "left"
+          }
+         }
+        }
+       ],
+       "pct": 29.699
+      }
+     ],
+     "rw": 89.97,
+     "mw": 1280,
+     "pad": [
+      27,
+      0,
+      27,
+      0
+     ]
+    }
+   ],
+   "pad": [
+    55,
+    55
+   ]
+  }
+ ],
+ "bare": true,
+ "banner": "https://sancarloslife.com/wp-content/uploads/san-carlos-ca-bay-area.png"
+}

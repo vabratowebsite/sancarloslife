@@ -1,0 +1,196 @@
+{
+ "slug": "sell-my-house",
+ "title": "Sell My House",
+ "wpId": 3147,
+ "modified": "2026-07-08T13:44:32",
+ "sections": [
+  {
+   "rows": [
+    {
+     "cols": [
+      {
+       "w": "3/4",
+       "items": [
+        {
+         "t": "text",
+         "html": "<h2>HOW DO I SELL MY HOUSE?</h2>",
+         "look": {
+          "h2": {
+           "f": "label",
+           "tt": "uppercase",
+           "s": 36
+          }
+         }
+        },
+        {
+         "t": "text",
+         "html": "<p>Selling a San Carlos CA house is a complex ordeal... lots of paperwork! You may do it on your own, or better yet with brokers like us who know the paperwork, and will listen to your needs as a person and/or a family. We are trained professionals who have access to the latest marketing technology and tools, as well as an extensive network of buyers and other real estate professionals focused on San Carlos CA. We are also general contractors and interior designers so we can help you renovate and price your home correctly resulting selling it quickly and at the best price.</p>\n<p>If you're ready to sell, then we first need to estimate the home's value as it looks today vs. performing some upgrades to maximize its curb appeal and interior aesthetics. We will balance out the cost of the upgrades against other factors like time to market, the inconvenience to you, and the upside in the net proceeds. From all this information, you can make a decision on how to proceed and we can then manage the entire process for you.</p>\n<p>We got you covered! As part of the San Carlos community for over 20 years and owners of one of the top real estate agencies in San Mateo County, we have introduced countless happy families to the “City of Good Living” and guided others onto new adventures outside of San Carlos.</p>\n<p>Are you interested in selling your home? Please send a Home Valuation Request below and it will go directly to Mark and Viv of Vabrato Real Estate Services.</p>"
+        },
+        {
+         "t": "valuation"
+        }
+       ],
+       "pct": 74.199
+      },
+      {
+       "w": "1/4",
+       "items": [
+        {
+         "t": "image",
+         "src": "https://sancarloslife.com/wp-content/uploads/2022/08/viv-kelvin-and-mark-martinho-of-vabrato-real-estate-san-carlos-realtors.jpg",
+         "alt": "",
+         "href": "https://vabrato.com"
+        },
+        {
+         "t": "image",
+         "src": "https://sancarloslife.com/wp-content/uploads/2022/08/vabrato-logo-2.png",
+         "alt": "",
+         "href": "https://vabrato.com",
+         "look": {
+          "m": {
+           "mt": -35,
+           "wpx": 77,
+           "ta": "center"
+          }
+         }
+        },
+        {
+         "t": "text",
+         "html": "<p><span style=\"color: #ffffff;\">Thinking of Buying or Selling a Home?</span></p>",
+         "look": {
+          "m": {
+           "ta": "center"
+          },
+          "b": {
+           "w": "700",
+           "c": "white",
+           "s": 17
+          }
+         }
+        },
+        {
+         "t": "text",
+         "html": "<p><span style=\"color: #ffffff;\">Seek people who will put their full effort into representing your interests, treat you like a person and not a transaction, and experts who are well-respected in their profession. Contact us to learn how we can make your goals a reality.</span></p>",
+         "look": {
+          "m": {
+           "pad": {
+            "t": 5,
+            "r": 5,
+            "b": 5,
+            "l": 5
+           }
+          },
+          "b": {
+           "c": "white"
+          }
+         }
+        },
+        {
+         "t": "button",
+         "text": "CALL US",
+         "href": "tel:+16502917241"
+        },
+        {
+         "t": "button",
+         "text": "SEND US AN EMAIL",
+         "href": "mailto:viv@vabrato.com"
+        },
+        {
+         "t": "text",
+         "html": "<p><span style=\"color: #fcfcfc;\">San Carlos Life is maintained by the Vabrato Team as part of the San Carlos Community.</span></p>",
+         "look": {
+          "m": {
+           "ta": "center"
+          },
+          "b": {
+           "c": "white",
+           "s": 10
+          }
+         }
+        }
+       ],
+       "look": {
+        "bg": "wp-sea",
+        "pad": {
+         "t": 14,
+         "r": 14,
+         "b": 14,
+         "l": 14
+        }
+       },
+       "pad": [
+        14,
+        14,
+        14,
+        14
+       ],
+       "pct": 22.781
+      }
+     ],
+     "rw": 80.01,
+     "mw": 1280,
+     "pad": [
+      27,
+      0,
+      27,
+      0
+     ]
+    }
+   ],
+   "pad": [
+    55,
+    55
+   ]
+  },
+  {
+   "rows": [
+    {
+     "cols": [
+      {
+       "w": "4/4",
+       "items": [
+        {
+         "t": "text",
+         "html": "<h2>THE LATEST REAL ESTATE NEWS</h2>",
+         "look": {
+          "m": {
+           "ta": "center"
+          }
+         }
+        },
+        {
+         "t": "posts",
+         "layout": "grid",
+         "count": 3,
+         "category": "real-estate-blogs",
+         "meta": true,
+         "excerpt": true
+        },
+        {
+         "t": "button",
+         "text": "Read all Blogs",
+         "href": "https://sancarloslife.com/san-carlos-life-blog/"
+        }
+       ],
+       "pct": 100.0
+      }
+     ],
+     "rw": 80.01,
+     "mw": 1280,
+     "pad": [
+      27,
+      0,
+      27,
+      0
+     ]
+    }
+   ],
+   "pad": [
+    55,
+    55
+   ]
+  }
+ ],
+ "bare": true,
+ "banner": "https://sancarloslife.com/wp-content/uploads/san-carlos-ca-bay-area.png"
+}

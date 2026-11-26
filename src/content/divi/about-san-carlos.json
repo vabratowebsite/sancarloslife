@@ -30,11 +30,34 @@
            "ta": "center"
           }
          }
+        },
+        {
+         "t": "video",
+         "id": "_vUY1Bv4g5Y"
         }
-       ]
+       ],
+       "pct": 100.0
       }
+     ],
+     "rw": 93.7,
+     "mw": 1280,
+     "pad": [
+      27,
+      0,
+      27,
+      0
      ]
     }
+   ],
+   "look": {
+    "pad": {
+     "t": 135,
+     "b": 3
+    }
+   },
+   "pad": [
+    135,
+    3
    ]
   },
   {
@@ -53,56 +76,61 @@
          "look": {
           "m": {
            "bg": "white",
+           "pad": {
+            "r": 10,
+            "l": 10
+           },
            "bl": 1,
-           "blc": "teal-700"
+           "blc": "wp-teal"
           },
           "h3": {
            "f": "label",
-           "c": "teal-700",
+           "c": "wp-teal",
            "s": 26,
            "ta": "left"
           },
           "h1": {
            "f": "label",
-           "c": "teal-700",
+           "c": "wp-teal",
            "s": 26,
            "ta": "left"
           },
           "h2": {
            "f": "label",
-           "c": "teal-700",
+           "c": "wp-teal",
            "s": 26,
            "ta": "left"
           },
           "h4": {
            "f": "label",
-           "c": "teal-700",
+           "c": "wp-teal",
            "s": 26,
            "ta": "left"
           },
           "h5": {
            "f": "label",
-           "c": "teal-700",
+           "c": "wp-teal",
            "s": 26,
            "ta": "left"
           },
           "h6": {
            "f": "label",
-           "c": "teal-700",
+           "c": "wp-teal",
            "s": 26,
            "ta": "left"
           },
           "b": {
            "f": "heading",
            "w": "700",
-           "c": "ink-500",
+           "pc": "wp-gray",
            "s": 50,
            "ta": "left"
           }
          },
          "prefix": ""
         }
-       ]
+       ],
+       "pct": 20.859
       },
       {
        "w": "1/4",
@@ -116,56 +144,61 @@
          "look": {
           "m": {
            "bg": "white",
+           "pad": {
+            "r": 10,
+            "l": 10
+           },
            "bl": 1,
-           "blc": "teal-700"
+           "blc": "wp-teal"
           },
           "h3": {
            "f": "label",
-           "c": "teal-700",
+           "c": "wp-teal",
            "s": 26,
            "ta": "left"
           },
           "h1": {
            "f": "label",
-           "c": "teal-700",
+           "c": "wp-teal",
            "s": 26,
            "ta": "left"
           },
           "h2": {
            "f": "label",
-           "c": "teal-700",
+           "c": "wp-teal",
            "s": 26,
            "ta": "left"
           },
           "h4": {
            "f": "label",
-           "c": "teal-700",
+           "c": "wp-teal",
            "s": 26,
            "ta": "left"
           },
           "h5": {
            "f": "label",
-           "c": "teal-700",
+           "c": "wp-teal",
            "s": 26,
            "ta": "left"
           },
           "h6": {
            "f": "label",
-           "c": "teal-700",
+           "c": "wp-teal",
            "s": 26,
            "ta": "left"
           },
           "b": {
            "f": "heading",
            "w": "700",
-           "c": "ink-500",
+           "pc": "wp-gray",
            "s": 50,
            "ta": "left"
           }
          },
          "prefix": "$ "
         }
-       ]
+       ],
+       "pct": 20.859
       },
       {
        "w": "1/4",
@@ -179,56 +212,61 @@
          "look": {
           "m": {
            "bg": "white",
+           "pad": {
+            "r": 10,
+            "l": 10
+           },
            "bl": 1,
-           "blc": "teal-700"
+           "blc": "wp-teal"
           },
           "h3": {
            "f": "label",
-           "c": "teal-700",
+           "c": "wp-teal",
            "s": 26,
            "ta": "left"
           },
           "h1": {
            "f": "label",
-           "c": "teal-700",
+           "c": "wp-teal",
            "s": 26,
            "ta": "left"
           },
           "h2": {
            "f": "label",
-           "c": "teal-700",
+           "c": "wp-teal",
            "s": 26,
            "ta": "left"
           },
           "h4": {
            "f": "label",
-           "c": "teal-700",
+           "c": "wp-teal",
            "s": 26,
            "ta": "left"
           },
           "h5": {
            "f": "label",
-           "c": "teal-700",
+           "c": "wp-teal",
            "s": 26,
            "ta": "left"
           },
           "h6": {
            "f": "label",
-           "c": "teal-700",
+           "c": "wp-teal",
            "s": 26,
            "ta": "left"
           },
           "b": {
            "f": "heading",
            "w": "700",
-           "c": "ink-500",
+           "pc": "wp-gray",
            "s": 50,
            "ta": "left"
           }
          },
          "prefix": ""
         }
-       ]
+       ],
+       "pct": 20.859
       },
       {
        "w": "1/4",
@@ -242,57 +280,73 @@
          "look": {
           "m": {
            "bg": "white",
+           "pad": {
+            "r": 10,
+            "l": 10
+           },
            "bl": 1,
-           "blc": "teal-700"
+           "blc": "wp-teal"
           },
           "h3": {
            "f": "label",
-           "c": "teal-700",
+           "c": "wp-teal",
            "s": 26,
            "ta": "left"
           },
           "h1": {
            "f": "label",
-           "c": "teal-700",
+           "c": "wp-teal",
            "s": 26,
            "ta": "left"
           },
           "h2": {
            "f": "label",
-           "c": "teal-700",
+           "c": "wp-teal",
            "s": 26,
            "ta": "left"
           },
           "h4": {
            "f": "label",
-           "c": "teal-700",
+           "c": "wp-teal",
            "s": 26,
            "ta": "left"
           },
           "h5": {
            "f": "label",
-           "c": "teal-700",
+           "c": "wp-teal",
            "s": 26,
            "ta": "left"
           },
           "h6": {
            "f": "label",
-           "c": "teal-700",
+           "c": "wp-teal",
            "s": 26,
            "ta": "left"
           },
           "b": {
            "f": "heading",
            "w": "700",
-           "c": "ink-500",
+           "pc": "wp-gray",
            "s": 50,
            "ta": "left"
           }
          },
          "prefix": ""
         }
-       ]
+       ],
+       "pct": 20.859
       }
+     ],
+     "hide": [
+      "phone"
+     ],
+     "rw": 93.7,
+     "mw": 1280,
+     "pad": [
+      27,
+      0,
+      27,
+      0
      ]
     },
     {
@@ -315,14 +369,19 @@
          "t": "text",
          "html": "<p><span style=\"color: #217a86;\">POPULATION</span></p>",
          "look": {
+          "m": {
+           "pad": {
+            "b": 2
+           }
+          },
           "b": {
            "f": "label",
            "w": "400",
-           "c": "teal-700",
+           "c": "wp-teal",
            "s": 26
           },
           "h1": {
-           "c": "teal-700"
+           "c": "wp-gray"
           }
          }
         }
@@ -346,8 +405,13 @@
          "t": "text",
          "html": "<p><span style=\"color: #217a86;\">MEDIAN HOUSEHOLD INCOME</span></p>",
          "look": {
+          "m": {
+           "pad": {
+            "b": 2
+           }
+          },
           "h1": {
-           "c": "teal-700"
+           "c": "wp-gray"
           },
           "b": {
            "f": "label",
@@ -377,8 +441,13 @@
          "t": "text",
          "html": "<p><span style=\"color: #217a86;\">RESIDENTIAL HOMES</span></p>",
          "look": {
+          "m": {
+           "pad": {
+            "b": 2
+           }
+          },
           "h1": {
-           "c": "teal-700"
+           "c": "wp-gray"
           },
           "b": {
            "f": "label",
@@ -408,8 +477,13 @@
          "t": "text",
          "html": "<p><span style=\"color: #217a86;\">TOTAL AREA IN SQ. MILES</span></p>",
          "look": {
+          "m": {
+           "pad": {
+            "b": 2
+           }
+          },
           "h1": {
-           "c": "teal-700"
+           "c": "wp-gray"
           },
           "b": {
            "f": "label",
@@ -426,6 +500,15 @@
       "desktop"
      ]
     }
+   ],
+   "look": {
+    "pad": {
+     "t": 3
+    }
+   },
+   "pad": [
+    3,
+    55
    ]
   },
   {
@@ -445,8 +528,13 @@
              "t": "text",
              "html": "<h2><span style=\"color: #217a86;\">SCHOOLS IN SAN CARLOS</span></h2>",
              "look": {
+              "m": {
+               "pad": {
+                "b": 2
+               }
+              },
               "h1": {
-               "c": "teal-700"
+               "c": "wp-gray"
               },
               "b": {
                "f": "label",
@@ -463,7 +551,7 @@
               "b": {
                "f": "heading",
                "w": "400",
-               "c": "ink-500",
+               "c": "wp-gray",
                "s": 50,
                "ps": 35
               },
@@ -515,12 +603,22 @@
          "alt": "",
          "href": ""
         }
+       ],
+       "pad": [
+        31,
+        0,
+        31,
+        0
        ]
       }
      ]
     }
    ],
-   "id": "highrankingschools"
+   "id": "highrankingschools",
+   "pad": [
+    55,
+    55
+   ]
   },
   {
    "rows": [
@@ -539,8 +637,13 @@
              "t": "text",
              "html": "<h2><span style=\"color: #217a86;\">LIVING IN SAN CARLOS CA</span></h2>",
              "look": {
+              "m": {
+               "pad": {
+                "b": 2
+               }
+              },
               "h1": {
-               "c": "teal-700"
+               "c": "wp-gray"
               },
               "b": {
                "f": "label",
@@ -557,7 +660,7 @@
               "b": {
                "f": "heading",
                "w": "400",
-               "c": "ink-500",
+               "c": "wp-gray",
                "s": 50,
                "ps": 35
               }
@@ -593,8 +696,11 @@
              "html": "<p>Homes in San Carlos are usually adorned with scenic views of the bay from the hillside. A mix of modern and historical architecture, they are among the most profitable and expensive in the country.</p>",
              "look": {
               "m": {
+               "pad": {
+                "l": 14
+               },
                "bl": 1,
-               "blc": "teal-700"
+               "blc": "wp-teal"
               }
              }
             }
@@ -619,8 +725,11 @@
              "html": "<p>Conveniently located between San Francisco and Silicon Valley, residents in San Carlos have a convenient commute to work and for trips to the greater city area.</p>",
              "look": {
               "m": {
+               "pad": {
+                "l": 14
+               },
                "bl": 1,
-               "blc": "teal-700"
+               "blc": "wp-teal"
               }
              }
             }
@@ -650,8 +759,11 @@
              "html": "<p>San Carlos has its own quaint downtown area with cafes, restaurants, and boutique shops. All necessary services can easily be found within proximity and walkable distance in some neighborhoods.  </p>",
              "look": {
               "m": {
+               "pad": {
+                "l": 14
+               },
                "bl": 1,
-               "blc": "teal-700"
+               "blc": "wp-teal"
               }
              }
             }
@@ -676,8 +788,11 @@
              "html": "<p>San Carlos has 16 parks evenly distributed amongst the neighborhoods, with varying facilities from playgrounds to tennis courts. Hiking trails can be found in the nearby forests and hills. </p>",
              "look": {
               "m": {
+               "pad": {
+                "l": 14
+               },
                "bl": 1,
-               "blc": "teal-700"
+               "blc": "wp-teal"
               }
              }
             }
@@ -707,8 +822,11 @@
              "html": "<p>San Carlos is given a crime rate of B+, which is above the country average. The Sheriff's department constantly receives good feedback from the citizens.</p>",
              "look": {
               "m": {
+               "pad": {
+                "l": 14
+               },
                "bl": 1,
-               "blc": "teal-700"
+               "blc": "wp-teal"
               }
              }
             }
@@ -733,8 +851,11 @@
              "html": "<p>San Carlos enjoys a Meditteranean kind of weather all throughout the year, sunny with scattered rainfalls, and no snow. </p>",
              "look": {
               "m": {
+               "pad": {
+                "l": 14
+               },
                "bl": 1,
-               "blc": "teal-700"
+               "blc": "wp-teal"
               }
              }
             }
@@ -753,12 +874,22 @@
          "alt": "",
          "href": ""
         }
+       ],
+       "pad": [
+        31,
+        0,
+        31,
+        0
        ]
       }
      ]
     }
    ],
-   "id": "quickfacts"
+   "id": "quickfacts",
+   "pad": [
+    55,
+    55
+   ]
   },
   {
    "rows": [
@@ -771,8 +902,13 @@
          "t": "text",
          "html": "<h2><span style=\"color: #217a86;\">THINGS TO DO IN SAN CARLOS CA</span></h2>",
          "look": {
+          "m": {
+           "pad": {
+            "b": 2
+           }
+          },
           "h1": {
-           "c": "teal-700"
+           "c": "wp-gray"
           },
           "b": {
            "f": "label",
@@ -789,7 +925,7 @@
           "b": {
            "f": "heading",
            "w": "400",
-           "c": "ink-500",
+           "c": "wp-gray",
            "s": 50,
            "ps": 35
           }
@@ -799,10 +935,40 @@
          "t": "text",
          "html": "<p>Browse through the restaurants, shops, tourist attractions, activities, events, recreational parks and trails in San Carlos CA.  </p>"
         }
-       ]
+       ],
+       "look": {
+        "pad": {
+         "r": 14,
+         "l": 14
+        }
+       },
+       "pad": [
+        0,
+        14,
+        0,
+        14
+       ],
+       "pct": 100.0
       }
+     ],
+     "rw": 93.7,
+     "mw": 1280,
+     "pad": [
+      27,
+      0,
+      27,
+      0
      ]
     }
+   ],
+   "look": {
+    "pad": {
+     "b": 2
+    }
+   },
+   "pad": [
+    55,
+    2
    ]
   },
   {
@@ -820,9 +986,31 @@
           "text": "Browse All",
           "href": "https://sancarloslife.com/restaurants-and-services/"
          },
-         "bg": "https://sancarloslife.com/wp-content/uploads/mark-martinho-and-viv-kelvin-at-restaurants-in-san-carlos-ca.jpg"
+         "bg": "https://sancarloslife.com/wp-content/uploads/2022/09/mark-martinho-and-viv-kelvin-at-restaurants-in-san-carlos-ca.jpg",
+         "look": {
+          "t": {
+           "ta": "left",
+           "f": "heading",
+           "c": "white",
+           "s": 35
+          },
+          "m": {
+           "pad": {
+            "t": 140,
+            "b": 0
+           },
+           "sh": 1
+          },
+          "h2": {
+           "f": "heading",
+           "c": "white",
+           "s": 35,
+           "ta": "left"
+          }
+         }
         }
-       ]
+       ],
+       "pct": 25.037
       },
       {
        "w": "1/4",
@@ -835,9 +1023,31 @@
           "text": "Browse All",
           "href": "https://sancarloslife.com/attractions/"
          },
-         "bg": "https://sancarloslife.com/wp-content/uploads/mark-martinho-and-viv-kelvin-at-the-museum-of-san-carlos-history-san-carlos-ca-photo-by-vabrato-real-estate-services.jpg"
+         "bg": "https://sancarloslife.com/wp-content/uploads/2022/10/mark-martinho-and-viv-kelvin-at-the-museum-of-san-carlos-history-san-carlos-ca-photo-by-vabrato-real-estate-services.jpg",
+         "look": {
+          "t": {
+           "ta": "left",
+           "f": "heading",
+           "c": "white",
+           "s": 35
+          },
+          "m": {
+           "sh": 1,
+           "pad": {
+            "t": 140,
+            "b": 0
+           }
+          },
+          "h2": {
+           "f": "heading",
+           "c": "white",
+           "s": 35,
+           "ta": "left"
+          }
+         }
         }
-       ]
+       ],
+       "pct": 25.037
       },
       {
        "w": "1/4",
@@ -850,9 +1060,31 @@
           "text": "Browse All",
           "href": "https://sancarloslife.com/events-and-activities/"
          },
-         "bg": "https://sancarloslife.com/wp-content/uploads/mark-martinho-and-viv-kelvin-at-the-annual-hometown-days-2022-on-may-in-san-carlos-ca-photo-by-vabrato-real-estate-serviceslt-13.jpg"
+         "bg": "https://sancarloslife.com/wp-content/uploads/2022/10/mark-martinho-and-viv-kelvin-at-the-annual-hometown-days-2022-on-may-in-san-carlos-ca-photo-by-vabrato-real-estate-serviceslt-13.jpg",
+         "look": {
+          "t": {
+           "ta": "left",
+           "f": "heading",
+           "c": "white",
+           "s": 35
+          },
+          "h2": {
+           "f": "heading",
+           "c": "white",
+           "s": 35,
+           "ta": "left"
+          },
+          "m": {
+           "pad": {
+            "t": 140,
+            "b": 0
+           },
+           "sh": 1
+          }
+         }
         }
-       ]
+       ],
+       "pct": 25.037
       },
       {
        "w": "1/4",
@@ -865,12 +1097,51 @@
           "text": "Browse All",
           "href": "https://sancarloslife.com/parks-of-san-carlos/"
          },
-         "bg": "https://sancarloslife.com/wp-content/uploads/viv-kelvin-and-mark-martinho-at-frank-harrington-park-at-san-carlos-ca-photo-by-vabrato-real-estates-services.jpg"
+         "bg": "https://sancarloslife.com/wp-content/uploads/2022/10/viv-kelvin-and-mark-martinho-at-frank-harrington-park-at-san-carlos-ca-photo-by-vabrato-real-estates-services.jpg",
+         "look": {
+          "t": {
+           "ta": "left",
+           "f": "heading",
+           "c": "white",
+           "s": 35
+          },
+          "m": {
+           "sh": 1,
+           "pad": {
+            "t": 140,
+            "b": 0
+           }
+          },
+          "h2": {
+           "f": "heading",
+           "c": "white",
+           "s": 35,
+           "ta": "left"
+          }
+         }
         }
-       ]
+       ],
+       "pct": 25.037
       }
+     ],
+     "look": {
+      "pad": {
+       "t": 28
+      }
+     },
+     "rw": 100.0,
+     "mw": 1980,
+     "pad": [
+      28,
+      0,
+      27,
+      0
      ]
     }
+   ],
+   "pad": [
+    0,
+    55
    ]
   },
   {
@@ -885,13 +1156,19 @@
          "html": "<h2><span style=\"color: #217a86;\">MAP OF SAN CARLOS CA</span></h2>",
          "look": {
           "h1": {
-           "c": "teal-700"
+           "c": "wp-gray"
           },
           "b": {
            "f": "label",
            "w": "400",
            "c": "white",
            "s": 26
+          },
+          "m": {
+           "pad": {
+            "t": 1,
+            "b": 2
+           }
           }
          }
         },
@@ -902,7 +1179,7 @@
           "b": {
            "f": "heading",
            "w": "400",
-           "c": "ink-500",
+           "c": "wp-gray",
            "s": 50,
            "ps": 35
           }
@@ -910,7 +1187,10 @@
         },
         {
          "t": "map",
-         "id": "18"
+         "id": "18",
+         "hide": [
+          "phone"
+         ]
         },
         {
          "t": "map",
@@ -919,12 +1199,25 @@
           "desktop"
          ]
         }
-       ]
+       ],
+       "pct": 100.0
       }
+     ],
+     "rw": 93.7,
+     "mw": 1280,
+     "pad": [
+      27,
+      0,
+      27,
+      0
      ]
     }
    ],
-   "id": "map"
+   "id": "map",
+   "pad": [
+    55,
+    55
+   ]
   },
   {
    "rows": [
@@ -934,15 +1227,59 @@
        "w": "4/4",
        "items": [
         {
-         "t": "text",
-         "html": "<section class=\"scl-faq\">\n<p class=\"scl-label\">ABOUT <span class=\"navy\">SAN CARLOS</span></p>\n<details>\n<summary>What is San Carlos, California known for?</summary>\n<p>The walkable downtown on Laurel Street, the schools, the parks, and the Caltrain stop. Locals call it the City of Good Living. It sits midway down the Peninsula in San Mateo County, between Belmont and Redwood City, with quick freeway access in both directions.</p>\n</details>\n<details>\n<summary>Is San Carlos a good place to live?</summary>\n<p>For people who want a smaller-town feel with full Bay Area access, yes — it consistently lands on \"best places to live\" lists for a reason. The trade-off is cost. Homes are expensive and inventory is tight. Whether it's the right fit comes down to budget, commute, and what you want your weekends to look like.</p>\n</details>\n<details>\n<summary>Where is San Carlos located?</summary>\n<p>On the San Francisco Peninsula in San Mateo County, between Belmont to the north and Redwood City to the south. Highway 101, Interstate 280, El Camino Real, and Caltrain all run through or alongside the city.</p>\n</details>\n<details>\n<summary>What's the lifestyle like?</summary>\n<p>Quieter residential streets, a downtown people actually walk to, a heavy rotation of community events, and the kind of park access that makes weekends easy. Plenty of families, plenty of dogs, and a Caltrain ride that gets you to San Francisco or Silicon Valley without driving.</p>\n</details>\n<details>\n<summary>Is San Carlos walkable?</summary>\n<p>Parts of it. Around Laurel Street, El Camino, Burton Park, and the Caltrain station, walking is the norm. Hillside neighborhoods on the west side are more car-dependent, mostly because of slope and street layout.</p>\n</details>\n<details>\n<summary>How are the parks and trails?</summary>\n<p>Strong for a city of this size. Burton Park is the community hub. Highlands Park has athletic facilities. Big Canyon, Vista Park, and Eaton Park give you actual hiking. There's a dog exercise area at Heather Park and playgrounds in nearly every neighborhood.</p>\n</details>\n<details>\n<summary>What should people know before moving here?</summary>\n<p>Compare neighborhoods before settling on one — they're more different than they look on a map. Drive the commute. Verify school assignment for the exact address you're considering. And budget realistically for hillside conditions if you're looking west — driveways, parking, and landscaping cost more on a slope.</p>\n</details>\n</section>"
+         "t": "faq",
+         "label": "ABOUT <span class=\"navy\">SAN CARLOS</span>",
+         "items": [
+          {
+           "q": "What is San Carlos, California known for?",
+           "html": "<p>The walkable downtown on Laurel Street, the schools, the parks, and the Caltrain stop. Locals call it the City of Good Living. It sits midway down the Peninsula in San Mateo County, between Belmont and Redwood City, with quick freeway access in both directions.</p>"
+          },
+          {
+           "q": "Is San Carlos a good place to live?",
+           "html": "<p>For people who want a smaller-town feel with full Bay Area access, yes — it consistently lands on \"best places to live\" lists for a reason. The trade-off is cost. Homes are expensive and inventory is tight. Whether it's the right fit comes down to budget, commute, and what you want your weekends to look like.</p>"
+          },
+          {
+           "q": "Where is San Carlos located?",
+           "html": "<p>On the San Francisco Peninsula in San Mateo County, between Belmont to the north and Redwood City to the south. Highway 101, Interstate 280, El Camino Real, and Caltrain all run through or alongside the city.</p>"
+          },
+          {
+           "q": "What's the lifestyle like?",
+           "html": "<p>Quieter residential streets, a downtown people actually walk to, a heavy rotation of community events, and the kind of park access that makes weekends easy. Plenty of families, plenty of dogs, and a Caltrain ride that gets you to San Francisco or Silicon Valley without driving.</p>"
+          },
+          {
+           "q": "Is San Carlos walkable?",
+           "html": "<p>Parts of it. Around Laurel Street, El Camino, Burton Park, and the Caltrain station, walking is the norm. Hillside neighborhoods on the west side are more car-dependent, mostly because of slope and street layout.</p>"
+          },
+          {
+           "q": "How are the parks and trails?",
+           "html": "<p>Strong for a city of this size. Burton Park is the community hub. Highlands Park has athletic facilities. Big Canyon, Vista Park, and Eaton Park give you actual hiking. There's a dog exercise area at Heather Park and playgrounds in nearly every neighborhood.</p>"
+          },
+          {
+           "q": "What should people know before moving here?",
+           "html": "<p>Compare neighborhoods before settling on one — they're more different than they look on a map. Drive the commute. Verify school assignment for the exact address you're considering. And budget realistically for hillside conditions if you're looking west — driveways, parking, and landscaping cost more on a slope.</p>"
+          }
+         ]
         }
-       ]
+       ],
+       "pct": 100.0
       }
+     ],
+     "rw": 80.01,
+     "mw": 1280,
+     "pad": [
+      27,
+      0,
+      27,
+      0
      ]
     }
+   ],
+   "pad": [
+    55,
+    55
    ]
   }
  ],
+ "bare": true,
  "banner": "https://sancarloslife.com/wp-content/uploads/san-carlos-ca-bay-area.png"
 }

@@ -1,0 +1,726 @@
+{
+ "slug": "buyers-and-sellers-guides",
+ "title": "Buyers and Sellers Guides",
+ "wpId": 17396,
+ "modified": "2026-07-08T13:45:23",
+ "sections": [
+  {
+   "rows": [
+    {
+     "cols": [
+      {
+       "w": "4/4",
+       "items": [
+        {
+         "t": "heading",
+         "level": 1,
+         "text": "Are you thinking of Buying or Selling your home?",
+         "look": {
+          "h1": {
+           "f": "sans",
+           "s": 49,
+           "ta": "center",
+           "ps": 32
+          },
+          "h2": {
+           "f": "sans",
+           "s": 49,
+           "ta": "center",
+           "ps": 32
+          },
+          "h3": {
+           "f": "sans",
+           "s": 49,
+           "ta": "center",
+           "ps": 32
+          },
+          "h4": {
+           "f": "sans",
+           "s": 49,
+           "ta": "center",
+           "ps": 32
+          },
+          "h5": {
+           "f": "sans",
+           "s": 49,
+           "ta": "center",
+           "ps": 32
+          },
+          "h6": {
+           "f": "sans",
+           "s": 49,
+           "ta": "center",
+           "ps": 32
+          }
+         }
+        },
+        {
+         "t": "heading",
+         "level": 4,
+         "text": "Click below to receive your complimentary home Buyer & Seller guide",
+         "look": {
+          "h1": {
+           "f": "sans",
+           "s": 28,
+           "ta": "center",
+           "ps": 19
+          },
+          "h2": {
+           "f": "sans",
+           "s": 28,
+           "ta": "center",
+           "ps": 19
+          },
+          "h3": {
+           "f": "sans",
+           "s": 28,
+           "ta": "center",
+           "ps": 19
+          },
+          "h4": {
+           "f": "sans",
+           "s": 28,
+           "ta": "center",
+           "ps": 19
+          },
+          "h5": {
+           "f": "sans",
+           "s": 28,
+           "ta": "center",
+           "ps": 19
+          },
+          "h6": {
+           "f": "sans",
+           "s": 28,
+           "ta": "center",
+           "ps": 19
+          }
+         }
+        }
+       ],
+       "pct": 100.0
+      }
+     ],
+     "look": {
+      "pad": {
+       "b": 4
+      }
+     },
+     "rw": 80.01,
+     "mw": 1280,
+     "pad": [
+      27,
+      0,
+      4,
+      0
+     ]
+    },
+    {
+     "cols": [
+      {
+       "w": "1/3",
+       "items": [
+        {
+         "t": "image",
+         "src": "https://sancarloslife.com/wp-content/uploads/2025/05/Buyers-Guide-1.jpg",
+         "alt": "Buyer's Guide",
+         "href": "#buyers"
+        },
+        {
+         "t": "heading",
+         "level": 4,
+         "text": "Get your Complimentary Buyer’s Guide",
+         "look": {
+          "h1": {
+           "f": "sans",
+           "s": 28,
+           "ta": "center"
+          },
+          "h2": {
+           "f": "sans",
+           "s": 28,
+           "ta": "center"
+          },
+          "h3": {
+           "f": "sans",
+           "s": 28,
+           "ta": "center"
+          },
+          "h4": {
+           "f": "sans",
+           "s": 28,
+           "ta": "center"
+          },
+          "h5": {
+           "f": "sans",
+           "s": 28,
+           "ta": "center"
+          },
+          "h6": {
+           "f": "sans",
+           "s": 28,
+           "ta": "center"
+          }
+         }
+        },
+        {
+         "t": "guideform",
+         "guide": "buyer"
+        }
+       ],
+       "pct": 31.29
+      },
+      {
+       "w": "1/3",
+       "items": [
+        {
+         "t": "image",
+         "src": "https://sancarloslife.com/wp-content/uploads/2022/04/Vabrato-Logo.jpg",
+         "alt": "",
+         "href": "",
+         "hide": [
+          "phone"
+         ],
+         "look": {
+          "m": {
+           "pad": {
+            "t": 167
+           },
+           "ta": "center"
+          }
+         }
+        }
+       ],
+       "pct": 31.29
+      },
+      {
+       "w": "1/3",
+       "items": [
+        {
+         "t": "image",
+         "src": "https://sancarloslife.com/wp-content/uploads/2025/05/Sellers-Guide-1.jpg",
+         "alt": "Seller's Guide",
+         "href": "#sellers"
+        },
+        {
+         "t": "heading",
+         "level": 4,
+         "text": "Get your Complimentary Seller's Guide",
+         "look": {
+          "h1": {
+           "f": "sans",
+           "s": 28,
+           "ta": "center"
+          },
+          "h2": {
+           "f": "sans",
+           "s": 28,
+           "ta": "center"
+          },
+          "h3": {
+           "f": "sans",
+           "s": 28,
+           "ta": "center"
+          },
+          "h4": {
+           "f": "sans",
+           "s": 28,
+           "ta": "center"
+          },
+          "h5": {
+           "f": "sans",
+           "s": 28,
+           "ta": "center"
+          },
+          "h6": {
+           "f": "sans",
+           "s": 28,
+           "ta": "center"
+          }
+         }
+        },
+        {
+         "t": "guideform",
+         "guide": "seller"
+        }
+       ],
+       "pct": 31.29
+      }
+     ],
+     "rw": 80.01,
+     "mw": 1280,
+     "pad": [
+      27,
+      0,
+      27,
+      0
+     ]
+    }
+   ],
+   "look": {
+    "pad": {
+     "t": 1,
+     "b": 3
+    }
+   },
+   "pad": [
+    1,
+    3
+   ]
+  },
+  {
+   "rows": [
+    {
+     "cols": [
+      {
+       "w": "1/2",
+       "items": [
+        {
+         "t": "testimonial",
+         "html": "<p><span>Viv is terrific!  We are first time home buyers.  Viv was great to work with–she listened carefully to us, helped us figure out what was realistic in this crazy market, and helped us make an offer in lightening time (she stayed up late into the night answering all of our questions and remaining calm and patient). </span></p>\n<p><span>If you are looking in the San Carlos area and surrounding areas  I highly recommend Viv!</span></p>",
+         "author": "J D.",
+         "where": "San Jose, CA"
+        },
+        {
+         "t": "testimonial",
+         "html": "<p><span>“JUST SOLD by Viv!” This is to rave (not just put in a good word) about Viv as our realtor. She was there for us 110%. She gave her best and gave her all to achieve her A+ on this project: the sale of our condo in San Carlos. </span></p>\n<p><span>She and her husband, Myles, partnered a perfect showing of our wonderful condo. We couldn’t have been happier with the outcome. We highly recommend Viv. It was very easy to work with her. We know you will be as pleased and satisfied. Thank you, Viv!!</span></p>",
+         "author": "CHARY P.",
+         "where": "Escondido, CA"
+        }
+       ],
+       "pct": 48.49
+      },
+      {
+       "w": "1/2",
+       "items": [
+        {
+         "t": "testimonial",
+         "html": "<p><span>We don’t even know where to start on everything that Mark has done for us in our recent home search. We are first time home buyers and were naturally a bit nervous about the whole process. </span></p>\n<p><span>We met Mark at an open house and instantly liked his honest and data-driven approach. He spent a lot of time understanding our requirements and came well prepared with market research on the neighborhoods we were interested in. </span><span>Not only that, he also recommended us specific streets in those neighborhoods that once again reflected his knowledge of the area. </span></p>\n<p><span>But most importantly he gave us broad estimates on how much the house might end up selling for or how much repairs would cost (if any), so we could be efficient with our time. </span></p>\n<p><span>He saw a lot of homes himself and often times shot a video of the house on his phone to supplement his feedback (those were super helpful and saved us a lot of time to narrow down options). </span></p>\n<p><span>When it came time to put our first offer, Mark patiently walked us through every single document and answered all our questions. </span></p>\n<p><span>Mark also worked closely with our mortgage broker and Escrow officers at every step in the closing process. </span><span>His background in law, engineering, finance and the SF bay area market was super helpful as we navigated this home purchase. </span></p>\n<p><span>But most of all, he is such a pleasure to work with! This was a stressful time for us but working with Mark eased us a lot. I would recommend Mark to anyone looking to buy/sell a home! He truly goes above and beyond.</span></p>",
+         "author": "AMISHA S.",
+         "where": "San Carlos, CA"
+        }
+       ],
+       "pct": 48.49
+      }
+     ],
+     "rw": 80.01,
+     "mw": 1280,
+     "pad": [
+      27,
+      0,
+      27,
+      0
+     ]
+    },
+    {
+     "cols": [
+      {
+       "w": "4/4",
+       "items": [
+        {
+         "t": "heading",
+         "level": 4,
+         "text": "About Mark and Viv",
+         "look": {
+          "h1": {
+           "f": "sans",
+           "s": 28,
+           "ta": "center",
+           "ps": 19
+          },
+          "h2": {
+           "f": "sans",
+           "s": 28,
+           "ta": "center",
+           "ps": 19
+          },
+          "h3": {
+           "f": "sans",
+           "s": 28,
+           "ta": "center",
+           "ps": 19
+          },
+          "h4": {
+           "f": "sans",
+           "s": 28,
+           "ta": "center",
+           "ps": 19
+          },
+          "h5": {
+           "f": "sans",
+           "s": 28,
+           "ta": "center",
+           "ps": 19
+          },
+          "h6": {
+           "f": "sans",
+           "s": 28,
+           "ta": "center",
+           "ps": 19
+          }
+         }
+        },
+        {
+         "t": "text",
+         "html": "<p>Mark Martinho and Vivienne Kelvin are the hosts of San Carlos Life and have been residents of San Carlos for years. While running San Carlos Life together with an awesome team, Mark and Viv are also in the business of real estate. They are co-owners of Vabrato Real Estate, a luxury real estate brokerage serving the City of Good Living, and the whole of San Mateo and Santa Clara counties.</p>\n<p>With over 30 years of combined experience in the business and 95% of their clients coming in from referrals, Mark and Viv take great pride and joy in exceeding your expectations.</p>"
+        }
+       ],
+       "pct": 100.0
+      }
+     ],
+     "rw": 54.98,
+     "mw": 1280,
+     "pad": [
+      27,
+      0,
+      27,
+      0
+     ]
+    }
+   ],
+   "pad": [
+    55,
+    55
+   ]
+  },
+  {
+   "rows": [
+    {
+     "cols": [
+      {
+       "w": "1/2",
+       "items": [
+        {
+         "t": "image",
+         "src": "https://sancarloslife.com/wp-content/uploads/2025/03/Viv-Kelvin-Thumbnail.jpg",
+         "alt": "Viv Kelvin Thumbnail",
+         "href": "",
+         "look": {
+          "m": {
+           "ta": "right",
+           "wpx": 150
+          }
+         }
+        }
+       ],
+       "pct": 47.771
+      },
+      {
+       "w": "1/2",
+       "items": [
+        {
+         "t": "text",
+         "html": "<p><span class=\"OYPEnA font-feature-liga-off font-feature-clig-off font-feature-calt-off text-decoration-none text-strikethrough-none\">Vivienne Kelvin</span></p>",
+         "look": {
+          "m": {
+           "pad": {
+            "t": 0,
+            "b": 0
+           }
+          },
+          "b": {
+           "w": "700",
+           "tt": "uppercase"
+          }
+         }
+        },
+        {
+         "t": "text",
+         "html": "<p><span class=\"OYPEnA font-feature-liga-off font-feature-clig-off font-feature-calt-off text-decoration-none text-strikethrough-none\" style=\"color: #008080;\">Broker Associate / Partner / Designer</span></p>",
+         "look": {
+          "m": {
+           "pad": {
+            "t": 0,
+            "b": 0
+           }
+          },
+          "b": {
+           "w": "700",
+           "s": 12
+          }
+         }
+        },
+        {
+         "t": "text",
+         "html": "<p><span class=\"OYPEnA font-feature-liga-off font-feature-clig-off font-feature-calt-off text-decoration-none text-strikethrough-none\">DRE#01909927</span></p>",
+         "look": {
+          "m": {
+           "pad": {
+            "t": 0,
+            "b": 0
+           }
+          },
+          "b": {
+           "s": 12
+          }
+         }
+        },
+        {
+         "t": "text",
+         "html": "<p><span class=\"OYPEnA font-feature-liga-off font-feature-clig-off font-feature-calt-off text-decoration-none text-strikethrough-none\">(650) 291-7241</span></p>",
+         "look": {
+          "m": {
+           "pad": {
+            "t": 0,
+            "b": 0
+           }
+          },
+          "b": {
+           "s": 12
+          }
+         }
+        },
+        {
+         "t": "text",
+         "html": "<p><span class=\"OYPEnA font-feature-liga-off font-feature-clig-off font-feature-calt-off text-decoration-none text-strikethrough-none\">viv@vabrato.com</span></p>",
+         "look": {
+          "m": {
+           "pad": {
+            "t": 0,
+            "b": 0
+           }
+          },
+          "b": {
+           "s": 12
+          }
+         }
+        }
+       ],
+       "look": {
+        "pad": {
+         "r": 5,
+         "l": 5
+        }
+       },
+       "pad": [
+        0,
+        5,
+        0,
+        5
+       ],
+       "pct": 47.771
+      }
+     ],
+     "look": {
+      "pad": {
+       "t": 7,
+       "r": 7,
+       "b": 7,
+       "l": 7
+      },
+      "bl": 1,
+      "blc": "wp-gray"
+     },
+     "rw": 24.01,
+     "mw": 1280,
+     "pad": [
+      7,
+      7,
+      7,
+      7
+     ]
+    },
+    {
+     "cols": [
+      {
+       "w": "1/2",
+       "items": [
+        {
+         "t": "image",
+         "src": "https://sancarloslife.com/wp-content/uploads/2025/03/Mark-Martinho-Thumbnail.jpg",
+         "alt": "Mark Martinho Thumbnail",
+         "href": "",
+         "look": {
+          "m": {
+           "ta": "right",
+           "wpx": 150
+          }
+         }
+        }
+       ],
+       "pct": 47.771
+      },
+      {
+       "w": "1/2",
+       "items": [
+        {
+         "t": "text",
+         "html": "<p style=\"text-align: left;\">MARK MARTINHO, JD</p>",
+         "look": {
+          "m": {
+           "pad": {
+            "t": 0,
+            "b": 0
+           }
+          },
+          "b": {
+           "w": "700"
+          }
+         }
+        },
+        {
+         "t": "text",
+         "html": "<p style=\"text-align: left;\"><span class=\"OYPEnA font-feature-liga-off font-feature-clig-off font-feature-calt-off text-decoration-none text-strikethrough-none\" style=\"color: #008080;\">Broker / Partner/ General Contractor</span></p>",
+         "look": {
+          "m": {
+           "pad": {
+            "t": 0,
+            "b": 0
+           }
+          },
+          "b": {
+           "w": "700",
+           "s": 12
+          }
+         }
+        },
+        {
+         "t": "text",
+         "html": "<p style=\"text-align: left;\"><span class=\"OYPEnA font-feature-liga-off font-feature-clig-off font-feature-calt-off text-decoration-none text-strikethrough-none\">DRE#01372898 | GC#1088685</span></p>",
+         "look": {
+          "m": {
+           "pad": {
+            "t": 0,
+            "b": 0
+           }
+          },
+          "b": {
+           "s": 12
+          }
+         }
+        },
+        {
+         "t": "text",
+         "html": "<p style=\"text-align: left;\"><span class=\"OYPEnA font-feature-liga-off font-feature-clig-off font-feature-calt-off text-decoration-none text-strikethrough-none\">(650) 346-1595</span></p>",
+         "look": {
+          "m": {
+           "pad": {
+            "t": 0,
+            "b": 0
+           }
+          },
+          "b": {
+           "s": 12
+          }
+         }
+        },
+        {
+         "t": "text",
+         "html": "<p style=\"text-align: left;\"><span class=\"OYPEnA font-feature-liga-off font-feature-clig-off font-feature-calt-off text-decoration-none text-strikethrough-none\">mark@vabrato.com</span></p>",
+         "look": {
+          "m": {
+           "pad": {
+            "t": 0,
+            "b": 0
+           }
+          },
+          "b": {
+           "s": 12
+          }
+         }
+        }
+       ],
+       "look": {
+        "pad": {
+         "r": 5,
+         "l": 5
+        }
+       },
+       "pad": [
+        0,
+        5,
+        0,
+        5
+       ],
+       "pct": 47.771
+      }
+     ],
+     "look": {
+      "pad": {
+       "t": 7,
+       "r": 7,
+       "b": 7,
+       "l": 7
+      },
+      "bl": 1,
+      "blc": "wp-gray"
+     },
+     "rw": 24.01,
+     "mw": 1280,
+     "pad": [
+      7,
+      7,
+      7,
+      7
+     ]
+    },
+    {
+     "cols": [
+      {
+       "w": "4/4",
+       "items": [
+        {
+         "t": "text",
+         "html": "<p><span class=\"OYPEnA font-feature-liga-off font-feature-clig-off font-feature-calt-off text-decoration-none text-strikethrough-none\">FOLLOW US</span></p>",
+         "look": {
+          "m": {
+           "pad": {
+            "t": 0,
+            "b": 0
+           },
+           "ta": "center"
+          },
+          "b": {
+           "w": "700",
+           "tt": "uppercase",
+           "s": 19
+          }
+         }
+        },
+        {
+         "t": "text",
+         "html": "<p><a href=\"https://www.vabrato.com/\" rel=\"noopener\" target=\"_blank\"><span class=\"OYPEnA font-feature-liga-off font-feature-clig-off font-feature-calt-off text-decoration-none text-strikethrough-none\">www.VABRATO.COM</span></a></p>",
+         "look": {
+          "b": {
+           "w": "700",
+           "tt": "uppercase"
+          },
+          "m": {
+           "pad": {
+            "t": 0,
+            "b": 0
+           },
+           "ta": "center"
+          }
+         }
+        }
+       ],
+       "pct": 100.0
+      }
+     ],
+     "rw": 48.02,
+     "mw": 1280,
+     "pad": [
+      16,
+      0,
+      16,
+      0
+     ]
+    }
+   ],
+   "look": {
+    "pad": {
+     "t": 0,
+     "r": 0,
+     "b": 49,
+     "l": 0
+    }
+   },
+   "pad": [
+    0,
+    49
+   ]
+  }
+ ],
+ "bare": true
+}

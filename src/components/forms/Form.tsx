@@ -20,12 +20,17 @@ export function Form({
   children,
   className = "",
   encType,
+  inline = false,
+  submitClassName,
 }: {
   action: Action;
   submitLabel: string;
   children: React.ReactNode;
   className?: string;
   encType?: "multipart/form-data";
+  /** Fields and the button on one line (the WordPress home page's newsletter box). */
+  inline?: boolean;
+  submitClassName?: string;
 }) {
   const [state, formAction, pending] = useActionState(action, { ok: false });
   if (state.ok && state.message) {
@@ -45,22 +50,33 @@ export function Form({
             <input type="text" name="website" tabIndex={-1} autoComplete="off" />
           </label>
         </div>
-        {children}
+        {inline ? (
+          <div className="flex flex-col gap-2.5 sm:flex-row sm:items-start">
+            <div className="flex-1">{children}</div>
+            <button type="submit" disabled={pending} className={submitClassName}>
+              {pending ? "Sending…" : submitLabel}
+            </button>
+          </div>
+        ) : (
+          children
+        )}
         <Turnstile />
         {state.message && !state.ok && (
           <p role="alert" className="rounded-button bg-coral-500/15 px-4 py-3 text-small text-coral-700">
             {state.message}
           </p>
         )}
-        <div>
-          <button
-            type="submit"
-            disabled={pending}
-            className="eyebrow rounded-button bg-teal-700 px-6 py-3 text-white hover:bg-teal-500 disabled:opacity-60"
-          >
-            {pending ? "Sending…" : submitLabel}
-          </button>
-        </div>
+        {inline ? null : (
+          <div>
+            <button
+              type="submit"
+              disabled={pending}
+              className={submitClassName ?? "eyebrow rounded-button bg-teal-700 px-6 py-3 text-white hover:bg-teal-500 disabled:opacity-60"}
+            >
+              {pending ? "Sending…" : submitLabel}
+            </button>
+          </div>
+        )}
       </form>
     </StateContext.Provider>
   );
@@ -72,6 +88,9 @@ const inputClass =
 type FieldProps = {
   name: string;
   label: string;
+  /** Keep the label for screen readers only (the placeholder shows what to type). */
+  hideLabel?: boolean;
+  inputClassName?: string;
   required?: boolean;
   hint?: string;
   type?: "text" | "email" | "tel" | "url" | "date" | "time" | "number";
@@ -116,11 +135,17 @@ function ErrorText({ id, error }: { id: string; error?: string }) {
 const describedBy = (id: string, hint?: string, error?: string) =>
   [hint ? `${id}-hint` : "", error ? `${id}-error` : ""].filter(Boolean).join(" ") || undefined;
 
-export function Field({ name, label, required, hint, type = "text", autoComplete, placeholder, inputMode, min, max, step }: FieldProps) {
+export function Field({ name, label, required, hint, type = "text", autoComplete, placeholder, inputMode, min, max, step, hideLabel, inputClassName }: FieldProps) {
   const { error, value, id } = useField(name);
   return (
     <div>
-      <Label id={id} label={label} required={required} hint={hint} />
+      {hideLabel ? (
+        <label htmlFor={id} className="sr-only">
+          {label}
+        </label>
+      ) : (
+        <Label id={id} label={label} required={required} hint={hint} />
+      )}
       <input
         id={id}
         name={name}
@@ -135,7 +160,7 @@ export function Field({ name, label, required, hint, type = "text", autoComplete
         step={step}
         aria-invalid={Boolean(error)}
         aria-describedby={describedBy(id, hint, error)}
-        className={inputClass}
+        className={inputClassName ?? inputClass}
       />
       <ErrorText id={id} error={error} />
     </div>

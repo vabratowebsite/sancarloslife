@@ -18,6 +18,8 @@ import { absolute } from "@/lib/seo";
 import { IMAGES } from "@/content/images";
 import { editablePage, editImgAttrs, ei, EditMarker, T } from "@/lib/pageEdits";
 import type { Post } from "@/payload-types";
+import { DiviPage } from "@/components/divi/DiviPage";
+import { diviLayout } from "@/lib/divi/layouts";
 
 /** Home page copy (code; owner's decision 2026-11-21). The hero loop is the live site's Vimeo video. */
 const home = {
@@ -53,6 +55,9 @@ const btn =
   "eyebrow inline-flex items-center rounded-button border-2 px-6 py-3 transition-colors";
 
 export default async function Home() {
+  // The live site's layout (src/content/divi); the code below is the earlier version (see the reminder list).
+  const layout = diviLayout("home");
+  if (layout) return <DiviPage layout={layout} />;
   await editablePage("home", "/");
   const week = thisWeek();
   const [settings, occ, posts, hoods] = await Promise.all([

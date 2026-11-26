@@ -1,0 +1,209 @@
+{
+ "slug": "open-houses-in-san-carlos-ca",
+ "title": "Open Houses",
+ "wpId": 3149,
+ "modified": "2026-07-08T13:44:36",
+ "sections": [
+  {
+   "rows": [
+    {
+     "cols": [
+      {
+       "w": "3/4",
+       "items": [
+        {
+         "t": "text",
+         "html": "<h2>BROWSE OPEN HOUSES IN SAN CARLOS</h2>",
+         "look": {
+          "h2": {
+           "f": "label",
+           "tt": "uppercase",
+           "s": 36
+          },
+          "m": {
+           "ta": "center"
+          }
+         }
+        },
+        {
+         "t": "text",
+         "html": "<p>Open Houses involve prospective homebuyers visiting their chosen San Carlos CA home and touring it with or without their real estate agent. In San Carlos, they typically happen from 1-4pm both Saturday and Sundays. The purpose of the Open House is to allow home buyers to view the property without an appointment and it facilitates showings for the sellers.</p>\n<p>A House Visit can be invaluable when making purchasing decisions because the photos or videos available online never do justice to being there in person. Open Houses are a great way to get a better feel for the neighborhood and ensure that you like where your home will be located. Also, you may find neighbors and community members on hand during the open house, they can answer any questions that your visit may elicit, which can save you time later in making your decision.</p>\n<p>With the help of an Open House, you can walk through each property and get an idea of the condition of each home, as well as amenities like a swimming pool etc. Everyone likes to see what is inside a home and how the furniture can be arranged. When people go through homes, they gain knowledge about the style that best fits their needs.</p>\n<p>Listed below are the current Open Houses around San Carlos. Feel free to browse through them in advance before you visit.</p>"
+        },
+        {
+         "t": "idx",
+         "w": "open-houses"
+        }
+       ],
+       "pct": 74.244
+      },
+      {
+       "w": "1/4",
+       "items": [
+        {
+         "t": "image",
+         "src": "https://sancarloslife.com/wp-content/uploads/2024/07/Mark-and-Viv-Vabrato-2024.jpg",
+         "alt": "",
+         "href": "https://vabrato.com"
+        },
+        {
+         "t": "text",
+         "html": "<p><span style=\"color: #ffffff;\"> Thinking of Buying or Selling a Home? </span></p>",
+         "look": {
+          "h1": {
+           "ta": "center"
+          },
+          "m": {
+           "ta": "center"
+          },
+          "b": {
+           "w": "700",
+           "c": "white",
+           "s": 17
+          }
+         }
+        },
+        {
+         "t": "text",
+         "html": "<p><span style=\"color: #ffffff;\">Seek people who will put their full effort into representing your interests, treat you like a person and not a transaction, and experts who are well-respected in their profession. </span></p>\n<p><span style=\"color: #ffffff;\">With over 30 years of combined experience and 95% of their clients coming from referrals, Mark and Viv take great pride and joy in exceeding your expectations.</span></p>",
+         "look": {
+          "m": {
+           "pad": {
+            "t": 5,
+            "r": 5,
+            "b": 5,
+            "l": 5
+           }
+          },
+          "b": {
+           "c": "white",
+           "s": 13
+          }
+         }
+        },
+        {
+         "t": "button",
+         "text": "CALL US",
+         "href": "tel:+16502917241"
+        },
+        {
+         "t": "button",
+         "text": "SEND US AN EMAIL",
+         "href": "mailto:viv@vabrato.com"
+        },
+        {
+         "t": "text",
+         "html": "<p><span style=\"color: #fcfcfc;\">San Carlos Life is maintained by the Vabrato Team as part of the San Carlos Community.</span></p>",
+         "look": {
+          "m": {
+           "ta": "center"
+          },
+          "b": {
+           "c": "white",
+           "s": 10
+          }
+         }
+        }
+       ],
+       "look": {
+        "bg": "wp-cyan",
+        "pad": {
+         "t": 14,
+         "r": 14,
+         "b": 14,
+         "l": 14
+        }
+       },
+       "pad": [
+        14,
+        14,
+        14,
+        14
+       ],
+       "pct": 22.731
+      }
+     ],
+     "rw": 79.87,
+     "mw": 1280,
+     "pad": [
+      27,
+      0,
+      27,
+      0
+     ]
+    }
+   ],
+   "look": {
+    "pad": {
+     "r": 2
+    }
+   },
+   "pad": [
+    55,
+    55
+   ]
+  },
+  {
+   "rows": [
+    {
+     "cols": [
+      {
+       "w": "4/4",
+       "items": [
+        {
+         "t": "text",
+         "html": "<h2 style=\"text-align: center;\">LATEST NEWS IN REAL ESTATE</h2>"
+        }
+       ],
+       "pct": 100.0
+      }
+     ],
+     "rw": 80.01,
+     "mw": 1280,
+     "pad": [
+      27,
+      0,
+      27,
+      0
+     ]
+    },
+    {
+     "cols": [
+      {
+       "w": "4/4",
+       "items": [
+        {
+         "t": "posts",
+         "layout": "grid",
+         "count": 3,
+         "category": "real-estate-blogs",
+         "meta": true,
+         "excerpt": true
+        },
+        {
+         "t": "button",
+         "text": "Read All Blogs",
+         "href": "https://sancarloslife.com/blog/"
+        }
+       ],
+       "pct": 100.0
+      }
+     ],
+     "rw": 80.01,
+     "mw": 1280,
+     "pad": [
+      27,
+      0,
+      27,
+      0
+     ]
+    }
+   ],
+   "pad": [
+    55,
+    55
+   ]
+  }
+ ],
+ "bare": true,
+ "banner": "https://sancarloslife.com/wp-content/uploads/san-carlos-ca-bay-area.png"
+}

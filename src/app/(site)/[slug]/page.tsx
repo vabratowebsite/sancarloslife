@@ -28,7 +28,7 @@ type Props = { params: Promise<{ slug: string }> };
 
 async function resolve(slug: string) {
   // Pages kept exactly as laid out on WordPress (sections, order, photos).
-  const layout = diviLayout(slug);
+  const layout = slug === "home" ? null : diviLayout(slug); // "home" is the front page
   if (layout) return { kind: "divi" as const, layout };
   const post = await getPostBySlug(slug);
   if (post) return { kind: "post" as const, post };

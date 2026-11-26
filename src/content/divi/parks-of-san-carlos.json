@@ -21,15 +21,15 @@
            "s": 36
           },
           "b": {
-           "f": "sans",
+           "f": "raleway-real",
            "w": "400",
            "c": "white",
            "s": 77,
            "ps": 80
           },
           "h1": {
-           "f": "sans",
-           "c": "ink-900",
+           "f": "raleway-real",
+           "c": "wp-black",
            "s": 77,
            "ps": 35
           }
@@ -42,7 +42,13 @@
    ],
    "hide": [
     "desktop"
-   ]
+   ],
+   "look": {
+    "pad": {
+     "t": 28,
+     "b": 14
+    }
+   }
   },
   {
    "full": true,
@@ -55,20 +61,31 @@
         {
          "t": "embed",
          "src": "https://player.vimeo.com/video/902037960?muted=1&autoplay=1&loop=1&autopause=1&controls=0&dnt=1",
-         "title": "reduced-size-parks-and-trails-cover-video"
+         "title": "reduced-size-parks-and-trails-cover-video",
+         "bg": "https://sancarloslife.com/wp-content/uploads/2022/11/san-carlos-ca-background-bay-area-view.jpg"
         },
         {
          "t": "hero",
          "title": "Parks and Trails",
          "subtitle": "",
-         "html": "",
          "buttons": [],
+         "html": "",
+         "hide": [
+          "phone"
+         ],
          "poster": "https://sancarloslife.com/wp-content/uploads/san-carlos-ca-background-bay-area-view.jpg"
         }
        ]
       }
      ]
     }
+   ],
+   "look": {
+    "mt": -15
+   },
+   "pad": [
+    0,
+    0
    ]
   },
   {
@@ -84,6 +101,12 @@
          "alt": "",
          "href": ""
         }
+       ],
+       "pad": [
+        31,
+        0,
+        31,
+        0
        ]
       },
       {
@@ -99,10 +122,15 @@
              "t": "text",
              "html": "<h2>Parks, Scenic Trails, and Floral Gardens</h2>",
              "look": {
+              "m": {
+               "pad": {
+                "b": 1
+               }
+              },
               "b": {
                "f": "heading",
                "w": "400",
-               "c": "ink-500",
+               "c": "wp-gray",
                "s": 35,
                "ps": 35
               },
@@ -143,7 +171,7 @@
               "b": {
                "f": "label",
                "w": "400",
-               "c": "ink-900",
+               "c": "wp-black",
                "s": 35
               }
              }
@@ -153,8 +181,11 @@
              "html": "<p>San Carlos has a total of nine parks with different sports facilities distributed evenly among neighborhoods. These include playgrounds for all ages, waterplay areas, baseball fields, soccer fields, tennis courts, basketball courts, and more. </p>",
              "look": {
               "m": {
+               "pad": {
+                "l": 14
+               },
                "bl": 1,
-               "blc": "teal-700"
+               "blc": "wp-teal"
               }
              }
             }
@@ -175,7 +206,7 @@
               "b": {
                "f": "label",
                "w": "400",
-               "c": "ink-900",
+               "c": "wp-black",
                "s": 35
               }
              }
@@ -185,8 +216,11 @@
              "html": "<p>Most hiking trails can be found in Big Canyon, Eaton, North Crestview, and Vista Parks. Shorter trails can be found in Arguello Park and Heather Dog Park. Most trails are well-maintained and equipped with maps, signs, benches, and sometimes descriptions of wildlife and flora nearby.</p>",
              "look": {
               "m": {
+               "pad": {
+                "l": 14
+               },
                "bl": 1,
-               "blc": "teal-700"
+               "blc": "wp-teal"
               }
              }
             }
@@ -202,7 +236,7 @@
               "b": {
                "f": "label",
                "w": "400",
-               "c": "ink-500",
+               "c": "wp-gray",
                "s": 35
               }
              }
@@ -212,8 +246,11 @@
              "html": "<p>There are a couple of historic gardens a few minutes' drive away from San Carlos. These gardens date back to the early or mid-1900s, and often display unusual flora. The gardens are Filoli Garden, Arizona Cactus Garden, Allied Arts Guild. Filoli by far is the best.</p>",
              "look": {
               "m": {
+               "pad": {
+                "l": 14
+               },
                "bl": 1,
-               "blc": "teal-700"
+               "blc": "wp-teal"
               }
              }
             }
@@ -226,7 +263,14 @@
      ]
     }
    ],
-   "id": "start"
+   "id": "start",
+   "look": {
+    "mt": -90
+   },
+   "pad": [
+    55,
+    55
+   ]
   },
   {
    "rows": [
@@ -239,10 +283,35 @@
          "t": "text",
          "html": "<h3 style=\"text-align: center;\"><span style=\"color: #12aa9b;\">PARKS OF </span>SAN CARLOS</h3>"
         }
-       ]
+       ],
+       "pct": 100.0
       }
+     ],
+     "look": {
+      "mt": -35,
+      "pad": {
+       "b": 1
+      }
+     },
+     "rw": 80.01,
+     "mw": 1280,
+     "pad": [
+      27,
+      0,
+      1,
+      0
      ]
     }
+   ],
+   "look": {
+    "pad": {
+     "t": 8,
+     "b": 3
+    }
+   },
+   "pad": [
+    8,
+    3
    ]
   },
   {
@@ -265,10 +334,34 @@
          "t": "map",
          "id": "32"
         }
-       ]
+       ],
+       "pct": 100.0
       }
+     ],
+     "look": {
+      "mt": -6,
+      "pad": {
+       "t": 4
+      }
+     },
+     "rw": 93.7,
+     "mw": 1280,
+     "pad": [
+      4,
+      0,
+      27,
+      0
      ]
     }
+   ],
+   "look": {
+    "pad": {
+     "t": 3
+    }
+   },
+   "pad": [
+    3,
+    55
    ]
   },
   {
@@ -285,7 +378,7 @@
           "b": {
            "f": "label",
            "w": "400",
-           "c": "ink-900",
+           "c": "wp-black",
            "s": 35
           }
          }
@@ -295,8 +388,11 @@
          "html": "<p>260 Wellington Dr, San Carlos, CA 94070, United States. <a href=\"https://goo.gl/maps/VdXSB6LghnQ8JyJ46\" rel=\"noopener\" target=\"_blank\">Google Maps.</a></p>",
          "look": {
           "m": {
+           "pad": {
+            "l": 14
+           },
            "bl": 1,
-           "blc": "teal-700"
+           "blc": "wp-teal"
           }
          }
         },
@@ -308,7 +404,8 @@
          "t": "text",
          "html": "<p>Baseball Diamond (1)<br/>\nTennis Courts (4)<br/>\nSoccer Fields (2)<br/>\nPlaygrounds<br/>\nPicnic Tables and BBQ<br/>\nSnack Shack<br/>\nRestrooms<br/>\nHiking Trails</p>"
         }
-       ]
+       ],
+       "pct": 47.266
       },
       {
        "w": "1/2",
@@ -333,7 +430,10 @@
            "alt": ""
           }
          ],
-         "slider": true
+         "slider": true,
+         "hide": [
+          "phone"
+         ]
         },
         {
          "t": "image",
@@ -344,10 +444,23 @@
           "desktop"
          ]
         }
-       ]
+       ],
+       "pct": 47.266
       }
+     ],
+     "rw": 93.7,
+     "mw": 1280,
+     "pad": [
+      27,
+      0,
+      27,
+      0
      ]
     }
+   ],
+   "pad": [
+    55,
+    55
    ]
   },
   {
@@ -360,10 +473,34 @@
         {
          "t": "divider"
         }
-       ]
+       ],
+       "pct": 100.0
       }
+     ],
+     "look": {
+      "pad": {
+       "b": 3
+      }
+     },
+     "rw": 80.01,
+     "mw": 1280,
+     "pad": [
+      27,
+      0,
+      3,
+      0
      ]
     }
+   ],
+   "look": {
+    "pad": {
+     "t": 4,
+     "b": 1
+    }
+   },
+   "pad": [
+    4,
+    1
    ]
   },
   {
@@ -380,7 +517,7 @@
           "b": {
            "f": "label",
            "w": "400",
-           "c": "ink-900",
+           "c": "wp-black",
            "s": 35
           }
          }
@@ -390,8 +527,11 @@
          "html": "<p>3190 Brittan Ave, San Carlos, CA 94070, USA. <a href=\"https://goo.gl/maps/aVUcwsAkEobcdruPA\" rel=\"noopener\" target=\"_blank\">Google Maps.</a></p>",
          "look": {
           "m": {
+           "pad": {
+            "l": 14
+           },
            "bl": 1,
-           "blc": "teal-700"
+           "blc": "wp-teal"
           }
          }
         },
@@ -403,7 +543,8 @@
          "t": "text",
          "html": "<p>Hiking Trails<br/>Clear and Narrow Paths<br/>Wooden Bridges<br/>Amazing Views<br/>Wildflowers<br/>Street Parking<br/>Signs and Maps<br/>Benches</p>"
         }
-       ]
+       ],
+       "pct": 47.266
       },
       {
        "w": "1/2",
@@ -448,7 +589,10 @@
            "alt": "San Carlos Explorers Eaton Park"
           }
          ],
-         "slider": true
+         "slider": true,
+         "hide": [
+          "phone"
+         ]
         },
         {
          "t": "image",
@@ -459,10 +603,23 @@
           "desktop"
          ]
         }
-       ]
+       ],
+       "pct": 47.266
       }
+     ],
+     "rw": 93.7,
+     "mw": 1280,
+     "pad": [
+      27,
+      0,
+      27,
+      0
      ]
     }
+   ],
+   "pad": [
+    55,
+    55
    ]
   },
   {
@@ -475,10 +632,34 @@
         {
          "t": "divider"
         }
-       ]
+       ],
+       "pct": 100.0
       }
+     ],
+     "look": {
+      "pad": {
+       "b": 3
+      }
+     },
+     "rw": 80.01,
+     "mw": 1280,
+     "pad": [
+      27,
+      0,
+      3,
+      0
      ]
     }
+   ],
+   "look": {
+    "pad": {
+     "t": 4,
+     "b": 1
+    }
+   },
+   "pad": [
+    4,
+    1
    ]
   },
   {
@@ -495,7 +676,7 @@
           "b": {
            "f": "label",
            "w": "400",
-           "c": "ink-900",
+           "c": "wp-black",
            "s": 35
           }
          }
@@ -505,8 +686,11 @@
          "html": "<p>900 Chestnut St, San Carlos, CA 94070, United States. <a href=\"https://goo.gl/maps/DEsRQwXp4iKzqoZx6\" rel=\"noopener\" target=\"_blank\">Google Maps</a></p>",
          "look": {
           "m": {
+           "pad": {
+            "l": 14
+           },
            "bl": 1,
-           "blc": "teal-700"
+           "blc": "wp-teal"
           }
          }
         },
@@ -518,7 +702,8 @@
          "t": "text",
          "html": "<p>Basketball Courts (2)<br/>\nTennis Courts (3)<br/>\nBocce Ball Courts (3)<br/>\nSoccer Fields (2)<br/>\nBaseball Diamond<br/>\nSoftball Diamond<br/>\nStadium Bleachers<br/>\nPicnic Tables and BBQ<br/>\nHorseshoe Pits<br/>\nPlaygrounds<br/>\nWater Splashpad<br/>\nSand Bars</p>"
         }
-       ]
+       ],
+       "pct": 47.266
       },
       {
        "w": "1/2",
@@ -575,7 +760,10 @@
            "alt": "Yoga for Every Body"
           }
          ],
-         "slider": true
+         "slider": true,
+         "hide": [
+          "phone"
+         ]
         },
         {
          "t": "image",
@@ -586,10 +774,23 @@
           "desktop"
          ]
         }
-       ]
+       ],
+       "pct": 47.266
       }
+     ],
+     "rw": 93.7,
+     "mw": 1280,
+     "pad": [
+      27,
+      0,
+      27,
+      0
      ]
     }
+   ],
+   "pad": [
+    55,
+    55
    ]
   },
   {
@@ -602,10 +803,34 @@
         {
          "t": "divider"
         }
-       ]
+       ],
+       "pct": 100.0
       }
+     ],
+     "look": {
+      "pad": {
+       "b": 3
+      }
+     },
+     "rw": 80.01,
+     "mw": 1280,
+     "pad": [
+      27,
+      0,
+      3,
+      0
      ]
     }
+   ],
+   "look": {
+    "pad": {
+     "t": 4,
+     "b": 1
+    }
+   },
+   "pad": [
+    4,
+    1
    ]
   },
   {
@@ -622,7 +847,7 @@
           "b": {
            "f": "label",
            "w": "400",
-           "c": "ink-900",
+           "c": "wp-black",
            "s": 35
           }
          }
@@ -632,8 +857,11 @@
          "html": "<p>48 Bay Vw Dr, San Carlos, CA 94070, USA. <a href=\"https://goo.gl/maps/EbhKpLDj5ZMESYXJ6\" rel=\"noopener\" target=\"_blank\">Google Maps</a>.</p>",
          "look": {
           "m": {
+           "pad": {
+            "l": 14
+           },
            "bl": 1,
-           "blc": "teal-700"
+           "blc": "wp-teal"
           }
          }
         },
@@ -645,7 +873,8 @@
          "t": "text",
          "html": "<p>Grasslands<br/>\nBoulder Landscapes<br/>\nA Few Trees<br/>\nSeated Boulders<br/>\nWooden Play Structures<br/>\nWater Fountain</p>"
         }
-       ]
+       ],
+       "pct": 47.266
       },
       {
        "w": "1/2",
@@ -678,7 +907,10 @@
            "alt": ""
           }
          ],
-         "slider": true
+         "slider": true,
+         "hide": [
+          "phone"
+         ]
         },
         {
          "t": "image",
@@ -689,10 +921,23 @@
           "desktop"
          ]
         }
-       ]
+       ],
+       "pct": 47.266
       }
+     ],
+     "rw": 93.7,
+     "mw": 1280,
+     "pad": [
+      27,
+      0,
+      27,
+      0
      ]
     }
+   ],
+   "pad": [
+    55,
+    55
    ]
   },
   {
@@ -705,10 +950,34 @@
         {
          "t": "divider"
         }
-       ]
+       ],
+       "pct": 100.0
       }
+     ],
+     "look": {
+      "pad": {
+       "b": 3
+      }
+     },
+     "rw": 80.01,
+     "mw": 1280,
+     "pad": [
+      27,
+      0,
+      3,
+      0
      ]
     }
+   ],
+   "look": {
+    "pad": {
+     "t": 4,
+     "b": 1
+    }
+   },
+   "pad": [
+    4,
+    1
    ]
   },
   {
@@ -725,7 +994,7 @@
           "b": {
            "f": "label",
            "w": "400",
-           "c": "ink-900",
+           "c": "wp-black",
            "s": 35
           }
          }
@@ -735,8 +1004,11 @@
          "html": "<p>1401 San Carlos Ave, San Carlos, CA 94070, United States. <a href=\"https://goo.gl/maps/fbeYEB5T3HzEcTFv9\" rel=\"noopener\" target=\"_blank\">Google Maps</a>.</p>",
          "look": {
           "m": {
+           "pad": {
+            "l": 14
+           },
            "bl": 1,
-           "blc": "teal-700"
+           "blc": "wp-teal"
           }
          }
         },
@@ -748,7 +1020,8 @@
          "t": "text",
          "html": "<p>Dog Play Structures<br/>\nFully-fenced<br/>\nPicnic Tables<br/>\nDirt Ground<br/>\nBenches<br/>\nUnique Trees</p>"
         }
-       ]
+       ],
+       "pct": 47.266
       },
       {
        "w": "1/2",
@@ -769,7 +1042,10 @@
            "alt": ""
           }
          ],
-         "slider": true
+         "slider": true,
+         "hide": [
+          "phone"
+         ]
         },
         {
          "t": "image",
@@ -780,10 +1056,23 @@
           "desktop"
          ]
         }
-       ]
+       ],
+       "pct": 47.266
       }
+     ],
+     "rw": 93.7,
+     "mw": 1280,
+     "pad": [
+      27,
+      0,
+      27,
+      0
      ]
     }
+   ],
+   "pad": [
+    55,
+    55
    ]
   },
   {
@@ -796,10 +1085,34 @@
         {
          "t": "divider"
         }
-       ]
+       ],
+       "pct": 100.0
       }
+     ],
+     "look": {
+      "pad": {
+       "b": 3
+      }
+     },
+     "rw": 80.01,
+     "mw": 1280,
+     "pad": [
+      27,
+      0,
+      3,
+      0
      ]
     }
+   ],
+   "look": {
+    "pad": {
+     "t": 4,
+     "b": 1
+    }
+   },
+   "pad": [
+    4,
+    1
    ]
   },
   {
@@ -816,7 +1129,7 @@
           "b": {
            "f": "label",
            "w": "400",
-           "c": "ink-900",
+           "c": "wp-black",
            "s": 35
           }
          }
@@ -826,8 +1139,11 @@
          "html": "<p>1000 Crestview Dr, San Carlos, CA 94070, United States. <a href=\"https://goo.gl/maps/bPwpkCqDBgwkR7AD6\" rel=\"noopener\" target=\"_blank\">Google Maps.</a></p>",
          "look": {
           "m": {
+           "pad": {
+            "l": 14
+           },
            "bl": 1,
-           "blc": "teal-700"
+           "blc": "wp-teal"
           }
          }
         },
@@ -839,7 +1155,8 @@
          "t": "text",
          "html": "<p>Soccer Field<br/>\nBasketball Court<br/>\nRubber Track<br/>\nPlaygrounds for All Ages<br/>\nPicnic Tables and BBQs<br/>\nRestrooms</p>"
         }
-       ]
+       ],
+       "pct": 47.266
       },
       {
        "w": "1/2",
@@ -868,7 +1185,10 @@
            "alt": ""
           }
          ],
-         "slider": true
+         "slider": true,
+         "hide": [
+          "phone"
+         ]
         },
         {
          "t": "image",
@@ -879,10 +1199,23 @@
           "desktop"
          ]
         }
-       ]
+       ],
+       "pct": 47.266
       }
+     ],
+     "rw": 93.7,
+     "mw": 1280,
+     "pad": [
+      27,
+      0,
+      27,
+      0
      ]
     }
+   ],
+   "pad": [
+    55,
+    55
    ]
   },
   {
@@ -895,10 +1228,34 @@
         {
          "t": "divider"
         }
-       ]
+       ],
+       "pct": 100.0
       }
+     ],
+     "look": {
+      "pad": {
+       "b": 3
+      }
+     },
+     "rw": 80.01,
+     "mw": 1280,
+     "pad": [
+      27,
+      0,
+      3,
+      0
      ]
     }
+   ],
+   "look": {
+    "pad": {
+     "t": 4,
+     "b": 1
+    }
+   },
+   "pad": [
+    4,
+    1
    ]
   },
   {
@@ -915,7 +1272,7 @@
           "b": {
            "f": "label",
            "w": "400",
-           "c": "ink-900",
+           "c": "wp-black",
            "s": 35
           }
          }
@@ -925,8 +1282,11 @@
          "html": "<p>3000 Eaton Ave, San Carlos, CA 94070, USA. <a href=\"https://goo.gl/maps/yaoQGRijygK2rNb26\" rel=\"noopener\" target=\"_blank\">Google Maps</a>.</p>",
          "look": {
           "m": {
+           "pad": {
+            "l": 14
+           },
            "bl": 1,
-           "blc": "teal-700"
+           "blc": "wp-teal"
           }
          }
         },
@@ -938,7 +1298,8 @@
          "t": "text",
          "html": "<p>Hiking Trails<br/>\nClear Paths<br/>\nWooden Bridges<br/>\nWild Flora<br/>\nAmazing Views<br/>\nLabyrinth<br/>\nTrail Maps and Signs<br/>\nStreet Parking</p>"
         }
-       ]
+       ],
+       "pct": 47.266
       },
       {
        "w": "1/2",
@@ -959,7 +1320,10 @@
            "alt": ""
           }
          ],
-         "slider": true
+         "slider": true,
+         "hide": [
+          "phone"
+         ]
         },
         {
          "t": "image",
@@ -970,10 +1334,23 @@
           "desktop"
          ]
         }
-       ]
+       ],
+       "pct": 47.266
       }
+     ],
+     "rw": 93.7,
+     "mw": 1280,
+     "pad": [
+      27,
+      0,
+      27,
+      0
      ]
     }
+   ],
+   "pad": [
+    55,
+    55
    ]
   },
   {
@@ -986,10 +1363,46 @@
         {
          "t": "divider"
         }
-       ]
+       ],
+       "look": {
+        "pad": {
+         "r": 14,
+         "l": 14
+        }
+       },
+       "pad": [
+        0,
+        14,
+        0,
+        14
+       ],
+       "pct": 100.0
       }
+     ],
+     "look": {
+      "pad": {
+       "b": 3
+      }
+     },
+     "rw": 80.01,
+     "mw": 1280,
+     "pad": [
+      27,
+      0,
+      3,
+      0
      ]
     }
+   ],
+   "look": {
+    "pad": {
+     "t": 4,
+     "b": 1
+    }
+   },
+   "pad": [
+    4,
+    1
    ]
   },
   {
@@ -1006,7 +1419,7 @@
           "b": {
            "f": "label",
            "w": "400",
-           "c": "ink-900",
+           "c": "wp-black",
            "s": 35
           }
          }
@@ -1016,8 +1429,11 @@
          "html": "<p>3000 Eaton Ave, San Carlos, CA 94070, USA. <a href=\"https://goo.gl/maps/ba8wBvcc2Zj1NFcU6\" rel=\"noopener\" target=\"_blank\">Google Maps</a>.</p>",
          "look": {
           "m": {
+           "pad": {
+            "l": 14
+           },
            "bl": 1,
-           "blc": "teal-700"
+           "blc": "wp-teal"
           }
          }
         },
@@ -1029,7 +1445,8 @@
          "t": "text",
          "html": "<p>Small Stage<br/>\nPicnic Tables<br/>\nBenches<br/>\nConcrete Paths<br/>\nGrass Patches<br/>\nSmall Monument<br/>\nNight Lights<br/>\nCity Guide</p>"
         }
-       ]
+       ],
+       "pct": 47.266
       },
       {
        "w": "1/2",
@@ -1050,7 +1467,10 @@
            "alt": ""
           }
          ],
-         "slider": true
+         "slider": true,
+         "hide": [
+          "phone"
+         ]
         },
         {
          "t": "image",
@@ -1061,10 +1481,23 @@
           "desktop"
          ]
         }
-       ]
+       ],
+       "pct": 47.266
       }
+     ],
+     "rw": 93.7,
+     "mw": 1280,
+     "pad": [
+      27,
+      0,
+      27,
+      0
      ]
     }
+   ],
+   "pad": [
+    55,
+    55
    ]
   },
   {
@@ -1077,10 +1510,34 @@
         {
          "t": "divider"
         }
-       ]
+       ],
+       "pct": 100.0
       }
+     ],
+     "look": {
+      "pad": {
+       "b": 3
+      }
+     },
+     "rw": 80.01,
+     "mw": 1280,
+     "pad": [
+      27,
+      0,
+      3,
+      0
      ]
     }
+   ],
+   "look": {
+    "pad": {
+     "t": 4,
+     "b": 1
+    }
+   },
+   "pad": [
+    4,
+    1
    ]
   },
   {
@@ -1097,7 +1554,7 @@
           "b": {
            "f": "label",
            "w": "400",
-           "c": "ink-900",
+           "c": "wp-black",
            "s": 35
           }
          }
@@ -1107,8 +1564,11 @@
          "html": "<p>2757 Melendy Dr, San Carlos, CA 94070, USA. <a href=\"https://goo.gl/maps/ksgNvUB1GrMDP91i9\" rel=\"noopener\" target=\"_blank\">Google Maps</a>.</p>",
          "look": {
           "m": {
+           "pad": {
+            "l": 14
+           },
            "bl": 1,
-           "blc": "teal-700"
+           "blc": "wp-teal"
           }
          }
         },
@@ -1120,7 +1580,8 @@
          "t": "text",
          "html": "<p>With Parking<br/>\nPartially Fenced<br/>\nHiking Trails<br/>\nFlat Area for Dogs</p>"
         }
-       ]
+       ],
+       "pct": 47.266
       },
       {
        "w": "1/2",
@@ -1141,7 +1602,10 @@
            "alt": ""
           }
          ],
-         "slider": true
+         "slider": true,
+         "hide": [
+          "phone"
+         ]
         },
         {
          "t": "image",
@@ -1152,10 +1616,23 @@
           "desktop"
          ]
         }
-       ]
+       ],
+       "pct": 47.266
       }
+     ],
+     "rw": 93.7,
+     "mw": 1280,
+     "pad": [
+      27,
+      0,
+      27,
+      0
      ]
     }
+   ],
+   "pad": [
+    55,
+    55
    ]
   },
   {
@@ -1168,10 +1645,34 @@
         {
          "t": "divider"
         }
-       ]
+       ],
+       "pct": 100.0
       }
+     ],
+     "look": {
+      "pad": {
+       "b": 3
+      }
+     },
+     "rw": 80.01,
+     "mw": 1280,
+     "pad": [
+      27,
+      0,
+      3,
+      0
      ]
     }
+   ],
+   "look": {
+    "pad": {
+     "t": 4,
+     "b": 1
+    }
+   },
+   "pad": [
+    4,
+    1
    ]
   },
   {
@@ -1188,7 +1689,7 @@
           "b": {
            "f": "label",
            "w": "400",
-           "c": "ink-900",
+           "c": "wp-black",
            "s": 35
           }
          }
@@ -1198,8 +1699,11 @@
          "html": "<p>3000 Eaton Ave, San Carlos, CA 94070, USA. <a href=\"https://goo.gl/maps/KYmtCWEqCo9K6WzE9\" rel=\"noopener\" target=\"_blank\">Google Maps.</a></p>",
          "look": {
           "m": {
+           "pad": {
+            "l": 14
+           },
            "bl": 1,
-           "blc": "teal-700"
+           "blc": "wp-teal"
           }
          }
         },
@@ -1211,7 +1715,8 @@
          "t": "text",
          "html": "<p>Softball Diamonds (2)<br/>\nTennis Courts (5)<br/>\nSoccer Fields (2)<br/>\nPicnic Tables<br/>\nFully-Fenced Playgrounds<br/>\nJogging Paths<br/>\nRestrooms<br/>\nWater Fountains</p>"
         }
-       ]
+       ],
+       "pct": 47.266
       },
       {
        "w": "1/2",
@@ -1248,7 +1753,10 @@
            "alt": ""
           }
          ],
-         "slider": true
+         "slider": true,
+         "hide": [
+          "phone"
+         ]
         },
         {
          "t": "image",
@@ -1259,10 +1767,23 @@
           "desktop"
          ]
         }
-       ]
+       ],
+       "pct": 47.266
       }
+     ],
+     "rw": 93.7,
+     "mw": 1280,
+     "pad": [
+      27,
+      0,
+      27,
+      0
      ]
     }
+   ],
+   "pad": [
+    55,
+    55
    ]
   },
   {
@@ -1275,10 +1796,46 @@
         {
          "t": "divider"
         }
-       ]
+       ],
+       "look": {
+        "pad": {
+         "r": 14,
+         "l": 14
+        }
+       },
+       "pad": [
+        0,
+        14,
+        0,
+        14
+       ],
+       "pct": 100.0
       }
+     ],
+     "look": {
+      "pad": {
+       "b": 3
+      }
+     },
+     "rw": 80.01,
+     "mw": 1280,
+     "pad": [
+      27,
+      0,
+      3,
+      0
      ]
     }
+   ],
+   "look": {
+    "pad": {
+     "t": 4,
+     "b": 1
+    }
+   },
+   "pad": [
+    4,
+    1
    ]
   },
   {
@@ -1295,7 +1852,7 @@
           "b": {
            "f": "label",
            "w": "400",
-           "c": "ink-900",
+           "c": "wp-black",
            "s": 35
           }
          }
@@ -1305,8 +1862,11 @@
          "html": "<p>280 Hillcrest Rd, San Carlos, CA 94070, United States. <a href=\"https://goo.gl/maps/oiExXxYT1eXJGP528\" rel=\"noopener\" target=\"_blank\">Google Maps.</a></p>",
          "look": {
           "m": {
+           "pad": {
+            "l": 14
+           },
            "bl": 1,
-           "blc": "teal-700"
+           "blc": "wp-teal"
           }
          }
         },
@@ -1318,7 +1878,8 @@
          "t": "text",
          "html": "<p>Basketball - Halfcourt<br/>\nPlayground<br/>\nFully-fenced Park<br/>\nConcrete Paths<br/>\nPicnic Tables</p>"
         }
-       ]
+       ],
+       "pct": 47.266
       },
       {
        "w": "1/2",
@@ -1347,7 +1908,10 @@
            "alt": ""
           }
          ],
-         "slider": true
+         "slider": true,
+         "hide": [
+          "phone"
+         ]
         },
         {
          "t": "image",
@@ -1358,10 +1922,23 @@
           "desktop"
          ]
         }
-       ]
+       ],
+       "pct": 47.266
       }
+     ],
+     "rw": 93.7,
+     "mw": 1280,
+     "pad": [
+      27,
+      0,
+      27,
+      0
      ]
     }
+   ],
+   "pad": [
+    55,
+    55
    ]
   },
   {
@@ -1374,10 +1951,34 @@
         {
          "t": "divider"
         }
-       ]
+       ],
+       "pct": 100.0
       }
+     ],
+     "look": {
+      "pad": {
+       "b": 3
+      }
+     },
+     "rw": 80.01,
+     "mw": 1280,
+     "pad": [
+      27,
+      0,
+      3,
+      0
      ]
     }
+   ],
+   "look": {
+    "pad": {
+     "t": 4,
+     "b": 1
+    }
+   },
+   "pad": [
+    4,
+    1
    ]
   },
   {
@@ -1394,7 +1995,7 @@
           "b": {
            "f": "label",
            "w": "400",
-           "c": "ink-900",
+           "c": "wp-black",
            "s": 35
           }
          }
@@ -1404,8 +2005,11 @@
          "html": "<p><span>503 Old County Rd, San Carlos, CA 94070, United States</span>. <a href=\"https://goo.gl/maps/jpyEFXfzXvTqTi1r6\" rel=\"noopener\" target=\"_blank\">Google Maps.</a></p>",
          "look": {
           "m": {
+           "pad": {
+            "l": 14
+           },
            "bl": 1,
-           "blc": "teal-700"
+           "blc": "wp-teal"
           }
          }
         },
@@ -1417,7 +2021,8 @@
          "t": "text",
          "html": "<p>Baseball Diamond<br/>\nBleachers<br/>\nBasketball Court<br/>\nSoccer Fields(2)<br/>\nPlayground for Toddlers<br/>\nPlayground for Kids<br/>\nWater Splashpad<br/>\nPicnic Tables and BBQs</p>"
         }
-       ]
+       ],
+       "pct": 47.266
       },
       {
        "w": "1/2",
@@ -1458,7 +2063,10 @@
            "alt": ""
           }
          ],
-         "slider": true
+         "slider": true,
+         "hide": [
+          "phone"
+         ]
         },
         {
          "t": "image",
@@ -1469,10 +2077,23 @@
           "desktop"
          ]
         }
-       ]
+       ],
+       "pct": 47.266
       }
+     ],
+     "rw": 93.7,
+     "mw": 1280,
+     "pad": [
+      27,
+      0,
+      27,
+      0
      ]
     }
+   ],
+   "pad": [
+    55,
+    55
    ]
   },
   {
@@ -1485,10 +2106,34 @@
         {
          "t": "divider"
         }
-       ]
+       ],
+       "pct": 100.0
       }
+     ],
+     "look": {
+      "pad": {
+       "b": 3
+      }
+     },
+     "rw": 80.01,
+     "mw": 1280,
+     "pad": [
+      27,
+      0,
+      3,
+      0
      ]
     }
+   ],
+   "look": {
+    "pad": {
+     "t": 4,
+     "b": 1
+    }
+   },
+   "pad": [
+    4,
+    1
    ]
   },
   {
@@ -1505,7 +2150,7 @@
           "b": {
            "f": "label",
            "w": "400",
-           "c": "ink-900",
+           "c": "wp-black",
            "s": 35
           }
          }
@@ -1515,8 +2160,11 @@
          "html": "<p>400 Crestview Dr, San Carlos, CA 94070, United States. <a href=\"https://goo.gl/maps/ccdTgfcE8nnBSd8B9\" rel=\"noopener\" target=\"_blank\">Google Maps.</a></p>",
          "look": {
           "m": {
+           "pad": {
+            "l": 14
+           },
            "bl": 1,
-           "blc": "teal-700"
+           "blc": "wp-teal"
           }
          }
         },
@@ -1528,7 +2176,8 @@
          "t": "text",
          "html": "<p>Grasslands<br/>\nScattered Trees<br/>\nWild Flora and Fauna<br/>\nHiking Trails<br/>\nBeside Vista Park<br/>\nSpectacular Views</p>"
         }
-       ]
+       ],
+       "pct": 47.266
       },
       {
        "w": "1/2",
@@ -1545,7 +2194,10 @@
            "alt": "North Crestview Park Beverly Terrace San Carlos CA 94070"
           }
          ],
-         "slider": true
+         "slider": true,
+         "hide": [
+          "phone"
+         ]
         },
         {
          "t": "image",
@@ -1556,10 +2208,23 @@
           "desktop"
          ]
         }
-       ]
+       ],
+       "pct": 47.266
       }
+     ],
+     "rw": 93.7,
+     "mw": 1280,
+     "pad": [
+      27,
+      0,
+      27,
+      0
      ]
     }
+   ],
+   "pad": [
+    55,
+    55
    ]
   },
   {
@@ -1572,10 +2237,34 @@
         {
          "t": "divider"
         }
-       ]
+       ],
+       "pct": 100.0
       }
+     ],
+     "look": {
+      "pad": {
+       "b": 3
+      }
+     },
+     "rw": 80.01,
+     "mw": 1280,
+     "pad": [
+      27,
+      0,
+      3,
+      0
      ]
     }
+   ],
+   "look": {
+    "pad": {
+     "t": 4,
+     "b": 1
+    }
+   },
+   "pad": [
+    4,
+    1
    ]
   },
   {
@@ -1592,7 +2281,7 @@
           "b": {
            "f": "label",
            "w": "400",
-           "c": "ink-900",
+           "c": "wp-black",
            "s": 35
           }
          }
@@ -1602,8 +2291,11 @@
          "html": "<p>400 Crestview Dr, San Carlos, CA 94070, United States. <a href=\"https://goo.gl/maps/1Nt7hUJhyDxqh4JQ8\" rel=\"noopener\" target=\"_blank\">Google Maps.</a></p>",
          "look": {
           "m": {
+           "pad": {
+            "l": 14
+           },
            "bl": 1,
-           "blc": "teal-700"
+           "blc": "wp-teal"
           }
          }
         },
@@ -1615,7 +2307,8 @@
          "t": "text",
          "html": "<p>Spectacular Views<br/>\nHiking Trails<br/>\nWild Flora<br/>\nPicnic Tables<br/>\nBenches</p>"
         }
-       ]
+       ],
+       "pct": 47.266
       },
       {
        "w": "1/2",
@@ -1660,7 +2353,10 @@
            "alt": ""
           }
          ],
-         "slider": true
+         "slider": true,
+         "hide": [
+          "phone"
+         ]
         },
         {
          "t": "image",
@@ -1671,10 +2367,23 @@
           "desktop"
          ]
         }
-       ]
+       ],
+       "pct": 47.266
       }
+     ],
+     "rw": 93.7,
+     "mw": 1280,
+     "pad": [
+      27,
+      0,
+      27,
+      0
      ]
     }
+   ],
+   "pad": [
+    55,
+    55
    ]
   },
   {
@@ -1687,10 +2396,34 @@
         {
          "t": "divider"
         }
-       ]
+       ],
+       "pct": 100.0
       }
+     ],
+     "look": {
+      "pad": {
+       "b": 3
+      }
+     },
+     "rw": 80.01,
+     "mw": 1280,
+     "pad": [
+      27,
+      0,
+      3,
+      0
      ]
     }
+   ],
+   "look": {
+    "pad": {
+     "t": 4,
+     "b": 1
+    }
+   },
+   "pad": [
+    4,
+    1
    ]
   },
   {
@@ -1707,7 +2440,7 @@
           "b": {
            "f": "label",
            "w": "400",
-           "c": "ink-900",
+           "c": "wp-black",
            "s": 35
           }
          }
@@ -1717,8 +2450,11 @@
          "html": "<p>Redwood City, CA 94062. <a href=\"https://goo.gl/maps/pZAeJbfGdDxjn4cz5\" rel=\"noopener\" target=\"_blank\">Google Maps.</a></p>",
          "look": {
           "m": {
+           "pad": {
+            "l": 14
+           },
            "bl": 1,
-           "blc": "teal-700"
+           "blc": "wp-teal"
           }
          }
         },
@@ -1730,7 +2466,8 @@
          "t": "text",
          "html": "<p>Spectacular Views<br/>\nHiking Trails<br/>\nWild Flora<br/>\nPicnic Tables<br/>\nRestrooms</p>"
         }
-       ]
+       ],
+       "pct": 47.266
       },
       {
        "w": "1/2",
@@ -1759,7 +2496,10 @@
            "alt": ""
           }
          ],
-         "slider": true
+         "slider": true,
+         "hide": [
+          "phone"
+         ]
         },
         {
          "t": "image",
@@ -1770,10 +2510,23 @@
           "desktop"
          ]
         }
-       ]
+       ],
+       "pct": 47.266
       }
+     ],
+     "rw": 93.7,
+     "mw": 1280,
+     "pad": [
+      27,
+      0,
+      27,
+      0
      ]
     }
+   ],
+   "pad": [
+    55,
+    55
    ]
   },
   {
@@ -1786,10 +2539,34 @@
         {
          "t": "divider"
         }
-       ]
+       ],
+       "pct": 100.0
       }
+     ],
+     "look": {
+      "pad": {
+       "b": 3
+      }
+     },
+     "rw": 80.01,
+     "mw": 1280,
+     "pad": [
+      27,
+      0,
+      3,
+      0
      ]
     }
+   ],
+   "look": {
+    "pad": {
+     "t": 4,
+     "b": 1
+    }
+   },
+   "pad": [
+    4,
+    1
    ]
   },
   {
@@ -1806,7 +2583,7 @@
           "b": {
            "f": "label",
            "w": "400",
-           "c": "ink-900",
+           "c": "wp-black",
            "s": 35
           }
          }
@@ -1816,8 +2593,11 @@
          "html": "<p>10 Old Stage Coach Rd, Redwood City, CA 94062, United States. <a href=\"https://goo.gl/maps/M2xbGzpfgkSHMLbs7\" rel=\"noopener\" target=\"_blank\">Google Maps.</a></p>",
          "look": {
           "m": {
+           "pad": {
+            "l": 14
+           },
            "bl": 1,
-           "blc": "teal-700"
+           "blc": "wp-teal"
           }
          }
         },
@@ -1829,7 +2609,8 @@
          "t": "text",
          "html": "<p>Spectacular Views<br/>Hiking Trails<br/>Equestrian Trails<br/>Wild Flora<br/>Picnic Tables<br/>Restrooms</p>"
         }
-       ]
+       ],
+       "pct": 47.266
       },
       {
        "w": "1/2",
@@ -1858,7 +2639,10 @@
            "alt": ""
           }
          ],
-         "slider": true
+         "slider": true,
+         "hide": [
+          "phone"
+         ]
         },
         {
          "t": "image",
@@ -1869,10 +2653,23 @@
           "desktop"
          ]
         }
-       ]
+       ],
+       "pct": 47.266
       }
+     ],
+     "rw": 93.7,
+     "mw": 1280,
+     "pad": [
+      27,
+      0,
+      27,
+      0
      ]
     }
+   ],
+   "pad": [
+    55,
+    55
    ]
   },
   {
@@ -1888,7 +2685,8 @@
          "alt": "",
          "href": ""
         }
-       ]
+       ],
+       "pct": 47.224
       },
       {
        "w": "1/2",
@@ -1919,10 +2717,23 @@
          "text": "Contact US",
          "href": "https://sancarloslife.com/one-of-the-best-realtor-teams-in-san-carlos-ca/"
         }
-       ]
+       ],
+       "pct": 47.224
       }
+     ],
+     "rw": 91.0,
+     "mw": 1280,
+     "pad": [
+      27,
+      0,
+      27,
+      0
      ]
     }
+   ],
+   "pad": [
+    55,
+    55
    ]
   },
   {
@@ -1933,13 +2744,56 @@
        "w": "4/4",
        "items": [
         {
-         "t": "text",
-         "html": "<section class=\"scl-faq\">\n<p class=\"scl-label\">PARKS &amp; <span class=\"navy\">TRAILS</span></p>\n<details>\n<summary>What are the best parks in San Carlos?</summary>\n<p>It depends on what you want to do. Burton Park is the city's community hub — events, fields, playground. Arguello and Laureola are good for picnics and casual hangs. Highlands has athletic facilities. Big Canyon and Vista Park are where you go when you actually want to hike.</p>\n</details>\n<details>\n<summary>Which San Carlos park is best for families?</summary>\n<p>Burton Park is the default — big playground, room to run, restrooms, regular events. Arguello, Laureola, and Highlands also have strong playgrounds and family setups. Check current amenities and reservation rules before planning a birthday party there.</p>\n</details>\n<details>\n<summary>Are there hiking trails in San Carlos?</summary>\n<p>Yes. Big Canyon Park, North Crestview, Vista Park, and Eaton Park all have trails with varying difficulty. Hillside neighborhoods give you direct trailhead access. For longer hikes, Edgewood and Pulgas Ridge are a short drive away.</p>\n</details>\n<details>\n<summary>Are there dog-friendly parks?</summary>\n<p>Heather Dog Exercise Area is the dedicated off-leash spot most locals know. Most other parks are on-leash. Check current rules and conditions before going — fencing, parking, and posted hours can change.</p>\n</details>\n<details>\n<summary>Can I reserve park facilities?</summary>\n<p>Some facilities can be reserved through the City of San Carlos. Availability, fees, and permit rules change, so confirm with the city before locking in a date for an event.</p>\n</details>\n<details>\n<summary>Which neighborhoods are closest to parks?</summary>\n<p>Howard Park is essentially next to Burton Park. Clearfield Park is close to Laureola. Hillside neighborhoods on the west side put you closer to trailheads at Big Canyon and Eaton. Most San Carlos neighborhoods have a park within easy walking distance — it's part of the city's design.</p>\n</details>\n<details>\n<summary>Why do parks matter when buying a home here?</summary>\n<p>Daily life. The park you walk to most weeks shapes your routine more than the one you visit twice a year. Proximity affects how often you actually use it, and that affects how you'll feel about the neighborhood after a couple of years.</p>\n</details>\n</section>"
+         "t": "faq",
+         "label": "PARKS & <span class=\"navy\">TRAILS</span>",
+         "items": [
+          {
+           "q": "What are the best parks in San Carlos?",
+           "html": "<p>It depends on what you want to do. Burton Park is the city's community hub — events, fields, playground. Arguello and Laureola are good for picnics and casual hangs. Highlands has athletic facilities. Big Canyon and Vista Park are where you go when you actually want to hike.</p>"
+          },
+          {
+           "q": "Which San Carlos park is best for families?",
+           "html": "<p>Burton Park is the default — big playground, room to run, restrooms, regular events. Arguello, Laureola, and Highlands also have strong playgrounds and family setups. Check current amenities and reservation rules before planning a birthday party there.</p>"
+          },
+          {
+           "q": "Are there hiking trails in San Carlos?",
+           "html": "<p>Yes. Big Canyon Park, North Crestview, Vista Park, and Eaton Park all have trails with varying difficulty. Hillside neighborhoods give you direct trailhead access. For longer hikes, Edgewood and Pulgas Ridge are a short drive away.</p>"
+          },
+          {
+           "q": "Are there dog-friendly parks?",
+           "html": "<p>Heather Dog Exercise Area is the dedicated off-leash spot most locals know. Most other parks are on-leash. Check current rules and conditions before going — fencing, parking, and posted hours can change.</p>"
+          },
+          {
+           "q": "Can I reserve park facilities?",
+           "html": "<p>Some facilities can be reserved through the City of San Carlos. Availability, fees, and permit rules change, so confirm with the city before locking in a date for an event.</p>"
+          },
+          {
+           "q": "Which neighborhoods are closest to parks?",
+           "html": "<p>Howard Park is essentially next to Burton Park. Clearfield Park is close to Laureola. Hillside neighborhoods on the west side put you closer to trailheads at Big Canyon and Eaton. Most San Carlos neighborhoods have a park within easy walking distance — it's part of the city's design.</p>"
+          },
+          {
+           "q": "Why do parks matter when buying a home here?",
+           "html": "<p>Daily life. The park you walk to most weeks shapes your routine more than the one you visit twice a year. Proximity affects how often you actually use it, and that affects how you'll feel about the neighborhood after a couple of years.</p>"
+          }
+         ]
         }
-       ]
+       ],
+       "pct": 100.0
       }
+     ],
+     "rw": 80.01,
+     "mw": 1280,
+     "pad": [
+      27,
+      0,
+      27,
+      0
      ]
     }
+   ],
+   "pad": [
+    55,
+    55
    ]
   },
   {
@@ -1953,7 +2807,12 @@
          "t": "image",
          "src": "https://sancarloslife.com/wp-content/uploads/2022/10/city-of-san-carlos-ca-logo.png",
          "alt": "",
-         "href": ""
+         "href": "",
+         "look": {
+          "m": {
+           "ta": "center"
+          }
+         }
         },
         {
          "t": "text",
@@ -1962,7 +2821,7 @@
           "b": {
            "f": "label",
            "w": "400",
-           "c": "ink-900",
+           "c": "wp-black",
            "s": 35
           },
           "m": {
@@ -1978,6 +2837,12 @@
          "t": "text",
          "html": "<p><strong>Visit</strong> | <a href=\"https://goo.gl/maps/WVoUAQeXrdHWxFXW7\" rel=\"noopener\" target=\"_blank\"><span class=\"dsm_icon_list_text\">600 Elm St, San Carlos, CA, United States, California</span></a><br/><strong>Call</strong> | <a href=\"tel:+16508024382\" rel=\"noopener\" target=\"_blank\"><span class=\"dsm_icon_list_text\">+1 650-802-4382</span></a><br/><strong>Email</strong> | <a href=\"mailto:recreation@cityofsancarlos.org\"><span class=\"dsm_icon_list_text\">recreation@cityofsancarlos.org</span></a></p>"
         }
+       ],
+       "pad": [
+        31,
+        0,
+        31,
+        0
        ]
       },
       {
@@ -2003,7 +2868,7 @@
                "s": 26
               },
               "h1": {
-               "c": "teal-700"
+               "c": "wp-gray"
               }
              }
             },
@@ -2046,7 +2911,7 @@
                "s": 26
               },
               "h1": {
-               "c": "teal-700"
+               "c": "wp-gray"
               }
              }
             },
@@ -2089,7 +2954,17 @@
     }
    ],
    "id": "scprd",
-   "bg": "https://sancarloslife.com/wp-content/uploads/filoli-gardens-6.jpg"
+   "pad": [
+    55,
+    55
+   ],
+   "bgfit": [
+    "cover",
+    "0% 50%"
+   ],
+   "bg": "https://sancarloslife.com/wp-content/uploads/2022/06/filoli-gardens-6.jpg",
+   "veil": "none"
   }
- ]
+ ],
+ "bare": true
 }

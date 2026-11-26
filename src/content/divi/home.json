@@ -1,0 +1,1130 @@
+{
+ "slug": "home",
+ "title": "San Carlos Life",
+ "wpId": 2,
+ "modified": "2026-11-01T14:36:42",
+ "sections": [
+  {
+   "full": true,
+   "rows": [
+    {
+     "cols": [
+      {
+       "w": "1/1",
+       "items": [
+        {
+         "t": "embed",
+         "src": "https://player.vimeo.com/video/882272881?muted=1&autoplay=1&loop=1&autopause=1&controls=0&dnt=1",
+         "title": "Vabrato Real Estate - Mark Martinho and Viv Kelvin",
+         "bg": "https://sancarloslife.com/wp-content/uploads/2022/11/san-carlos-ca-background-bay-area-view.jpg"
+        },
+        {
+         "t": "hero",
+         "title": "",
+         "subtitle": "",
+         "buttons": [
+          {
+           "text": "Scroll down",
+           "href": "#cityofgoodliving"
+          }
+         ],
+         "lead": "This is San Carlos Life for San Carlos, California 94070",
+         "signup": true,
+         "hide": [
+          "phone"
+         ],
+         "poster": "https://sancarloslife.com/wp-content/uploads/san-carlos-ca-background-bay-area-view.jpg"
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "pad": [
+    0,
+    0
+   ]
+  },
+  {
+   "rows": [
+    {
+     "cols": [
+      {
+       "w": "4/4",
+       "items": [
+        {
+         "t": "heading",
+         "level": 1,
+         "text": "San Carlos Life for San Carlos CA, 94070",
+         "hide": [
+          "desktop"
+         ],
+         "look": {
+          "h1": {
+           "f": "sans",
+           "s": 14,
+           "ta": "center"
+          },
+          "h2": {
+           "f": "sans",
+           "s": 14,
+           "ta": "center"
+          },
+          "h3": {
+           "f": "sans",
+           "s": 14,
+           "ta": "center"
+          },
+          "h4": {
+           "f": "sans",
+           "s": 14,
+           "ta": "center"
+          },
+          "h5": {
+           "f": "sans",
+           "s": 14,
+           "ta": "center"
+          },
+          "h6": {
+           "f": "sans",
+           "s": 14,
+           "ta": "center"
+          }
+         }
+        },
+        {
+         "t": "button",
+         "text": "ABOUT SAN CARLOS",
+         "href": "https://sancarloslife.com/about-san-carlos/"
+        },
+        {
+         "t": "button",
+         "text": "ABOUT MARK & VIV",
+         "href": "https://sancarloslife.com/best-realtors-in-san-carlos-ca/"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "cols": [
+      {
+       "w": "1/4",
+       "items": []
+      },
+      {
+       "w": "1/2",
+       "items": [
+        {
+         "t": "signup"
+        }
+       ]
+      },
+      {
+       "w": "1/4",
+       "items": []
+      }
+     ],
+     "hide": [
+      "desktop"
+     ]
+    }
+   ],
+   "hide": [
+    "desktop"
+   ],
+   "look": {
+    "bg": "white"
+   },
+   "bg": "https://sancarloslife.com/wp-content/uploads/2022/11/san-carlos-ca-background-bay-area-view.jpg",
+   "veil": {
+    "c": "white",
+    "a": 0.49
+   }
+  },
+  {
+   "rows": [
+    {
+     "cols": [
+      {
+       "w": "4/4",
+       "items": [
+        {
+         "t": "text",
+         "html": "<h3 style=\"text-align: center;\"><span style=\"color: #0F806F;\">ABOUT </span>SAN CARLOS</h3>",
+         "look": {
+          "h2": {
+           "f": "label",
+           "tt": "uppercase",
+           "s": 36
+          }
+         }
+        }
+       ],
+       "pct": 100.0
+      }
+     ],
+     "rw": 80.01,
+     "mw": 1280,
+     "pad": [
+      27,
+      0,
+      27,
+      0
+     ]
+    },
+    {
+     "cols": [
+      {
+       "w": "1/2",
+       "items": [
+        {
+         "t": "text",
+         "html": "<p>The City of Good Living</p>",
+         "look": {
+          "m": {
+           "pad": {
+            "b": 0
+           }
+          },
+          "b": {
+           "f": "heading",
+           "w": "400",
+           "s": 35,
+           "ps": 35
+          }
+         }
+        },
+        {
+         "t": "text",
+         "html": "<p>San Carlos CA is home to over 30,000 people comprised mostly of professionals working in the management, technology, finance, and media arts sector. Its residents enjoy easy access to employment hubs like San Francisco and Silicon Valley.</p>\n<p>The schools in San Carlos are among the highest-ranking in the state, and its quiet neighborhoods are perfect for peaceful living, long walks and bicycle rides. This is a town with a blend of both modern and classic charm and varying topography. Residents have the choice of living in the flats of San Carlos close to downtown or in rolling green hills with breathtaking views of the Bay and the surrounding cities.</p>\n<p>On the weekends, residents can enjoy going to parks, recreational facilities, spend some leisure time shopping or eating in its quaint downtown. It’s also just a short trip to the beach, many hiking trails or a wide array of entertainment found in surrounding communities.</p>",
+         "look": {
+          "b": {
+           "s": 16
+          }
+         }
+        }
+       ],
+       "pct": 47.266
+      },
+      {
+       "w": "1/2",
+       "items": [
+        {
+         "t": "image",
+         "src": "https://sancarloslife.com/wp-content/uploads/2022/11/san-carlos-ca-mark-martinho-and-viv-kelvin-of-vabrato-real-estate-services-g.jpg",
+         "alt": "",
+         "href": "",
+         "look": {
+          "m": {
+           "ta": "right"
+          }
+         }
+        }
+       ],
+       "pct": 47.266
+      }
+     ],
+     "look": {
+      "pad": {
+       "r": 0,
+       "l": 0
+      }
+     },
+     "rw": 93.7,
+     "mw": 1280,
+     "pad": [
+      27,
+      0,
+      27,
+      0
+     ]
+    }
+   ],
+   "id": "cityofgoodliving",
+   "look": {
+    "pad": {
+     "b": 3
+    }
+   },
+   "pad": [
+    55,
+    3
+   ]
+  },
+  {
+   "rows": [
+    {
+     "cols": [
+      {
+       "w": "4/4",
+       "items": [
+        {
+         "t": "text",
+         "html": "<h3 style=\"text-align: center;\"><span class=\"blue\">MEET VIV</span> AND MARK</h3>"
+        }
+       ],
+       "pct": 100.0
+      }
+     ],
+     "rw": 80.01,
+     "mw": 1280,
+     "pad": [
+      27,
+      0,
+      27,
+      0
+     ]
+    },
+    {
+     "cols": [
+      {
+       "w": "1/2",
+       "items": [
+        {
+         "t": "image",
+         "src": "https://sancarloslife.com/wp-content/uploads/2023/10/mark-and-viv-san-carlos-life-newsletter.jpg",
+         "alt": "",
+         "href": ""
+        }
+       ],
+       "pct": 47.266
+      },
+      {
+       "w": "1/2",
+       "items": [
+        {
+         "t": "text",
+         "html": "<p>Your guides to the City and our hosts for San Carlos Life</p>",
+         "look": {
+          "m": {
+           "pad": {
+            "b": 0
+           }
+          },
+          "b": {
+           "f": "heading",
+           "w": "400",
+           "s": 35,
+           "ps": 35
+          }
+         }
+        },
+        {
+         "t": "text",
+         "html": "<p>As part of the San Carlos community for over 20 years and owners of one of the top real estate agencies in San Mateo County, Mark and Viv have introduced countless families to the \"City of Good Living\".</p>\n<p>So what makes San Carlos the City of Good Living? We invite you to take a closer look at the neighborhoods with their charming homes and explore its downtown with boutique shops, cafes, restaurants, and city events. But don’t forget to also take a scenic tour of the nature trails, gardens, and aerial landscapes all part of San Carlos Life.</p>\n<p> </p>",
+         "look": {
+          "b": {
+           "s": 16
+          },
+          "m": {
+           "pad": {
+            "t": 0
+           }
+          }
+         }
+        }
+       ],
+       "pct": 47.266
+      }
+     ],
+     "rw": 93.7,
+     "mw": 1280,
+     "pad": [
+      27,
+      0,
+      27,
+      0
+     ]
+    }
+   ],
+   "pad": [
+    55,
+    55
+   ]
+  },
+  {
+   "rows": [
+    {
+     "cols": [
+      {
+       "w": "4/4",
+       "items": [
+        {
+         "t": "text",
+         "html": "<h3>THE BEST OF SAN CARLOS CA</h3>",
+         "look": {
+          "h3": {
+           "c": "white",
+           "ta": "center"
+          }
+         }
+        }
+       ],
+       "pct": 100.0
+      }
+     ],
+     "bg": "https://sancarloslife.com/wp-content/uploads/2023/08/mama-coco-in-laurel-street-san-carlos-ca-photo-by-vabrato-real-estate-services.webp",
+     "veil": {
+      "c": "black",
+      "a": 0.15
+     },
+     "ratio": 3.2,
+     "h": 400,
+     "vw": 93.7,
+     "look": {
+      "bg": "wp-sky"
+     },
+     "rw": 93.7,
+     "mw": 1280,
+     "pad": [
+      27,
+      0,
+      27,
+      0
+     ]
+    }
+   ],
+   "pad": [
+    55,
+    55
+   ]
+  },
+  {
+   "rows": [
+    {
+     "cols": [
+      {
+       "w": "1/3",
+       "items": [
+        {
+         "t": "text",
+         "html": "<h3 style=\"text-align: left;\"><span class=\"blue\">PLACES TO</span> VISIT</h3>",
+         "look": {
+          "h3": {
+           "s": 39,
+           "ta": "left"
+          }
+         }
+        },
+        {
+         "t": "divider"
+        },
+        {
+         "t": "text",
+         "html": "<p>San Carlos and its neighboring towns are home to some of the most beautiful and scenic nature landscapes in California – be it the forests, the bay, gardens, floral beds, even aerial tours. There’s lots of culture, history, entertainment, and outdoor living to enjoy. Let us guide you there!</p>",
+         "hide": [
+          "phone"
+         ],
+         "look": {
+          "b": {
+           "s": 16
+          }
+         }
+        },
+        {
+         "t": "image",
+         "src": "https://sancarloslife.com/wp-content/uploads/2022/09/map-of-san-carlos-ca-california-silicon-valley.png",
+         "alt": "",
+         "href": "",
+         "hide": [
+          "phone"
+         ]
+        }
+       ],
+       "pad": [
+        31,
+        0,
+        31,
+        0
+       ]
+      },
+      {
+       "w": "2/3",
+       "items": [
+        {
+         "t": "row",
+         "cols": [
+          {
+           "w": "1/3",
+           "items": [
+            {
+             "t": "cta",
+             "title": "",
+             "html": "<p style=\"text-align: center;\">RESTAURANTS &amp; SERVICES</p>",
+             "button": {
+              "text": "Browse All",
+              "href": "https://sancarloslife.com/restaurants-and-services/"
+             },
+             "bg": "https://sancarloslife.com/wp-content/uploads/2022/09/mark-martinho-and-viv-kelvin-at-restaurants-in-san-carlos-ca.jpg",
+             "look": {
+              "t": {
+               "ta": "left",
+               "f": "heading",
+               "c": "white",
+               "s": 35
+              },
+              "m": {
+               "pad": {
+                "t": 140,
+                "b": 0
+               },
+               "sh": 1
+              },
+              "h2": {
+               "f": "heading",
+               "c": "white",
+               "s": 35,
+               "ta": "left"
+              }
+             }
+            }
+           ]
+          },
+          {
+           "w": "1/3",
+           "items": [
+            {
+             "t": "cta",
+             "title": "",
+             "html": "<p style=\"text-align: center;\">ATTRACTIONS</p>",
+             "button": {
+              "text": "Browse All",
+              "href": "https://sancarloslife.com/attractions/"
+             },
+             "bg": "https://sancarloslife.com/wp-content/uploads/2022/10/mark-martinho-and-viv-kelvin-at-the-museum-of-san-carlos-history-san-carlos-ca-photo-by-vabrato-real-estate-services.jpg",
+             "look": {
+              "t": {
+               "ta": "left",
+               "f": "heading",
+               "c": "white",
+               "s": 35
+              },
+              "m": {
+               "sh": 1,
+               "pad": {
+                "t": 140,
+                "b": 0
+               }
+              },
+              "h2": {
+               "f": "heading",
+               "c": "white",
+               "s": 35,
+               "ta": "left"
+              }
+             }
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "t": "row",
+         "cols": [
+          {
+           "w": "1/3",
+           "items": [
+            {
+             "t": "cta",
+             "title": "",
+             "html": "<p style=\"text-align: center;\">EVENTS &amp; ACTIVITIES</p>",
+             "button": {
+              "text": "Browse All",
+              "href": "https://sancarloslife.com/events-and-activities/"
+             },
+             "bg": "https://sancarloslife.com/wp-content/uploads/2022/10/mark-martinho-and-viv-kelvin-at-the-annual-hometown-days-2022-on-may-in-san-carlos-ca-photo-by-vabrato-real-estate-serviceslt-13.jpg",
+             "look": {
+              "t": {
+               "ta": "left",
+               "f": "heading",
+               "c": "white",
+               "s": 35
+              },
+              "h2": {
+               "f": "heading",
+               "c": "white",
+               "s": 35,
+               "ta": "left"
+              },
+              "m": {
+               "pad": {
+                "t": 140,
+                "b": 0
+               },
+               "sh": 1
+              }
+             }
+            }
+           ]
+          },
+          {
+           "w": "1/3",
+           "items": [
+            {
+             "t": "cta",
+             "title": "",
+             "html": "<p style=\"text-align: center;\">PARKS &amp; TRAILS</p>",
+             "button": {
+              "text": "Browse All",
+              "href": "https://sancarloslife.com/parks-of-san-carlos/"
+             },
+             "bg": "https://sancarloslife.com/wp-content/uploads/2022/10/viv-kelvin-and-mark-martinho-at-frank-harrington-park-at-san-carlos-ca-photo-by-vabrato-real-estates-services.jpg",
+             "look": {
+              "t": {
+               "ta": "left",
+               "f": "heading",
+               "c": "white",
+               "s": 35
+              },
+              "m": {
+               "sh": 1,
+               "pad": {
+                "t": 140,
+                "b": 0
+               }
+              },
+              "h2": {
+               "f": "heading",
+               "c": "white",
+               "s": 35,
+               "ta": "left"
+              }
+             }
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "id": "explore",
+   "pad": [
+    55,
+    55
+   ]
+  },
+  {
+   "rows": [
+    {
+     "cols": [
+      {
+       "w": "1/2",
+       "items": [],
+       "look": {
+        "pad": {
+         "t": 10,
+         "r": 10,
+         "b": 10,
+         "l": 20
+        }
+       },
+       "pad": [
+        10,
+        10,
+        10,
+        20
+       ],
+       "pct": 50.0
+      },
+      {
+       "w": "1/2",
+       "items": [
+        {
+         "t": "text",
+         "html": "<h3 style=\"text-align: left;\"><span class=\"blue\">SAN CARLOS </span>REAL ESTATE</h3>"
+        },
+        {
+         "t": "divider"
+        },
+        {
+         "t": "text",
+         "html": "<p>Homes in San Carlos are in the mid-price range for the Peninsula. It’s been a long sought after community to live in due to its overall well performing school system, but still not as expensive as areas like Palo Alto or Menlo Park.</p>\n<p>Home sizes and craftsmanship can vary greatly by neighborhood as well as price. As of 2022, home values ranged from $850,000 for a small condo to $5,650,000 for a large detached home. The medium and average sale price are both around $2,500,000 with the average home size of approximately 1,850 SqFt.</p>",
+         "look": {
+          "b": {
+           "s": 16
+          }
+         }
+        }
+       ],
+       "look": {
+        "bg": "wp-sand",
+        "pad": {
+         "t": 50,
+         "r": 77,
+         "b": 50,
+         "l": 77
+        }
+       },
+       "pad": [
+        50,
+        77,
+        50,
+        77
+       ],
+       "pct": 50.0
+      }
+     ],
+     "look": {
+      "pad": {
+       "t": 0,
+       "b": 0
+      }
+     },
+     "rw": 100.0,
+     "mw": 2560,
+     "pad": [
+      0,
+      0,
+      0,
+      0
+     ]
+    }
+   ],
+   "pad": [
+    0,
+    0
+   ],
+   "bgfit": [
+    "contain",
+    "0% 100%"
+   ],
+   "bg": "https://sancarloslife.com/wp-content/uploads/2022/11/mark-martinho-and-viv-kelvin-of-vabrato-real-estate-services-5.jpg",
+   "veil": "none"
+  },
+  {
+   "rows": [
+    {
+     "cols": [
+      {
+       "w": "4/4",
+       "items": [
+        {
+         "t": "text",
+         "html": "<h3 style=\"text-align: center;\"><span class=\"blue\">BROWSE </span>neighborhoodS</h3>"
+        }
+       ],
+       "pct": 100.0
+      }
+     ],
+     "rw": 80.01,
+     "mw": 1280,
+     "pad": [
+      27,
+      0,
+      27,
+      0
+     ]
+    },
+    {
+     "cols": [
+      {
+       "w": "1/3",
+       "items": [
+        {
+         "t": "cta",
+         "title": "",
+         "html": "<p style=\"text-align: center;\">ALDER MANOR</p>",
+         "button": {
+          "text": "Browse Neighborhood",
+          "href": "https://sancarloslife.com/alder-manor/"
+         },
+         "bg": "https://sancarloslife.com/wp-content/uploads/2023/08/alder-manor-in-san-carlos-ca-photo-by-vabrato-real-estate-services.webp",
+         "look": {
+          "t": {
+           "ta": "left",
+           "f": "heading",
+           "c": "white",
+           "s": 35
+          },
+          "m": {
+           "sh": 1,
+           "pad": {
+            "t": 140,
+            "b": 0
+           }
+          },
+          "h2": {
+           "f": "heading",
+           "c": "white",
+           "s": 35,
+           "ta": "left"
+          }
+         }
+        }
+       ],
+       "pct": 29.633
+      },
+      {
+       "w": "1/3",
+       "items": [
+        {
+         "t": "cta",
+         "title": "",
+         "html": "<p style=\"text-align: center;\">BEVERLEY TERRACE</p>",
+         "button": {
+          "text": "Browse Neighborhood",
+          "href": "https://sancarloslife.com/beverly-terrace/"
+         },
+         "bg": "https://sancarloslife.com/wp-content/uploads/2023/08/beverley-terraces-in-san-carlos-ca-photo-by-vabrato-real-estate-services.webp",
+         "look": {
+          "t": {
+           "ta": "left",
+           "f": "heading",
+           "c": "white",
+           "s": 35
+          },
+          "m": {
+           "sh": 1,
+           "pad": {
+            "t": 140,
+            "b": 0
+           }
+          },
+          "h2": {
+           "f": "heading",
+           "c": "white",
+           "s": 35,
+           "ta": "left"
+          }
+         }
+        }
+       ],
+       "pct": 29.633
+      },
+      {
+       "w": "1/3",
+       "items": [
+        {
+         "t": "cta",
+         "title": "",
+         "html": "<p style=\"text-align: center;\">CLEARFIELD PARK</p>",
+         "button": {
+          "text": "Browse Neighborhood",
+          "href": "https://sancarloslife.com/clearfield-park/"
+         },
+         "bg": "https://sancarloslife.com/wp-content/uploads/2023/08/clearfield-park-in-san-carlos-ca-photo-by-vabrato-real-estate-services.webp",
+         "look": {
+          "t": {
+           "ta": "left",
+           "f": "heading",
+           "c": "white",
+           "s": 35
+          },
+          "m": {
+           "sh": 1,
+           "pad": {
+            "t": 140,
+            "b": 0
+           }
+          },
+          "h2": {
+           "f": "heading",
+           "c": "white",
+           "s": 35,
+           "ta": "left"
+          }
+         }
+        }
+       ],
+       "pct": 29.633
+      }
+     ],
+     "look": {
+      "pad": {
+       "r": 14,
+       "l": 14
+      }
+     },
+     "rw": 93.7,
+     "mw": 1280,
+     "pad": [
+      27,
+      14,
+      27,
+      14
+     ]
+    },
+    {
+     "cols": [
+      {
+       "w": "1/3",
+       "items": [
+        {
+         "t": "cta",
+         "title": "",
+         "html": "<p style=\"text-align: center;\">CORDES</p>",
+         "button": {
+          "text": "Browse Neighborhood",
+          "href": "https://sancarloslife.com/cordes/"
+         },
+         "bg": "https://sancarloslife.com/wp-content/uploads/2022/08/cordes-in-san-carlos-ca-photo-by-vabrato-real-estate-services.jpg",
+         "look": {
+          "t": {
+           "ta": "left",
+           "f": "heading",
+           "c": "white",
+           "s": 35
+          },
+          "m": {
+           "sh": 1,
+           "pad": {
+            "t": 140,
+            "b": 0
+           }
+          },
+          "h2": {
+           "f": "heading",
+           "c": "white",
+           "s": 35,
+           "ta": "left"
+          }
+         }
+        }
+       ],
+       "pct": 29.633
+      },
+      {
+       "w": "1/3",
+       "items": [
+        {
+         "t": "cta",
+         "title": "",
+         "html": "<p style=\"text-align: center;\">EL SERENO</p>",
+         "button": {
+          "text": "Browse Neighborhood",
+          "href": "https://sancarloslife.com/el-sereno/"
+         },
+         "bg": "https://sancarloslife.com/wp-content/uploads/2023/08/el-sereno-corte-in-san-carlos-ca-photo-by-vabrato-real-estate-services.webp",
+         "look": {
+          "t": {
+           "ta": "left",
+           "f": "heading",
+           "c": "white",
+           "s": 35
+          },
+          "m": {
+           "sh": 1,
+           "pad": {
+            "t": 140,
+            "b": 0
+           }
+          },
+          "h2": {
+           "f": "heading",
+           "c": "white",
+           "s": 35,
+           "ta": "left"
+          }
+         }
+        }
+       ],
+       "pct": 29.633
+      },
+      {
+       "w": "1/3",
+       "items": [
+        {
+         "t": "cta",
+         "title": "",
+         "html": "<p style=\"text-align: center;\">HOWARD PARK</p>",
+         "button": {
+          "text": "Browse Neighborhood",
+          "href": "https://sancarloslife.com/howard-park/"
+         },
+         "bg": "https://sancarloslife.com/wp-content/uploads/2023/08/howard-park-san-carlos-ca-v.webp",
+         "look": {
+          "t": {
+           "ta": "left",
+           "f": "heading",
+           "c": "white",
+           "s": 35
+          },
+          "m": {
+           "sh": 1,
+           "pad": {
+            "t": 140,
+            "b": 0
+           }
+          },
+          "h2": {
+           "f": "heading",
+           "c": "white",
+           "s": 35,
+           "ta": "left"
+          }
+         }
+        }
+       ],
+       "pct": 29.633
+      }
+     ],
+     "look": {
+      "pad": {
+       "r": 14,
+       "l": 14
+      }
+     },
+     "rw": 93.7,
+     "mw": 1280,
+     "pad": [
+      27,
+      14,
+      27,
+      14
+     ]
+    }
+   ],
+   "pad": [
+    55,
+    55
+   ]
+  },
+  {
+   "rows": [
+    {
+     "cols": [
+      {
+       "w": "2/5",
+       "items": [
+        {
+         "t": "text",
+         "html": "<h3 style=\"text-align: center;\"><span class=\"blue\">Featured</span> Blogs</h3>",
+         "look": {
+          "h3": {
+           "s": 39
+          }
+         }
+        },
+        {
+         "t": "text",
+         "html": "<p>We are extremely proud to present our new website all about San Carlos, California. The information within is meant to give everyone a flavor about what San Carlos is all about and also to provide timely information about local events and what’s going with the town’s real estate market.</p>\n<p>As residents, we love this quaint town and desire that our website be a quality source of information for everyone. We hope you enjoy our creation!</p>",
+         "hide": [
+          "phone"
+         ],
+         "look": {
+          "b": {
+           "s": 16
+          }
+         }
+        },
+        {
+         "t": "button",
+         "text": "Read All Blogs",
+         "href": "https://sancarloslife.com/san-carlos-life-blog/"
+        }
+       ],
+       "look": {
+        "bg": "wp-pale"
+       },
+       "pct": 39.971
+      },
+      {
+       "w": "3/5",
+       "items": [
+        {
+         "t": "posts",
+         "layout": "list",
+         "count": 3,
+         "category": "headliner",
+         "meta": false,
+         "excerpt": true
+        },
+        {
+         "t": "button",
+         "text": "Read All Blogs",
+         "href": "https://sancarloslife.com/san-carlos-life-blog/"
+        }
+       ],
+       "pct": 60.029
+      }
+     ],
+     "look": {
+      "pad": {
+       "t": 0,
+       "b": 0
+      }
+     },
+     "rw": 100.0,
+     "mw": 1920,
+     "pad": [
+      0,
+      0,
+      0,
+      0
+     ]
+    }
+   ],
+   "pad": [
+    0,
+    0
+   ],
+   "bg": "https://sancarloslife.com/wp-content/uploads/2022/11/san-carlos-ca-background-bay-area-view.jpg",
+   "veil": "none"
+  },
+  {
+   "rows": [
+    {
+     "cols": [
+      {
+       "w": "4/4",
+       "items": [
+        {
+         "t": "faq",
+         "label": "FREQUENTLY ASKED <span class=\"navy\">QUESTIONS</span>",
+         "items": [
+          {
+           "q": "What is San Carlos Life?",
+           "html": "<p>San Carlos Life is a local guide to San Carlos, California. We cover the neighborhoods, restaurants, parks, trails, events, schools, and the real estate market — all in one place, so residents, visitors, buyers, and sellers can find what they need without bouncing between five different sites.</p>"
+          },
+          {
+           "q": "Who is the site for?",
+           "html": "<p>If you live in San Carlos, are thinking about moving here, run a local business, or are trying to understand the housing market block by block, this site is built for you. We try to keep it equally useful for someone planning a Saturday on Laurel Street and someone deciding whether to list their home next spring.</p>"
+          },
+          {
+           "q": "Why is San Carlos called the City of Good Living?",
+           "html": "<p>The nickname goes back decades and still fits. San Carlos has a real downtown you can walk through on Laurel Street, parks in nearly every neighborhood, well-regarded schools, and a Caltrain stop that puts you in San Francisco or Silicon Valley in under 40 minutes. Small-town feel, big-region access — that's the pitch, and it mostly holds up.</p>"
+          },
+          {
+           "q": "What can I find here?",
+           "html": "<p>Neighborhood guides for every part of the city, current market data and homes for sale, open houses, a directory of <a href=\"/restaurants-and-services/\">restaurants and local businesses</a>, parks and trails, an event calendar, and practical guides for buyers and sellers. We update the time-sensitive pages regularly so the listings and events you see are current.</p>"
+          },
+          {
+           "q": "Who are Mark and Viv?",
+           "html": "<p>Mark Martinho and Vivienne Kelvin are the local hosts behind San Carlos Life and the team at Vabrato Real Estate. They've been working in San Carlos long enough to know which streets get afternoon sun, which schools redrew their boundaries, and what a remodeled mid-century home should actually cost on the west side of town. The site is their way of sharing that knowledge with everyone, not just clients.</p>"
+          },
+          {
+           "q": "Is this only a real estate site?",
+           "html": "<p>No. Real estate is part of it because where you live, what your commute looks like, and which park is around the corner are all tied together. But most of the site is about San Carlos as a place to live and visit — the food, the events, the trails, the schools, the community.</p>"
+          },
+          {
+           "q": "How often is the site updated?",
+           "html": "<p>Market data, new listings, open houses, and events refresh regularly — usually weekly for listings and monthly for market posts. Neighborhood guides and restaurant pages get a review whenever something changes on the ground. Each page shows when it was last updated so you know what you're looking at.</p>"
+          }
+         ]
+        }
+       ],
+       "pct": 100.0
+      }
+     ],
+     "rw": 80.01,
+     "mw": 1280,
+     "pad": [
+      27,
+      0,
+      27,
+      0
+     ]
+    }
+   ],
+   "pad": [
+    55,
+    55
+   ]
+  }
+ ],
+ "bare": true
+}

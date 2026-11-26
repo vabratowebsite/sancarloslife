@@ -49,6 +49,30 @@ export function SubscribeForm({ list = "newsletter", compact = false }: { list?:
   );
 }
 
+/** The WordPress home page's newsletter box: email and "Next" on one line, the privacy note under it. */
+export function HeroSignupForm() {
+  return (
+    <Form
+      action={submitSubscribe}
+      submitLabel="Next"
+      inline
+      submitClassName="h-[53px] bg-wp-teal px-[15px] text-[16px] font-bold text-white hover:opacity-90 disabled:opacity-60 sm:w-[163px]"
+    >
+      <input type="hidden" name="list" value="newsletter" />
+      <Field
+        name="email"
+        label="Email address"
+        type="email"
+        required
+        autoComplete="email"
+        placeholder="Enter your email address"
+        hideLabel
+        inputClassName="h-[53px] w-full border border-wp-field bg-wp-field px-[15px] text-[18px] text-wp-dark placeholder:text-wp-placeholder aria-[invalid=true]:border-coral-700"
+      />
+    </Form>
+  );
+}
+
 export function EventSubmitForm() {
   return (
     <Form action={submitEvent} submitLabel="Submit event">

@@ -1,0 +1,300 @@
+{
+ "slug": "videos-of-san-carlos-ca",
+ "title": "Beautiful Videos of San Carlos CA",
+ "wpId": 8252,
+ "modified": "2026-07-08T13:45:00",
+ "sections": [
+  {
+   "rows": [
+    {
+     "cols": [
+      {
+       "w": "4/4",
+       "items": [
+        {
+         "t": "text",
+         "html": "<h3 style=\"text-align: center;\"><span style=\"color: #12aa9b;\">Videos of </span> San Carlos</h3>",
+         "look": {
+          "h2": {
+           "f": "label",
+           "tt": "uppercase",
+           "s": 36
+          }
+         }
+        },
+        {
+         "t": "divider"
+        }
+       ],
+       "pct": 100.0
+      }
+     ],
+     "rw": 80.01,
+     "mw": 1280,
+     "pad": [
+      27,
+      0,
+      27,
+      0
+     ]
+    },
+    {
+     "cols": [
+      {
+       "w": "4/4",
+       "items": [
+        {
+         "t": "text",
+         "html": "<p style=\"text-align: center;\">Many thanks to all the lovely people and the beautiful restaurants for being part of these videos of San Carlos. Here, you will see Video Shorts from different restaurants and shops, videos of event highlights in San Carlos, such as the Hometown Days, Art and Wine Faire, and more. You can also watch videos about each of the six neighborhoods in San Carlos, and the pros and cons for each, to help you find the perfect home in your ideal neighborhood. </p>",
+         "look": {
+          "b": {
+           "s": 16
+          }
+         }
+        }
+       ],
+       "pct": 100.0
+      }
+     ],
+     "rw": 80.01,
+     "mw": 1280,
+     "pad": [
+      27,
+      0,
+      27,
+      0
+     ]
+    }
+   ],
+   "look": {
+    "pad": {
+     "b": 3
+    }
+   },
+   "pad": [
+    55,
+    3
+   ]
+  },
+  {
+   "rows": [
+    {
+     "cols": [
+      {
+       "w": "4/4",
+       "items": [
+        {
+         "t": "text",
+         "html": "<h3 style=\"text-align: center;\"><span style=\"color: #12aa9b;\">Restaurant</span> Videos</h3>"
+        },
+        {
+         "t": "divider"
+        },
+        {
+         "t": "videos",
+         "ids": [
+          "LlvAFHWqcMQ",
+          "pICpoWGCkFc",
+          "17j89UG7M7A",
+          "GEzQnPCrOJw",
+          "nFQ3KqWpyWo",
+          "NUgfqv92JAE",
+          "zEargzXg7YM",
+          "yHtxH3aXCpo",
+          "1QAmyHwOzts",
+          "OWlYwNqdig0",
+          "C_kExMdsNBo",
+          "_ZTZEDQtEpw",
+          "yOcfo-MXGCw",
+          "OyJDjiKWOow",
+          "nH0c-fN0k_M"
+         ],
+         "titles": [
+          "Fancy some sushi? 🍣 #shorts",
+          "BEST Burrata in San Carlos, CA! #shorts",
+          "Must Try Italian Gelato in San Carlos, CA 🍦#gelato #realtorlife",
+          "3-Course Meal for only $20?!! 🍽😲😋 #foodies #cityofgoodliving",
+          "Would you like some coffee? ☕🤩",
+          "Heavenly Salad at San Carlos, CA 🥗",
+          "Cocktail o'clock in San Carlos, CA 🥂 #realtorlife #localbusiness",
+          "Delizie Italian Restaurant at San Carlos CA",
+          "Blind Tasting Restaurant and Bar at San Carlos CA",
+          "Cuisinett French Restaurant in San Carlos CA",
+          "Laurel Street Art in San Carlos CA",
+          "Tutti Frutti Yogurts in San Carlos CA",
+          "Stamp Bar & Brill at Laurel Street, San Carlos CA",
+          "Pylos Greek Restaurant in Laurel Street, San Carlos CA",
+          "The Living Room in San Carlos CA"
+         ],
+         "grid": true
+        },
+        {
+         "t": "button",
+         "text": "Browse restaurants and services",
+         "href": "https://sancarloslife.com/restaurants-and-services/"
+        }
+       ],
+       "pct": 100.0
+      }
+     ],
+     "rw": 80.01,
+     "mw": 1280,
+     "pad": [
+      27,
+      0,
+      27,
+      0
+     ]
+    }
+   ],
+   "pad": [
+    55,
+    55
+   ]
+  },
+  {
+   "rows": [
+    {
+     "cols": [
+      {
+       "w": "4/4",
+       "items": [
+        {
+         "t": "text",
+         "html": "<h3 style=\"text-align: center;\"><span style=\"color: #12aa9b;\">Attraction</span> Videos</h3>"
+        },
+        {
+         "t": "divider"
+        }
+       ],
+       "pct": 100.0
+      }
+     ],
+     "rw": 80.01,
+     "mw": 1280,
+     "pad": [
+      27,
+      0,
+      27,
+      0
+     ]
+    },
+    {
+     "cols": [
+      {
+       "w": "4/4",
+       "items": [
+        {
+         "t": "button",
+         "text": "Browse Attractions",
+         "href": "https://sancarloslife.com/attractions/"
+        },
+        {
+         "t": "text",
+         "html": "<h3 style=\"text-align: center;\"><span style=\"color: #12aa9b;\">Event</span> Videos</h3>"
+        },
+        {
+         "t": "divider"
+        }
+       ],
+       "pct": 100.0
+      }
+     ],
+     "rw": 80.01,
+     "mw": 1280,
+     "pad": [
+      27,
+      0,
+      27,
+      0
+     ]
+    },
+    {
+     "cols": [
+      {
+       "w": "4/4",
+       "items": [
+        {
+         "t": "button",
+         "text": "Browse Events",
+         "href": "https://sancarloslife.com/events-and-activities/"
+        }
+       ],
+       "pct": 100.0
+      }
+     ],
+     "rw": 80.01,
+     "mw": 1280,
+     "pad": [
+      27,
+      0,
+      27,
+      0
+     ]
+    }
+   ],
+   "pad": [
+    55,
+    55
+   ]
+  },
+  {
+   "rows": [
+    {
+     "cols": [
+      {
+       "w": "4/4",
+       "items": [
+        {
+         "t": "text",
+         "html": "<h3 style=\"text-align: center;\"><span style=\"color: #12aa9b;\">Neighborhood </span>Videos</h3>"
+        },
+        {
+         "t": "divider"
+        }
+       ],
+       "pct": 100.0
+      }
+     ],
+     "rw": 80.01,
+     "mw": 1280,
+     "pad": [
+      27,
+      0,
+      27,
+      0
+     ]
+    },
+    {
+     "cols": [
+      {
+       "w": "4/4",
+       "items": [
+        {
+         "t": "button",
+         "text": "Browse Real Estate",
+         "href": "https://sancarloslife.com/?page_id=779"
+        }
+       ],
+       "pct": 100.0
+      }
+     ],
+     "rw": 80.01,
+     "mw": 1280,
+     "pad": [
+      27,
+      0,
+      27,
+      0
+     ]
+    }
+   ],
+   "pad": [
+    55,
+    55
+   ]
+  }
+ ],
+ "bare": true,
+ "banner": "https://sancarloslife.com/wp-content/uploads/san-carlos-ca-bay-area.png"
+}

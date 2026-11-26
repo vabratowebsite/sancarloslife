@@ -21,15 +21,15 @@
            "s": 36
           },
           "b": {
-           "f": "sans",
+           "f": "raleway-real",
            "w": "400",
            "c": "white",
            "s": 77,
            "ps": 80
           },
           "h1": {
-           "f": "sans",
-           "c": "ink-900",
+           "f": "raleway-real",
+           "c": "wp-black",
            "s": 77,
            "ps": 35
           }
@@ -39,7 +39,16 @@
       }
      ]
     }
-   ]
+   ],
+   "hide": [
+    "desktop"
+   ],
+   "look": {
+    "pad": {
+     "t": 28,
+     "b": 14
+    }
+   }
   },
   {
    "full": true,
@@ -52,20 +61,35 @@
         {
          "t": "embed",
          "src": "https://player.vimeo.com/video/965346637?muted=1&autoplay=1&loop=1&autopause=1&controls=0&dnt=1",
-         "title": "reduced-size-parks-and-trails-cover-video"
+         "title": "reduced-size-parks-and-trails-cover-video",
+         "bg": "https://sancarloslife.com/wp-content/uploads/2022/11/san-carlos-ca-background-bay-area-view.jpg"
         },
         {
          "t": "hero",
          "title": "Alder Manor",
          "subtitle": "",
-         "html": "",
          "buttons": [],
+         "html": "",
+         "hide": [
+          "phone"
+         ],
          "poster": "https://sancarloslife.com/wp-content/uploads/san-carlos-ca-background-bay-area-view.jpg"
         }
        ]
       }
      ]
     }
+   ],
+   "look": {
+    "mt": -15,
+    "pad": {
+     "t": 0,
+     "b": 0
+    }
+   },
+   "pad": [
+    0,
+    0
    ]
   },
   {
@@ -74,7 +98,8 @@
      "cols": [
       {
        "w": "1/5",
-       "items": []
+       "items": [],
+       "pct": 15.554
       },
       {
        "w": "3/5",
@@ -96,14 +121,39 @@
           }
          }
         }
-       ]
+       ],
+       "pct": 57.823
       },
       {
        "w": "1/5",
-       "items": []
+       "items": [],
+       "pct": 15.554
       }
+     ],
+     "look": {
+      "pad": {
+       "b": 27
+      }
+     },
+     "rw": 80.01,
+     "mw": 1280,
+     "pad": [
+      27,
+      0,
+      27,
+      0
      ]
     }
+   ],
+   "look": {
+    "mt": -90,
+    "pad": {
+     "b": 1
+    }
+   },
+   "pad": [
+    55,
+    1
    ]
   },
   {
@@ -117,10 +167,37 @@
          "t": "video",
          "id": "6zia0i59WlA"
         }
-       ]
+       ],
+       "pct": 100.0
       }
+     ],
+     "look": {
+      "pad": {
+       "t": 0,
+       "r": 77,
+       "b": 0,
+       "l": 77
+      }
+     },
+     "rw": 93.7,
+     "mw": 1280,
+     "pad": [
+      0,
+      77,
+      0,
+      77
      ]
     }
+   ],
+   "look": {
+    "pad": {
+     "t": 0,
+     "b": 4
+    }
+   },
+   "pad": [
+    0,
+    4
    ]
   },
   {
@@ -144,8 +221,17 @@
           }
          }
         }
-       ]
+       ],
+       "pct": 100.0
       }
+     ],
+     "rw": 80.01,
+     "mw": 1280,
+     "pad": [
+      27,
+      0,
+      27,
+      0
      ]
     },
     {
@@ -167,7 +253,8 @@
           }
          }
         }
-       ]
+       ],
+       "pct": 20.86
       },
       {
        "w": "1/4",
@@ -186,7 +273,8 @@
           }
          }
         }
-       ]
+       ],
+       "pct": 20.86
       },
       {
        "w": "1/4",
@@ -205,7 +293,8 @@
           }
          }
         }
-       ]
+       ],
+       "pct": 20.86
       },
       {
        "w": "1/4",
@@ -224,8 +313,22 @@
           }
          }
         }
-       ]
+       ],
+       "pct": 20.86
       }
+     ],
+     "look": {
+      "pad": {
+       "b": 30
+      }
+     },
+     "rw": 80.01,
+     "mw": 1280,
+     "pad": [
+      27,
+      0,
+      30,
+      0
      ]
     },
     {
@@ -247,7 +350,8 @@
           }
          }
         }
-       ]
+       ],
+       "pct": 20.86
       },
       {
        "w": "1/4",
@@ -266,7 +370,8 @@
           }
          }
         }
-       ]
+       ],
+       "pct": 20.86
       },
       {
        "w": "1/4",
@@ -285,7 +390,8 @@
           }
          }
         }
-       ]
+       ],
+       "pct": 20.86
       },
       {
        "w": "1/4",
@@ -304,10 +410,28 @@
           }
          }
         }
-       ]
+       ],
+       "pct": 20.86
       }
+     ],
+     "look": {
+      "pad": {
+       "b": 30
+      }
+     },
+     "rw": 80.01,
+     "mw": 1280,
+     "pad": [
+      27,
+      0,
+      30,
+      0
      ]
     }
+   ],
+   "pad": [
+    55,
+    55
    ]
   },
   {
@@ -325,8 +449,22 @@
          "t": "text",
          "html": "<h3 style=\"text-align: center;\"><span style=\"color: #12aa9b;\">MAP AND </span>PLACES</h3>"
         }
-       ]
+       ],
+       "pct": 100.0
       }
+     ],
+     "look": {
+      "pad": {
+       "t": 77
+      }
+     },
+     "rw": 100.0,
+     "mw": 1920,
+     "pad": [
+      77,
+      0,
+      27,
+      0
      ]
     },
     {
@@ -338,10 +476,31 @@
          "t": "map",
          "id": "21"
         }
-       ]
+       ],
+       "pct": 100.0
       }
+     ],
+     "look": {
+      "mt": -25
+     },
+     "rw": 93.7,
+     "mw": 1280,
+     "pad": [
+      27,
+      0,
+      27,
+      0
      ]
     }
+   ],
+   "look": {
+    "pad": {
+     "t": 2
+    }
+   },
+   "pad": [
+    2,
+    55
    ]
   },
   {
@@ -354,6 +513,10 @@
         {
          "t": "text",
          "html": "<h3 style=\"text-align: center;\"><span style=\"color: #12aa9b;\">HOMES </span>FOR SALE</h3>"
+        },
+        {
+         "t": "idx",
+         "w": "map"
         },
         {
          "t": "text",
@@ -371,12 +534,48 @@
          }
         },
         {
-         "t": "listings"
+         "t": "idx",
+         "w": "results"
         }
-       ]
+       ],
+       "look": {
+        "pad": {
+         "r": 14,
+         "l": 14
+        }
+       },
+       "pad": [
+        0,
+        14,
+        0,
+        14
+       ],
+       "pct": 100.0
       }
+     ],
+     "look": {
+      "pad": {
+       "b": 0
+      }
+     },
+     "rw": 93.7,
+     "mw": 1280,
+     "pad": [
+      27,
+      0,
+      0,
+      0
      ]
     }
+   ],
+   "look": {
+    "pad": {
+     "b": 1
+    }
+   },
+   "pad": [
+    55,
+    1
    ]
   },
   {
@@ -387,13 +586,60 @@
        "w": "4/4",
        "items": [
         {
-         "t": "text",
-         "html": "<section class=\"scl-faq\">\n<p class=\"scl-label\">ALDER MANOR <span class=\"navy\">QUESTIONS</span></p>\n<details>\n<summary>What is Alder Manor known for?</summary>\n<p>Larger lots, larger homes, and Bay and canyon views. Alder Manor sits in the southwest corner of San Carlos on hilly terrain just below Alameda de las Pulgas, and it's quieter and more secluded than the rest of the city. It's where you go when you want elbow room, trees, and a view — not walkability to downtown.</p>\n</details>\n<details>\n<summary>Are Alder Manor homes assigned to San Carlos schools?</summary>\n<p>This catches a lot of buyers off guard: a portion of Alder Manor has San Carlos mailing addresses but is zoned into the <strong>Redwood City School District</strong>, not San Carlos. Homes near Eaton Park and Crestview Drive are typically assigned to San Carlos schools, while others may be assigned to Clifford School in Redwood City. Always verify school assignment for the exact address with the appropriate district before making housing decisions.</p>\n</details>\n<details>\n<summary>What kinds of homes are in Alder Manor?</summary>\n<p>A mix of ranch homes, multi-story homes, Tudors, Mediterraneans, and modern custom builds. Most of the neighborhood was developed in the last 50 years, so the housing stock is generally newer than the rest of San Carlos. Lot sizes run larger than in flatter parts of town, and some properties exceed 10,000 square feet of lot. The most architecturally striking homes tend to sit along the stretch adjacent to Eaton Avenue.</p>\n</details>\n<details>\n<summary>How are home prices in Alder Manor?</summary>\n<p>They run higher than the city median, reflecting the larger homes, larger lots, and views. Recent data shows median sale prices in Alder Manor around the $2.5 million range, with custom and view properties going significantly higher. Check our <a href=\"/real-estate-market-trends/\">market trends page</a> for current numbers — Alder Manor specifically can swing month to month because there aren't a lot of sales.</p>\n</details>\n<details>\n<summary>Is Alder Manor walkable to downtown?</summary>\n<p>Not really. It's about a short drive down Brittan Avenue to Laurel Street and downtown San Carlos — close enough to be convenient, but you're not walking it. Most residents trade walkability for the privacy and views the neighborhood offers.</p>\n</details>\n<details>\n<summary>What outdoor amenities are nearby?</summary>\n<p>Eaton Park is essentially in the neighborhood — 57 undeveloped acres with hiking trails and Bay views from the top. Big Canyon Park is close. Pulgas Ridge Open Space Preserve is just over the hill. If you're an Alder Manor resident, you probably hike more than the average San Carlos resident.</p>\n</details>\n<details>\n<summary>What should buyers watch for in Alder Manor?</summary>\n<p>Three things: school district assignment (verify the exact address with both San Carlos and Redwood City districts), hillside-specific issues like drainage, slope stability, and foundation age, and access — some streets are narrow and steep, which affects parking, deliveries, and the daily commute in and out. The views and lot sizes are real, but so are the practical considerations.</p>\n</details>\n<details>\n<summary>What should sellers know about Alder Manor?</summary>\n<p>Buyers here are usually deliberate. They want the lot, the view, the privacy — they're not in a frantic rush like buyers competing for walkable downtown homes. Strong presentation, clear disclosures, and accurate school district information matter. Hillside drainage and foundation reports done in advance can prevent buyers from getting cold feet during the contingency period.</p>\n</details>\n</section>"
+         "t": "faq",
+         "label": "ALDER MANOR <span class=\"navy\">QUESTIONS</span>",
+         "items": [
+          {
+           "q": "What is Alder Manor known for?",
+           "html": "<p>Larger lots, larger homes, and Bay and canyon views. Alder Manor sits in the southwest corner of San Carlos on hilly terrain just below Alameda de las Pulgas, and it's quieter and more secluded than the rest of the city. It's where you go when you want elbow room, trees, and a view — not walkability to downtown.</p>"
+          },
+          {
+           "q": "Are Alder Manor homes assigned to San Carlos schools?",
+           "html": "<p>This catches a lot of buyers off guard: a portion of Alder Manor has San Carlos mailing addresses but is zoned into the <strong>Redwood City School District</strong>, not San Carlos. Homes near Eaton Park and Crestview Drive are typically assigned to San Carlos schools, while others may be assigned to Clifford School in Redwood City. Always verify school assignment for the exact address with the appropriate district before making housing decisions.</p>"
+          },
+          {
+           "q": "What kinds of homes are in Alder Manor?",
+           "html": "<p>A mix of ranch homes, multi-story homes, Tudors, Mediterraneans, and modern custom builds. Most of the neighborhood was developed in the last 50 years, so the housing stock is generally newer than the rest of San Carlos. Lot sizes run larger than in flatter parts of town, and some properties exceed 10,000 square feet of lot. The most architecturally striking homes tend to sit along the stretch adjacent to Eaton Avenue.</p>"
+          },
+          {
+           "q": "How are home prices in Alder Manor?",
+           "html": "<p>They run higher than the city median, reflecting the larger homes, larger lots, and views. Recent data shows median sale prices in Alder Manor around the $2.5 million range, with custom and view properties going significantly higher. Check our <a href=\"/real-estate-market-trends/\">market trends page</a> for current numbers — Alder Manor specifically can swing month to month because there aren't a lot of sales.</p>"
+          },
+          {
+           "q": "Is Alder Manor walkable to downtown?",
+           "html": "<p>Not really. It's about a short drive down Brittan Avenue to Laurel Street and downtown San Carlos — close enough to be convenient, but you're not walking it. Most residents trade walkability for the privacy and views the neighborhood offers.</p>"
+          },
+          {
+           "q": "What outdoor amenities are nearby?",
+           "html": "<p>Eaton Park is essentially in the neighborhood — 57 undeveloped acres with hiking trails and Bay views from the top. Big Canyon Park is close. Pulgas Ridge Open Space Preserve is just over the hill. If you're an Alder Manor resident, you probably hike more than the average San Carlos resident.</p>"
+          },
+          {
+           "q": "What should buyers watch for in Alder Manor?",
+           "html": "<p>Three things: school district assignment (verify the exact address with both San Carlos and Redwood City districts), hillside-specific issues like drainage, slope stability, and foundation age, and access — some streets are narrow and steep, which affects parking, deliveries, and the daily commute in and out. The views and lot sizes are real, but so are the practical considerations.</p>"
+          },
+          {
+           "q": "What should sellers know about Alder Manor?",
+           "html": "<p>Buyers here are usually deliberate. They want the lot, the view, the privacy — they're not in a frantic rush like buyers competing for walkable downtown homes. Strong presentation, clear disclosures, and accurate school district information matter. Hillside drainage and foundation reports done in advance can prevent buyers from getting cold feet during the contingency period.</p>"
+          }
+         ]
         }
-       ]
+       ],
+       "pct": 100.0
       }
+     ],
+     "rw": 80.01,
+     "mw": 1280,
+     "pad": [
+      27,
+      0,
+      27,
+      0
      ]
     }
+   ],
+   "pad": [
+    55,
+    55
    ]
   },
   {
@@ -407,8 +653,17 @@
          "t": "text",
          "html": "<h3 style=\"text-align: center;\"><span style=\"color: #12aa9b;\">OTHER </span>neighborhoodS</h3>"
         }
-       ]
+       ],
+       "pct": 100.0
       }
+     ],
+     "rw": 80.01,
+     "mw": 1280,
+     "pad": [
+      27,
+      0,
+      27,
+      0
      ]
     },
     {
@@ -424,9 +679,31 @@
           "text": "Browse Neighborhood",
           "href": "https://sancarloslife.com/beverly-terrace/"
          },
-         "bg": "https://sancarloslife.com/wp-content/uploads/beverley-terraces-in-san-carlos-ca-photo-by-vabrato-real-estate-services.jpg"
+         "bg": "https://sancarloslife.com/wp-content/uploads/2022/08/beverley-terraces-in-san-carlos-ca-photo-by-vabrato-real-estate-services.jpg",
+         "look": {
+          "t": {
+           "ta": "left",
+           "f": "heading",
+           "c": "white",
+           "s": 35
+          },
+          "m": {
+           "pad": {
+            "t": 140,
+            "b": 0
+           },
+           "sh": 1
+          },
+          "h2": {
+           "f": "heading",
+           "c": "white",
+           "s": 35,
+           "ta": "left"
+          }
+         }
         }
-       ]
+       ],
+       "pct": 15.622
       },
       {
        "w": "1/5",
@@ -439,9 +716,31 @@
           "text": "Browse Neighborhood",
           "href": "https://sancarloslife.com/clearfield-park/"
          },
-         "bg": "https://sancarloslife.com/wp-content/uploads/clearfield-park-in-san-carlos-ca-photo-by-vabrato-real-estate-services.jpg"
+         "bg": "https://sancarloslife.com/wp-content/uploads/2022/08/clearfield-park-in-san-carlos-ca-photo-by-vabrato-real-estate-services.jpg",
+         "look": {
+          "t": {
+           "ta": "left",
+           "f": "heading",
+           "c": "white",
+           "s": 35
+          },
+          "m": {
+           "sh": 1,
+           "pad": {
+            "t": 140,
+            "b": 0
+           }
+          },
+          "h2": {
+           "f": "heading",
+           "c": "white",
+           "s": 35,
+           "ta": "left"
+          }
+         }
         }
-       ]
+       ],
+       "pct": 15.622
       },
       {
        "w": "1/5",
@@ -454,9 +753,31 @@
           "text": "Browse Neighborhood",
           "href": "https://sancarloslife.com/cordes/"
          },
-         "bg": "https://sancarloslife.com/wp-content/uploads/cordes-in-san-carlos-ca-photo-by-vabrato-real-estate-services.jpg"
+         "bg": "https://sancarloslife.com/wp-content/uploads/2022/08/cordes-in-san-carlos-ca-photo-by-vabrato-real-estate-services.jpg",
+         "look": {
+          "t": {
+           "ta": "left",
+           "f": "heading",
+           "c": "white",
+           "s": 35
+          },
+          "m": {
+           "sh": 1,
+           "pad": {
+            "t": 140,
+            "b": 0
+           }
+          },
+          "h2": {
+           "f": "heading",
+           "c": "white",
+           "s": 35,
+           "ta": "left"
+          }
+         }
         }
-       ]
+       ],
+       "pct": 15.622
       },
       {
        "w": "1/5",
@@ -469,9 +790,31 @@
           "text": "Browse Neighborhood",
           "href": "https://sancarloslife.com/el-sereno/"
          },
-         "bg": "https://sancarloslife.com/wp-content/uploads/el-sereno-corte-in-san-carlos-ca-photo-by-vabrato-real-estate-services.jpg"
+         "bg": "https://sancarloslife.com/wp-content/uploads/2022/08/el-sereno-corte-in-san-carlos-ca-photo-by-vabrato-real-estate-services.jpg",
+         "look": {
+          "t": {
+           "ta": "left",
+           "f": "heading",
+           "c": "white",
+           "s": 35
+          },
+          "m": {
+           "sh": 1,
+           "pad": {
+            "t": 140,
+            "b": 0
+           }
+          },
+          "h2": {
+           "f": "heading",
+           "c": "white",
+           "s": 35,
+           "ta": "left"
+          }
+         }
         }
-       ]
+       ],
+       "pct": 15.622
       },
       {
        "w": "1/5",
@@ -484,13 +827,48 @@
           "text": "Browse Neighborhood",
           "href": "https://sancarloslife.com/howard-park/"
          },
-         "bg": "https://sancarloslife.com/wp-content/uploads/howard-park-san-carlos-ca-v.jpg"
+         "bg": "https://sancarloslife.com/wp-content/uploads/2022/08/howard-park-san-carlos-ca-v.jpg",
+         "look": {
+          "t": {
+           "ta": "left",
+           "f": "heading",
+           "c": "white",
+           "s": 35
+          },
+          "m": {
+           "sh": 1,
+           "pad": {
+            "t": 140,
+            "b": 0
+           }
+          },
+          "h2": {
+           "f": "heading",
+           "c": "white",
+           "s": 35,
+           "ta": "left"
+          }
+         }
         }
-       ]
+       ],
+       "pct": 15.622
       }
+     ],
+     "rw": 89.97,
+     "mw": 1280,
+     "pad": [
+      27,
+      0,
+      27,
+      0
      ]
     }
+   ],
+   "pad": [
+    55,
+    55
    ]
   }
- ]
+ ],
+ "bare": true
 }

@@ -15,7 +15,12 @@
          "t": "image",
          "src": "https://sancarloslife.com/wp-content/uploads/2025/04/San-Carlos-Centennial-Logo.png",
          "alt": "San Carlos Centennial Logo",
-         "href": ""
+         "href": "",
+         "look": {
+          "m": {
+           "wpx": 250
+          }
+         }
         },
         {
          "t": "heading",
@@ -23,43 +28,43 @@
          "text": "San Carlos Centennial 2025",
          "look": {
           "h1": {
-           "f": "sans",
-           "c": "ink-900",
+           "f": "raleway-real",
+           "c": "wp-black",
            "s": 77,
            "ta": "center",
            "ps": 42
           },
           "h2": {
-           "f": "sans",
-           "c": "ink-900",
+           "f": "raleway-real",
+           "c": "wp-black",
            "s": 77,
            "ta": "center",
            "ps": 42
           },
           "h3": {
-           "f": "sans",
-           "c": "ink-900",
+           "f": "raleway-real",
+           "c": "wp-black",
            "s": 77,
            "ta": "center",
            "ps": 42
           },
           "h4": {
-           "f": "sans",
-           "c": "ink-900",
+           "f": "raleway-real",
+           "c": "wp-black",
            "s": 77,
            "ta": "center",
            "ps": 42
           },
           "h5": {
-           "f": "sans",
-           "c": "ink-900",
+           "f": "raleway-real",
+           "c": "wp-black",
            "s": 77,
            "ta": "center",
            "ps": 42
           },
           "h6": {
-           "f": "sans",
-           "c": "ink-900",
+           "f": "raleway-real",
+           "c": "wp-black",
            "s": 77,
            "ta": "center",
            "ps": 42
@@ -72,49 +77,69 @@
          "text": "Celebrating 100 Years in the City of Good Living, 1925 to 2025",
          "look": {
           "h1": {
-           "f": "sans",
+           "f": "raleway-real",
            "s": 32,
            "ta": "center",
            "ps": 22
           },
           "h2": {
-           "f": "sans",
+           "f": "raleway-real",
            "s": 32,
            "ta": "center",
            "ps": 22
           },
           "h3": {
-           "f": "sans",
+           "f": "raleway-real",
            "s": 32,
            "ta": "center",
            "ps": 22
           },
           "h4": {
-           "f": "sans",
+           "f": "raleway-real",
            "s": 32,
            "ta": "center",
            "ps": 22
           },
           "h5": {
-           "f": "sans",
+           "f": "raleway-real",
            "s": 32,
            "ta": "center",
            "ps": 22
           },
           "h6": {
-           "f": "sans",
+           "f": "raleway-real",
            "s": 32,
            "ta": "center",
            "ps": 22
           }
          }
         }
-       ]
+       ],
+       "pct": 100.0
       }
+     ],
+     "rw": 80.01,
+     "mw": 1280,
+     "pad": [
+      27,
+      0,
+      27,
+      0
      ]
     }
    ],
-   "bg": "https://sancarloslife.com/wp-content/uploads/Drakes-Building-Old.jpg"
+   "look": {
+    "pad": {
+     "t": 0,
+     "b": 4
+    }
+   },
+   "pad": [
+    0,
+    4
+   ],
+   "bg": "https://sancarloslife.com/wp-content/uploads/2024/11/Drakes-Building-Old.jpg",
+   "veil": "none"
   },
   {
    "rows": [
@@ -128,7 +153,8 @@
          "text": "Happy Birthday San Carlos",
          "href": "#happybirthday"
         }
-       ]
+       ],
+       "pct": 22.803
       },
       {
        "w": "1/4",
@@ -138,7 +164,8 @@
          "text": "MEMORY WALL",
          "href": "#memorywall"
         }
-       ]
+       ],
+       "pct": 22.803
       },
       {
        "w": "1/4",
@@ -148,7 +175,8 @@
          "text": "STORYCORPS",
          "href": "#storycorps"
         }
-       ]
+       ],
+       "pct": 22.803
       },
       {
        "w": "1/4",
@@ -158,8 +186,23 @@
          "text": "DRONE SHOW",
          "href": "#droneshow"
         }
-       ]
+       ],
+       "pct": 22.803
       }
+     ],
+     "look": {
+      "pad": {
+       "t": 14,
+       "b": 14
+      }
+     },
+     "rw": 69.99,
+     "mw": 1280,
+     "pad": [
+      14,
+      0,
+      14,
+      0
      ]
     },
     {
@@ -172,7 +215,8 @@
          "text": "CENTENNIAL MURAL",
          "href": "#centennialmural"
         }
-       ]
+       ],
+       "pct": 22.803
       },
       {
        "w": "1/4",
@@ -182,7 +226,8 @@
          "text": "HISTORY TIMELINE",
          "href": "#historytimeline"
         }
-       ]
+       ],
+       "pct": 22.803
       },
       {
        "w": "1/4",
@@ -192,7 +237,8 @@
          "text": "HISTORICAL MARKERS",
          "href": "#historicalmarkers"
         }
-       ]
+       ],
+       "pct": 22.803
       },
       {
        "w": "1/4",
@@ -202,8 +248,23 @@
          "text": "CALENDAR",
          "href": "#calendar"
         }
-       ]
+       ],
+       "pct": 22.803
       }
+     ],
+     "look": {
+      "pad": {
+       "t": 14,
+       "b": 14
+      }
+     },
+     "rw": 69.99,
+     "mw": 1280,
+     "pad": [
+      14,
+      0,
+      14,
+      0
      ]
     },
     {
@@ -216,7 +277,8 @@
          "text": "AGENTS OF DISCOVERY",
          "href": "#agentsofdiscovery"
         }
-       ]
+       ],
+       "pct": 22.803
       },
       {
        "w": "1/4",
@@ -226,7 +288,8 @@
          "text": "MERCHANDISE",
          "href": "#merchandise"
         }
-       ]
+       ],
+       "pct": 22.803
       },
       {
        "w": "1/4",
@@ -236,14 +299,39 @@
          "text": "CONTACT US",
          "href": "#contactus"
         }
-       ]
+       ],
+       "pct": 22.803
       },
       {
        "w": "1/4",
-       "items": []
+       "items": [],
+       "pct": 22.803
       }
+     ],
+     "look": {
+      "pad": {
+       "t": 14,
+       "b": 14
+      }
+     },
+     "rw": 69.99,
+     "mw": 1280,
+     "pad": [
+      14,
+      0,
+      14,
+      0
      ]
     }
+   ],
+   "look": {
+    "pad": {
+     "t": 36
+    }
+   },
+   "pad": [
+    36,
+    55
    ]
   },
   {
@@ -258,6 +346,9 @@
          "html": "<h3><span style=\"color: #008080;\">San Carlos Turns 100</span></h3>",
          "look": {
           "m": {
+           "pad": {
+            "b": 0
+           },
            "ta": "center"
           },
           "h3": {
@@ -278,10 +369,28 @@
           }
          }
         }
-       ]
+       ],
+       "pct": 100.0
       }
+     ],
+     "rw": 80.01,
+     "mw": 1280,
+     "pad": [
+      27,
+      0,
+      27,
+      0
      ]
     }
+   ],
+   "look": {
+    "pad": {
+     "t": 77
+    }
+   },
+   "pad": [
+    77,
+    55
    ]
   },
   {
@@ -322,8 +431,22 @@
          "text": "Share A Photo",
          "href": "#shareaphoto"
         }
-       ]
+       ],
+       "pct": 100.0
       }
+     ],
+     "look": {
+      "pad": {
+       "t": 114
+      }
+     },
+     "rw": 80.01,
+     "mw": 1280,
+     "pad": [
+      114,
+      0,
+      27,
+      0
      ]
     },
     {
@@ -332,10 +455,24 @@
        "w": "4/4",
        "items": [
         {
-         "t": "posts"
+         "t": "posts",
+         "layout": "grid",
+         "count": 14,
+         "category": "memory-wall",
+         "meta": false,
+         "excerpt": true
         }
-       ]
+       ],
+       "pct": 100.0
       }
+     ],
+     "rw": 80.01,
+     "mw": 1280,
+     "pad": [
+      27,
+      0,
+      27,
+      0
      ]
     },
     {
@@ -360,7 +497,22 @@
           }
          }
         }
-       ]
+       ],
+       "look": {
+        "pad": {
+         "t": 14,
+         "r": 14,
+         "b": 14,
+         "l": 14
+        }
+       },
+       "pad": [
+        14,
+        14,
+        14,
+        14
+       ],
+       "pct": 48.49
       },
       {
        "w": "1/2",
@@ -381,13 +533,43 @@
            "ta": "center"
           }
          }
+        },
+        {
+         "t": "photoform"
         }
-       ]
+       ],
+       "look": {
+        "pad": {
+         "t": 14,
+         "r": 14,
+         "b": 14,
+         "l": 14
+        }
+       },
+       "pad": [
+        14,
+        14,
+        14,
+        14
+       ],
+       "pct": 48.49
       }
+     ],
+     "rw": 80.01,
+     "mw": 1280,
+     "pad": [
+      27,
+      0,
+      27,
+      0
      ]
     }
    ],
-   "id": "memorywall"
+   "id": "memorywall",
+   "pad": [
+    55,
+    55
+   ]
   },
   {
    "rows": [
@@ -401,6 +583,9 @@
          "html": "<h3><span class=\"blue\">STORYCORPS</span></h3>",
          "look": {
           "m": {
+           "pad": {
+            "b": 0
+           },
            "ta": "center"
           },
           "h3": {
@@ -412,15 +597,30 @@
         {
          "t": "divider"
         }
-       ]
+       ],
+       "pct": 100.0
       }
+     ],
+     "look": {
+      "pad": {
+       "b": 3
+      }
+     },
+     "rw": 80.01,
+     "mw": 1280,
+     "pad": [
+      27,
+      0,
+      3,
+      0
      ]
     },
     {
      "cols": [
       {
        "w": "1/5",
-       "items": []
+       "items": [],
+       "pct": 17.566
       },
       {
        "w": "3/5",
@@ -439,12 +639,27 @@
          "text": "SEE UPDATES",
          "href": "https://sancarloslife.com/art-bias-centennial-mural/"
         }
-       ]
+       ],
+       "pct": 58.829
       },
       {
        "w": "1/5",
-       "items": []
+       "items": [],
+       "pct": 17.566
       }
+     ],
+     "look": {
+      "pad": {
+       "t": 0
+      }
+     },
+     "rw": 80.01,
+     "mw": 1280,
+     "pad": [
+      0,
+      0,
+      27,
+      0
      ]
     },
     {
@@ -458,7 +673,8 @@
          "alt": "San Carlos Centennial StoryCorps Dorothy Young and Nancy Grandfield",
          "href": ""
         }
-       ]
+       ],
+       "pct": 48.49
       },
       {
        "w": "1/2",
@@ -489,8 +705,17 @@
          "text": "LISTEN TO THE WHOLE INTERVIEW",
          "href": "https://archive.storycorps.org/interviews/dorothy-young-and-nancy-grandfield/"
         }
-       ]
+       ],
+       "pct": 48.49
       }
+     ],
+     "rw": 80.01,
+     "mw": 1280,
+     "pad": [
+      27,
+      0,
+      27,
+      0
      ]
     },
     {
@@ -504,7 +729,8 @@
          "alt": "San Carlos Centennial StoryCorps Dulcie Morrison Findlay and Dan Young",
          "href": ""
         }
-       ]
+       ],
+       "pct": 48.49
       },
       {
        "w": "1/2",
@@ -535,12 +761,25 @@
          "text": "LISTEN TO THE WHOLE INTERVIEW",
          "href": "https://archive.storycorps.org/interviews/dorothy-young-and-nancy-grandfield/"
         }
-       ]
+       ],
+       "pct": 48.49
       }
+     ],
+     "rw": 80.01,
+     "mw": 1280,
+     "pad": [
+      27,
+      0,
+      27,
+      0
      ]
     }
    ],
-   "id": "storycorps"
+   "id": "storycorps",
+   "pad": [
+    55,
+    55
+   ]
   },
   {
    "rows": [
@@ -561,15 +800,30 @@
         {
          "t": "divider"
         }
-       ]
+       ],
+       "pct": 100.0
       }
+     ],
+     "look": {
+      "pad": {
+       "b": 5
+      }
+     },
+     "rw": 80.01,
+     "mw": 1280,
+     "pad": [
+      27,
+      0,
+      5,
+      0
      ]
     },
     {
      "cols": [
       {
        "w": "1/5",
-       "items": []
+       "items": [],
+       "pct": 17.566
       },
       {
        "w": "3/5",
@@ -583,12 +837,27 @@
           }
          }
         }
-       ]
+       ],
+       "pct": 58.829
       },
       {
        "w": "1/5",
-       "items": []
+       "items": [],
+       "pct": 17.566
       }
+     ],
+     "look": {
+      "pad": {
+       "t": 0
+      }
+     },
+     "rw": 80.01,
+     "mw": 1280,
+     "pad": [
+      0,
+      0,
+      27,
+      0
      ]
     },
     {
@@ -600,12 +869,30 @@
          "t": "video",
          "id": "-hlO9HpjhAw"
         }
-       ]
+       ],
+       "pct": 100.0
       }
+     ],
+     "look": {
+      "pad": {
+       "t": 49
+      }
+     },
+     "rw": 80.01,
+     "mw": 1280,
+     "pad": [
+      49,
+      0,
+      27,
+      0
      ]
     }
    ],
-   "id": "droneshow"
+   "id": "droneshow",
+   "pad": [
+    55,
+    55
+   ]
   },
   {
    "rows": [
@@ -626,8 +913,22 @@
         {
          "t": "divider"
         }
-       ]
+       ],
+       "pct": 100.0
       }
+     ],
+     "look": {
+      "pad": {
+       "b": 2
+      }
+     },
+     "rw": 80.01,
+     "mw": 1280,
+     "pad": [
+      27,
+      0,
+      2,
+      0
      ]
     },
     {
@@ -639,17 +940,37 @@
          "t": "image",
          "src": "https://sancarloslife.com/wp-content/uploads/2025/06/Art-Bias-Centennial-Mural-San-Carlos-CA.png",
          "alt": "Art Bias Centennial Mural San Carlos CA",
-         "href": "https://www.bystadium.com/us/en/stores/city-of-san-carlos-centennial-83380/S312168806"
+         "href": "https://www.bystadium.com/us/en/stores/city-of-san-carlos-centennial-83380/S312168806",
+         "look": {
+          "m": {
+           "ta": "center"
+          }
+         }
         }
-       ]
+       ],
+       "pct": 100.0
       }
+     ],
+     "look": {
+      "pad": {
+       "b": 3
+      }
+     },
+     "rw": 80.01,
+     "mw": 1280,
+     "pad": [
+      27,
+      0,
+      3,
+      0
      ]
     },
     {
      "cols": [
       {
        "w": "1/5",
-       "items": []
+       "items": [],
+       "pct": 17.566
       },
       {
        "w": "3/5",
@@ -668,16 +989,30 @@
          "text": "SEE UPDATES",
          "href": "https://sancarloslife.com/art-bias-centennial-mural/"
         }
-       ]
+       ],
+       "pct": 58.829
       },
       {
        "w": "1/5",
-       "items": []
+       "items": [],
+       "pct": 17.566
       }
+     ],
+     "rw": 80.01,
+     "mw": 1280,
+     "pad": [
+      27,
+      0,
+      27,
+      0
      ]
     }
    ],
-   "id": "centennialmural"
+   "id": "centennialmural",
+   "pad": [
+    55,
+    55
+   ]
   },
   {
    "rows": [
@@ -698,8 +1033,22 @@
         {
          "t": "divider"
         }
-       ]
+       ],
+       "pct": 100.0
       }
+     ],
+     "look": {
+      "pad": {
+       "b": 2
+      }
+     },
+     "rw": 80.01,
+     "mw": 1280,
+     "pad": [
+      27,
+      0,
+      2,
+      0
      ]
     },
     {
@@ -711,17 +1060,37 @@
          "t": "image",
          "src": "https://sancarloslife.com/wp-content/uploads/2025/07/History-of-San-Carlos-Timeline.jpg",
          "alt": "History of San Carlos Timeline",
-         "href": "https://www.bystadium.com/us/en/stores/city-of-san-carlos-centennial-83380/S312168806"
+         "href": "https://www.bystadium.com/us/en/stores/city-of-san-carlos-centennial-83380/S312168806",
+         "look": {
+          "m": {
+           "ta": "center"
+          }
+         }
         }
-       ]
+       ],
+       "pct": 100.0
       }
+     ],
+     "look": {
+      "pad": {
+       "b": 3
+      }
+     },
+     "rw": 80.01,
+     "mw": 1280,
+     "pad": [
+      27,
+      0,
+      3,
+      0
      ]
     },
     {
      "cols": [
       {
        "w": "1/5",
-       "items": []
+       "items": [],
+       "pct": 17.566
       },
       {
        "w": "3/5",
@@ -740,16 +1109,30 @@
          "text": "SEE HISTORY TIMELINE",
          "href": "https://sancarloslife.com/history-of-san-carlos/"
         }
-       ]
+       ],
+       "pct": 58.829
       },
       {
        "w": "1/5",
-       "items": []
+       "items": [],
+       "pct": 17.566
       }
+     ],
+     "rw": 80.01,
+     "mw": 1280,
+     "pad": [
+      27,
+      0,
+      27,
+      0
      ]
     }
    ],
-   "id": "historytimeline"
+   "id": "historytimeline",
+   "pad": [
+    55,
+    55
+   ]
   },
   {
    "rows": [
@@ -770,15 +1153,30 @@
         {
          "t": "divider"
         }
-       ]
+       ],
+       "pct": 100.0
       }
+     ],
+     "look": {
+      "pad": {
+       "b": 3
+      }
+     },
+     "rw": 80.01,
+     "mw": 1280,
+     "pad": [
+      27,
+      0,
+      3,
+      0
      ]
     },
     {
      "cols": [
       {
        "w": "1/5",
-       "items": []
+       "items": [],
+       "pct": 17.566
       },
       {
        "w": "3/5",
@@ -792,16 +1190,35 @@
          "text": "READ GUIDE",
          "href": "https://sancarloslife.com/historical-markers-san-carlos/"
         }
-       ]
+       ],
+       "pct": 58.829
       },
       {
        "w": "1/5",
-       "items": []
+       "items": [],
+       "pct": 17.566
       }
+     ],
+     "look": {
+      "pad": {
+       "t": 2
+      }
+     },
+     "rw": 80.01,
+     "mw": 1280,
+     "pad": [
+      2,
+      0,
+      27,
+      0
      ]
     }
    ],
-   "id": "historicalmarkers"
+   "id": "historicalmarkers",
+   "pad": [
+    55,
+    55
+   ]
   },
   {
    "rows": [
@@ -822,15 +1239,25 @@
         {
          "t": "divider"
         }
-       ]
+       ],
+       "pct": 100.0
       }
+     ],
+     "rw": 80.01,
+     "mw": 1280,
+     "pad": [
+      27,
+      0,
+      27,
+      0
      ]
     },
     {
      "cols": [
       {
        "w": "1/5",
-       "items": []
+       "items": [],
+       "pct": 17.566
       },
       {
        "w": "3/5",
@@ -867,16 +1294,30 @@
          "text": "RSVP FORM",
          "href": "https://docs.google.com/forms/d/e/1FAIpQLSdQe9o_9sFeg5Yq4_034A2Y5q8I9jnpGwSi5gei5Dug69DWGQ/viewform"
         }
-       ]
+       ],
+       "pct": 58.829
       },
       {
        "w": "1/5",
-       "items": []
+       "items": [],
+       "pct": 17.566
       }
+     ],
+     "rw": 80.01,
+     "mw": 1280,
+     "pad": [
+      27,
+      0,
+      27,
+      0
      ]
     }
    ],
-   "id": "calendar"
+   "id": "calendar",
+   "pad": [
+    55,
+    55
+   ]
   },
   {
    "rows": [
@@ -897,12 +1338,30 @@
         {
          "t": "divider"
         }
-       ]
+       ],
+       "pct": 100.0
       }
+     ],
+     "rw": 80.01,
+     "mw": 1280,
+     "pad": [
+      27,
+      0,
+      27,
+      0
      ]
     }
    ],
-   "id": "agentsofdiscovery"
+   "id": "agentsofdiscovery",
+   "look": {
+    "pad": {
+     "b": 3
+    }
+   },
+   "pad": [
+    55,
+    3
+   ]
   },
   {
    "rows": [
@@ -915,8 +1374,19 @@
          "t": "image",
          "src": "https://sancarloslife.com/wp-content/uploads/2025/07/San-Carlos-Explorer-Agents-of-Discovery.jpg",
          "alt": "San Carlos Explorer Agents of Discovery",
-         "href": ""
+         "href": "",
+         "look": {
+          "m": {
+           "ta": "center"
+          }
+         }
         }
+       ],
+       "pad": [
+        31,
+        0,
+        31,
+        0
        ]
       },
       {
@@ -991,6 +1461,16 @@
       }
      ]
     }
+   ],
+   "look": {
+    "pad": {
+     "t": 0,
+     "b": 3
+    }
+   },
+   "pad": [
+    0,
+    3
    ]
   },
   {
@@ -1012,8 +1492,17 @@
         {
          "t": "divider"
         }
-       ]
+       ],
+       "pct": 100.0
       }
+     ],
+     "rw": 80.01,
+     "mw": 1280,
+     "pad": [
+      27,
+      0,
+      27,
+      0
      ]
     },
     {
@@ -1025,17 +1514,32 @@
          "t": "image",
          "src": "https://sancarloslife.com/wp-content/uploads/2025/07/San-Carlos-Centennial-Shop.jpg",
          "alt": "San Carlos Centennial Shop",
-         "href": "https://www.bystadium.com/us/en/stores/city-of-san-carlos-centennial-83380/S312168806"
+         "href": "https://www.bystadium.com/us/en/stores/city-of-san-carlos-centennial-83380/S312168806",
+         "look": {
+          "m": {
+           "ta": "center"
+          }
+         }
         }
-       ]
+       ],
+       "pct": 100.0
       }
+     ],
+     "rw": 80.01,
+     "mw": 1280,
+     "pad": [
+      27,
+      0,
+      27,
+      0
      ]
     },
     {
      "cols": [
       {
        "w": "1/5",
-       "items": []
+       "items": [],
+       "pct": 17.566
       },
       {
        "w": "3/5",
@@ -1054,16 +1558,30 @@
          "text": "Go to Centennial Shop",
          "href": "https://www.bystadium.com/us/en/stores/city-of-san-carlos-centennial-83380/S312168806"
         }
-       ]
+       ],
+       "pct": 58.829
       },
       {
        "w": "1/5",
-       "items": []
+       "items": [],
+       "pct": 17.566
       }
+     ],
+     "rw": 80.01,
+     "mw": 1280,
+     "pad": [
+      27,
+      0,
+      27,
+      0
      ]
     }
    ],
-   "id": "merchandise"
+   "id": "merchandise",
+   "pad": [
+    55,
+    55
+   ]
   },
   {
    "rows": [
@@ -1090,12 +1608,25 @@
           }
          }
         }
-       ]
+       ],
+       "pct": 100.0
       }
+     ],
+     "rw": 50.0,
+     "mw": 1280,
+     "pad": [
+      27,
+      0,
+      27,
+      0
      ]
     }
    ],
-   "id": "contactus"
+   "id": "contactus",
+   "pad": [
+    55,
+    55
+   ]
   },
   {
    "rows": [
@@ -1117,7 +1648,12 @@
          "t": "image",
          "src": "https://sancarloslife.com/wp-content/uploads/2022/10/city-of-san-carlos-ca-logo.png",
          "alt": "",
-         "href": ""
+         "href": "",
+         "look": {
+          "m": {
+           "ta": "center"
+          }
+         }
         },
         {
          "t": "heading",
@@ -1155,12 +1691,27 @@
          "text": "Centennial Official Website",
          "href": "https://www.cityofsancarlos.org/community/city_centennial_2025/index.php"
         }
-       ]
+       ],
+       "pct": 100.0
       }
+     ],
+     "rw": 50.0,
+     "mw": 1280,
+     "pad": [
+      27,
+      0,
+      27,
+      0
      ]
     }
    ],
-   "id": "faq"
+   "id": "faq",
+   "pad": [
+    55,
+    55
+   ]
   }
- ]
+ ],
+ "bare": true,
+ "banner": "https://sancarloslife.com/wp-content/uploads/san-carlos-ca-bay-area.png"
 }

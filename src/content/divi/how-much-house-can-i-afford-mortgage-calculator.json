@@ -1,0 +1,164 @@
+{
+ "slug": "how-much-house-can-i-afford-mortgage-calculator",
+ "title": "Mortgage Calculator",
+ "wpId": 3148,
+ "modified": "2026-07-08T13:44:34",
+ "sections": [
+  {
+   "rows": [
+    {
+     "cols": [
+      {
+       "w": "4/4",
+       "items": [
+        {
+         "t": "text",
+         "html": "<h3 style=\"text-align: center;\"><span class=\"blue\">HOW MUCH HOUSE</span> CAN I AFFORD?</h3>",
+         "look": {
+          "h2": {
+           "f": "label",
+           "tt": "uppercase",
+           "s": 36
+          }
+         }
+        },
+        {
+         "t": "divider"
+        }
+       ],
+       "pct": 100.0
+      }
+     ],
+     "rw": 80.01,
+     "mw": 1280,
+     "pad": [
+      27,
+      0,
+      27,
+      0
+     ]
+    },
+    {
+     "cols": [
+      {
+       "w": "3/4",
+       "items": [
+        {
+         "t": "calculator"
+        }
+       ],
+       "look": {
+        "bg": "wp-pale"
+       },
+       "pct": 74.199
+      },
+      {
+       "w": "1/4",
+       "items": [
+        {
+         "t": "image",
+         "src": "https://sancarloslife.com/wp-content/uploads/2022/08/viv-kelvin-and-mark-martinho-of-vabrato-real-estate-san-carlos-realtors.jpg",
+         "alt": "",
+         "href": ""
+        },
+        {
+         "t": "image",
+         "src": "https://sancarloslife.com/wp-content/uploads/2022/08/vabrato-logo-2.png",
+         "alt": "",
+         "href": "",
+         "look": {
+          "m": {
+           "mt": -35,
+           "wpx": 77,
+           "ta": "center"
+          }
+         }
+        },
+        {
+         "t": "text",
+         "html": "<p><span style=\"color: #ffffff;\">Need Help with Financing a Home Purchase? </span></p>",
+         "look": {
+          "m": {
+           "ta": "center"
+          },
+          "b": {
+           "w": "700",
+           "c": "white",
+           "s": 17
+          }
+         }
+        },
+        {
+         "t": "text",
+         "html": "<p><span style=\"color: #ffffff;\">Mark and Viv can refer you to one of their trusted mortgage brokers to help you make that dream house a reality.</span></p>",
+         "look": {
+          "m": {
+           "ta": "center"
+          },
+          "b": {
+           "c": "white",
+           "s": 13
+          }
+         }
+        },
+        {
+         "t": "button",
+         "text": "CALL US",
+         "href": "tel:+16502917241"
+        },
+        {
+         "t": "button",
+         "text": "SEND US AN EMAIL",
+         "href": "mailto:viv@vabrato.com"
+        },
+        {
+         "t": "text",
+         "html": "<p><span style=\"color: #fcfcfc;\">San Carlos Life is maintained by the Vabrato Team as part of the San Carlos Community.</span></p>",
+         "look": {
+          "m": {
+           "ta": "center"
+          },
+          "b": {
+           "c": "white",
+           "s": 10
+          }
+         }
+        }
+       ],
+       "look": {
+        "bg": "wp-sea",
+        "pad": {
+         "t": 14,
+         "r": 14,
+         "b": 14,
+         "l": 14
+        }
+       },
+       "pad": [
+        14,
+        14,
+        14,
+        14
+       ],
+       "pct": 22.781
+      }
+     ],
+     "rw": 80.01,
+     "mw": 1280,
+     "pad": [
+      27,
+      0,
+      27,
+      0
+     ]
+    }
+   ],
+   "pad": [
+    55,
+    55
+   ]
+  }
+ ],
+ "bare": true,
+ "banner": "https://sancarloslife.com/wp-content/uploads/san-carlos-ca-bay-area.png"
+}

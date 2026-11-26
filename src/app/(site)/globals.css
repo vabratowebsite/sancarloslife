@@ -16,6 +16,33 @@
   --scl-coral-500: #e0735a;
   /* Coral for small text on white (Coral 500 is below AA contrast at small sizes). */
   --scl-coral-700: #b4503a;
+
+  /* The WordPress site's colors, used by the header, the footer and the pages copied from it. */
+  --scl-wp-teal: #217a86;
+  --scl-wp-cyan: #1a93a3;
+  --scl-wp-link: #008080;
+  --scl-wp-mint: #66b2b2;
+  --scl-wp-sky: #d7e9e9;
+  --scl-wp-ink: #333333;
+  --scl-wp-gray: #666666;
+  --scl-wp-black: #111111;
+  --scl-wp-sand: #f7f7ef;
+  --scl-wp-pale: #e7f6fc;
+  --scl-wp-blue: #a5cfe3;
+  --scl-wp-sea: #30afc0;
+  --scl-wp-aqua: #00aeae;
+  --scl-wp-navy: #1b2a4a;
+  --scl-wp-slate: #4a4f59;
+  /* The FAQ label green (#2a9d8f on the live site), darkened to pass AA on the sand background. */
+  --scl-wp-green: #1e7469;
+  --scl-wp-line: #d8d8d8;
+  --scl-wp-rule: #e3e6ea;
+  --scl-wp-hair: #eeeeee;
+  --scl-wp-dark: #444444;
+  --scl-wp-forest: #0b604f;
+  --scl-wp-field: #f0f4f7;
+  --scl-wp-placeholder: #555555;
+  --scl-wp-double: rgb(0 174 174 / 84%);
 }
 
 @theme inline {
@@ -28,6 +55,30 @@
   --color-ink-500: var(--scl-ink-500);
   --color-coral-500: var(--scl-coral-500);
   --color-coral-700: var(--scl-coral-700);
+  --color-wp-teal: var(--scl-wp-teal);
+  --color-wp-cyan: var(--scl-wp-cyan);
+  --color-wp-link: var(--scl-wp-link);
+  --color-wp-mint: var(--scl-wp-mint);
+  --color-wp-sky: var(--scl-wp-sky);
+  --color-wp-ink: var(--scl-wp-ink);
+  --color-wp-gray: var(--scl-wp-gray);
+  --color-wp-black: var(--scl-wp-black);
+  --color-wp-sand: var(--scl-wp-sand);
+  --color-wp-pale: var(--scl-wp-pale);
+  --color-wp-blue: var(--scl-wp-blue);
+  --color-wp-sea: var(--scl-wp-sea);
+  --color-wp-aqua: var(--scl-wp-aqua);
+  --color-wp-navy: var(--scl-wp-navy);
+  --color-wp-slate: var(--scl-wp-slate);
+  --color-wp-green: var(--scl-wp-green);
+  --color-wp-line: var(--scl-wp-line);
+  --color-wp-rule: var(--scl-wp-rule);
+  --color-wp-hair: var(--scl-wp-hair);
+  --color-wp-dark: var(--scl-wp-dark);
+  --color-wp-forest: var(--scl-wp-forest);
+  --color-wp-field: var(--scl-wp-field);
+  --color-wp-placeholder: var(--scl-wp-placeholder);
+  --color-wp-double: var(--scl-wp-double);
   --color-background: var(--scl-white);
   --color-foreground: var(--scl-ink-900);
 
@@ -181,6 +232,46 @@
     cursor: pointer;
   }
 }
+
+/*
+  The WordPress look: the header, the footer and the pages copied from the old site use its
+  fonts (Open Sans text, Bebas Neue labels and buttons, "Book Antiqua" headings) and its 14px
+  body text. Tailwind inlines the font tokens, so the scope swaps the font variables underneath.
+*/
+/* Oswald itself, for the few WordPress spots that use it while labels in .wp-look switch to Bebas Neue. */
+:root { --font-oswald-real: var(--font-oswald), "Arial Narrow", sans-serif; --font-raleway-real: var(--font-raleway), Arial, sans-serif; }
+.wp-look {
+  --font-heading: "Book Antiqua", "Palatino Linotype", Palatino, P052, "URW Palladio L", serif;
+  --font-sans: var(--font-opensans), Arial, sans-serif;
+  --font-label: var(--font-bebas), Helvetica, Arial, sans-serif;
+  --font-lato: var(--font-opensans);
+  --font-oswald: var(--font-bebas);
+  --font-playfair: "Book Antiqua", "Palatino Linotype", Palatino, P052, "URW Palladio L", serif;
+  font-family: var(--font-opensans), Arial, sans-serif;
+  font-size: 14px;
+  line-height: 1.7;
+  color: var(--color-wp-gray);
+}
+.wp-look .eyebrow { letter-spacing: 0.02em; }
+/* WordPress defaults for text modules: paragraphs #111, links #008080, Oswald headings except h3,
+   which the old theme sets in Book Antiqua 39px capitals. Module looks (the --h*- variables) win. */
+.wp-look .divi-text { color: var(--b-c, var(--scl-wp-black)); }
+.wp-look .divi-look { color: var(--b-c, var(--scl-wp-black)); }
+.wp-look .divi-text a { color: var(--scl-wp-link); }
+/* The old theme colors every paragraph #111 directly, so a module's own text color only reaches
+   paragraphs when its stylesheet targets them (--pc). */
+.wp-look .divi-text p { color: var(--pc, var(--scl-wp-black)); }
+.wp-look .divi-text h1, .wp-look .divi-text h2, .wp-look .divi-text h4, .wp-look .divi-text h5, .wp-look .divi-text h6 { line-height: 1.5; padding-bottom: 10px; }
+.wp-look .divi-text h1 { font-family: var(--h1-f, var(--font-oswald-real)); font-size: var(--h1-s, 30px); font-weight: var(--h1-w, 500); color: var(--h1-c, var(--scl-wp-ink)); }
+.wp-look .divi-text h2 { font-family: var(--h2-f, var(--font-oswald-real)); font-size: var(--h2-s, 26px); font-weight: var(--h2-w, 500); color: var(--h2-c, var(--scl-wp-ink)); }
+.wp-look .divi-text h3 { font-family: var(--h3-f, var(--font-heading)); font-size: var(--h3-s, clamp(26px, 2.86vw, 39px)); font-weight: var(--h3-w, 400); color: var(--h3-c, var(--scl-wp-ink)); text-transform: var(--h3-tt, uppercase); letter-spacing: var(--h3-ls, normal); line-height: 1.2; padding-bottom: 10px; }
+.wp-look .divi-text h4 { font-family: var(--h4-f, var(--font-oswald-real)); font-size: var(--h4-s, 18px); font-weight: var(--h4-w, 500); color: var(--h4-c, var(--scl-wp-ink)); }
+.wp-look .divi-text h5, .wp-look .divi-text h6 { font-family: var(--h5-f, var(--font-oswald-real)); font-size: var(--h5-s, 16px); font-weight: 500; color: var(--h5-c, var(--scl-wp-ink)); }
+/* Landing pages built on WordPress's blank template show no site header or footer. */
+body:has(.wp-bare) #site-header, body:has(.wp-bare) #site-footer { display: none; }
+
+/* Divi rows: 80% of the window, at most 1280px. */
+.wp-row { width: 80%; max-width: 1280px; margin-inline: auto; }
 
 /* Pages rebuilt from the WordPress layouts (src/components/divi). */
 .divi-text { color: var(--color-ink-900); }

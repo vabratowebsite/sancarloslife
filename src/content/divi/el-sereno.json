@@ -21,27 +21,46 @@
            "s": 36
           },
           "b": {
-           "f": "sans",
+           "f": "raleway-real",
            "w": "400",
            "c": "white",
            "s": 77,
            "ps": 80
           },
           "h1": {
-           "f": "sans",
-           "c": "ink-900",
+           "f": "raleway-real",
+           "c": "wp-black",
            "s": 77,
            "ps": 35
           }
          }
         }
-       ]
+       ],
+       "pct": 100.0
       }
+     ],
+     "rw": 79.06,
+     "mw": 1080,
+     "pad": [
+      27,
+      0,
+      27,
+      0
      ]
     }
    ],
    "hide": [
     "desktop"
+   ],
+   "look": {
+    "pad": {
+     "t": 28,
+     "b": 14
+    }
+   },
+   "pad": [
+    55,
+    55
    ]
   },
   {
@@ -55,20 +74,35 @@
         {
          "t": "embed",
          "src": "https://player.vimeo.com/video/989203043?muted=1&autoplay=1&loop=1&autopause=1&controls=0&dnt=1",
-         "title": "reduced-size-parks-and-trails-cover-video"
+         "title": "reduced-size-parks-and-trails-cover-video",
+         "bg": "https://sancarloslife.com/wp-content/uploads/2022/11/san-carlos-ca-background-bay-area-view.jpg"
         },
         {
          "t": "hero",
          "title": "El Sereno & White Oaks",
          "subtitle": "",
-         "html": "",
          "buttons": [],
+         "html": "",
+         "hide": [
+          "phone"
+         ],
          "poster": "https://sancarloslife.com/wp-content/uploads/san-carlos-ca-background-bay-area-view.jpg"
         }
        ]
       }
      ]
     }
+   ],
+   "look": {
+    "mt": -15,
+    "pad": {
+     "t": 0,
+     "b": 0
+    }
+   },
+   "pad": [
+    0,
+    0
    ]
   },
   {
@@ -77,7 +111,8 @@
      "cols": [
       {
        "w": "1/5",
-       "items": []
+       "items": [],
+       "pct": 15.556
       },
       {
        "w": "3/5",
@@ -98,14 +133,36 @@
           }
          }
         }
-       ]
+       ],
+       "pct": 57.778
       },
       {
        "w": "1/5",
-       "items": []
+       "items": [],
+       "pct": 15.556
       }
+     ],
+     "look": {
+      "pad": {
+       "b": 27
+      }
+     },
+     "rw": 79.06,
+     "mw": 1080,
+     "pad": [
+      27,
+      0,
+      27,
+      0
      ]
     }
+   ],
+   "look": {
+    "mt": -90
+   },
+   "pad": [
+    55,
+    55
    ]
   },
   {
@@ -119,10 +176,36 @@
          "t": "video",
          "id": "FqNvlYvCFrA"
         }
-       ]
+       ],
+       "pct": 100.0
       }
+     ],
+     "look": {
+      "pad": {
+       "t": 1,
+       "r": 21,
+       "b": 1,
+       "l": 21
+      }
+     },
+     "rw": 79.06,
+     "mw": 1080,
+     "pad": [
+      27,
+      0,
+      27,
+      0
      ]
     }
+   ],
+   "look": {
+    "pad": {
+     "t": 0
+    }
+   },
+   "pad": [
+    55,
+    55
    ]
   },
   {
@@ -149,8 +232,17 @@
           }
          }
         }
-       ]
+       ],
+       "pct": 100.0
       }
+     ],
+     "rw": 79.06,
+     "mw": 1080,
+     "pad": [
+      27,
+      0,
+      27,
+      0
      ]
     },
     {
@@ -172,7 +264,8 @@
           }
          }
         }
-       ]
+       ],
+       "pct": 20.833
       },
       {
        "w": "1/4",
@@ -191,7 +284,8 @@
           }
          }
         }
-       ]
+       ],
+       "pct": 20.833
       },
       {
        "w": "1/4",
@@ -210,7 +304,8 @@
           }
          }
         }
-       ]
+       ],
+       "pct": 20.833
       },
       {
        "w": "1/4",
@@ -229,8 +324,22 @@
           }
          }
         }
-       ]
+       ],
+       "pct": 20.833
       }
+     ],
+     "look": {
+      "pad": {
+       "b": 30
+      }
+     },
+     "rw": 79.06,
+     "mw": 1080,
+     "pad": [
+      27,
+      0,
+      27,
+      0
      ]
     },
     {
@@ -252,7 +361,8 @@
           }
          }
         }
-       ]
+       ],
+       "pct": 20.833
       },
       {
        "w": "1/4",
@@ -271,7 +381,8 @@
           }
          }
         }
-       ]
+       ],
+       "pct": 20.833
       },
       {
        "w": "1/4",
@@ -290,7 +401,8 @@
           }
          }
         }
-       ]
+       ],
+       "pct": 20.833
       },
       {
        "w": "1/4",
@@ -309,10 +421,28 @@
           }
          }
         }
-       ]
+       ],
+       "pct": 20.833
       }
+     ],
+     "look": {
+      "pad": {
+       "b": 30
+      }
+     },
+     "rw": 79.06,
+     "mw": 1080,
+     "pad": [
+      27,
+      0,
+      27,
+      0
      ]
     }
+   ],
+   "pad": [
+    55,
+    55
    ]
   },
   {
@@ -326,10 +456,23 @@
          "t": "text",
          "html": "<h3 style=\"text-align: center;\"><span style=\"color: #12aa9b;\">PHOTO </span>GALLERY</h3>"
         }
-       ]
+       ],
+       "pct": 100.0
       }
+     ],
+     "rw": 79.06,
+     "mw": 1080,
+     "pad": [
+      27,
+      0,
+      27,
+      0
      ]
     }
+   ],
+   "pad": [
+    55,
+    55
    ]
   },
   {
@@ -343,8 +486,17 @@
          "t": "text",
          "html": "<h3 style=\"text-align: center;\"><span style=\"color: #12aa9b;\">MAP AND </span>PLACES</h3>"
         }
-       ]
+       ],
+       "pct": 100.0
       }
+     ],
+     "rw": 79.06,
+     "mw": 1080,
+     "pad": [
+      27,
+      0,
+      27,
+      0
      ]
     },
     {
@@ -356,10 +508,23 @@
          "t": "map",
          "id": "28"
         }
-       ]
+       ],
+       "pct": 100.0
       }
+     ],
+     "rw": 79.06,
+     "mw": 1080,
+     "pad": [
+      27,
+      0,
+      27,
+      0
      ]
     }
+   ],
+   "pad": [
+    55,
+    55
    ]
   },
   {
@@ -372,6 +537,10 @@
         {
          "t": "text",
          "html": "<h3 style=\"text-align: center;\"><span style=\"color: #12aa9b;\">HOMES </span>FOR SALE</h3>"
+        },
+        {
+         "t": "idx",
+         "w": "map"
         },
         {
          "t": "text",
@@ -389,10 +558,20 @@
          }
         },
         {
-         "t": "listings"
+         "t": "idx",
+         "w": "results"
         }
-       ]
+       ],
+       "pct": 100.0
       }
+     ],
+     "rw": 79.06,
+     "mw": 1080,
+     "pad": [
+      27,
+      0,
+      27,
+      0
      ]
     },
     {
@@ -401,11 +580,54 @@
        "w": "4/4",
        "items": [
         {
-         "t": "text",
-         "html": "<section class=\"scl-faq\">\n<p class=\"scl-label\">WHITE OAKS <span class=\"navy\">QUESTIONS</span></p>\n<details>\n<summary>What is White Oaks known for?</summary>\n<p>One word: school. White Oaks Elementary School is one of the highest-rated public elementary schools in California, and the neighborhood is centered around it. That school assignment is the single biggest driver of buyer demand here. White Oaks also has tree-lined residential streets, well-maintained homes, and a tight-knit family-oriented community feel.</p>\n</details>\n<details>\n<summary>What is White Oaks Elementary School?</summary>\n<p>White Oaks Elementary serves grades K–3 within the San Carlos School District. It consistently earns top ratings — an A from Niche and a 10/10 GreatSchools rating — and is one of the most sought-after public elementary schools in the Bay Area. The school sits at 1901 White Oak Way. Note: White Oaks serves the southern portion of the neighborhood (south of Belmont Avenue). The northern portion is assigned to Brittan Acres Elementary, which is also strong but a different school. Always verify school assignment for the exact address with the district.</p>\n</details>\n<details>\n<summary>What middle school and high school serve White Oaks?</summary>\n<p>Middle school is typically Central Middle School. High school is typically Sequoia High School. As with elementary, verify the specific address assignment with the San Carlos School District (K–8) and Sequoia Union High School District (9–12) before relying on this.</p>\n</details>\n<details>\n<summary>What kinds of homes are in White Oaks?</summary>\n<p>Mostly single-family homes on smaller, flatter lots — typically 4,500–5,500 square feet. The housing stock leans toward small bungalows and ranch-style homes, with some larger remodels and newer traditional-style builds added by local builders. Lot sizes here tend to be among the smallest in San Carlos, and homes tend toward the lowest median square footage in town.</p>\n</details>\n<details>\n<summary>How are home prices in White Oaks?</summary>\n<p>Among the highest price-per-square-foot in San Carlos, driven by the school assignment. Small bungalows can start around $1.5M and go up to $2.5M, with larger or newly built homes sometimes exceeding $3M. You're paying for the school zone and the location more than for raw square footage — that's the calculation buyers are making here.</p>\n</details>\n<details>\n<summary>Is White Oaks walkable?</summary>\n<p>Somewhat. The neighborhood itself is flat and pleasant to walk, but it's not as close to Laurel Street and downtown as Howard Park. You can walk to downtown from much of White Oaks, but it's a longer walk — bike or short drive is more typical. Highway 280 and 101 are both close, which makes commuting straightforward.</p>\n</details>\n<details>\n<summary>What should buyers watch for in White Oaks?</summary>\n<p>The premium is real, and so are the trade-offs. Homes are smaller, lots are smaller, and you'll get less house here than in other San Carlos neighborhoods at the same price. The school assignment is the value driver — but boundaries can change, and a home in the Brittan Acres zone within \"White Oaks\" isn't the same as a home in the White Oaks Elementary zone. Verify the exact assignment.</p>\n</details>\n<details>\n<summary>What should sellers know about White Oaks?</summary>\n<p>The school zone is your headline if your home is in the White Oaks Elementary boundary — confirm it and document it clearly. Smaller homes here outperform when staged well; they're not competing on square footage, they're competing on light, layout, and finish. Family buyers do most of the shopping here, so a clean, kid-friendly presentation matters.</p>\n</details>\n</section>"
+         "t": "faq",
+         "label": "WHITE OAKS <span class=\"navy\">QUESTIONS</span>",
+         "items": [
+          {
+           "q": "What is White Oaks known for?",
+           "html": "<p>One word: school. White Oaks Elementary School is one of the highest-rated public elementary schools in California, and the neighborhood is centered around it. That school assignment is the single biggest driver of buyer demand here. White Oaks also has tree-lined residential streets, well-maintained homes, and a tight-knit family-oriented community feel.</p>"
+          },
+          {
+           "q": "What is White Oaks Elementary School?",
+           "html": "<p>White Oaks Elementary serves grades K–3 within the San Carlos School District. It consistently earns top ratings — an A from Niche and a 10/10 GreatSchools rating — and is one of the most sought-after public elementary schools in the Bay Area. The school sits at 1901 White Oak Way. Note: White Oaks serves the southern portion of the neighborhood (south of Belmont Avenue). The northern portion is assigned to Brittan Acres Elementary, which is also strong but a different school. Always verify school assignment for the exact address with the district.</p>"
+          },
+          {
+           "q": "What middle school and high school serve White Oaks?",
+           "html": "<p>Middle school is typically Central Middle School. High school is typically Sequoia High School. As with elementary, verify the specific address assignment with the San Carlos School District (K–8) and Sequoia Union High School District (9–12) before relying on this.</p>"
+          },
+          {
+           "q": "What kinds of homes are in White Oaks?",
+           "html": "<p>Mostly single-family homes on smaller, flatter lots — typically 4,500–5,500 square feet. The housing stock leans toward small bungalows and ranch-style homes, with some larger remodels and newer traditional-style builds added by local builders. Lot sizes here tend to be among the smallest in San Carlos, and homes tend toward the lowest median square footage in town.</p>"
+          },
+          {
+           "q": "How are home prices in White Oaks?",
+           "html": "<p>Among the highest price-per-square-foot in San Carlos, driven by the school assignment. Small bungalows can start around $1.5M and go up to $2.5M, with larger or newly built homes sometimes exceeding $3M. You're paying for the school zone and the location more than for raw square footage — that's the calculation buyers are making here.</p>"
+          },
+          {
+           "q": "Is White Oaks walkable?",
+           "html": "<p>Somewhat. The neighborhood itself is flat and pleasant to walk, but it's not as close to Laurel Street and downtown as Howard Park. You can walk to downtown from much of White Oaks, but it's a longer walk — bike or short drive is more typical. Highway 280 and 101 are both close, which makes commuting straightforward.</p>"
+          },
+          {
+           "q": "What should buyers watch for in White Oaks?",
+           "html": "<p>The premium is real, and so are the trade-offs. Homes are smaller, lots are smaller, and you'll get less house here than in other San Carlos neighborhoods at the same price. The school assignment is the value driver — but boundaries can change, and a home in the Brittan Acres zone within \"White Oaks\" isn't the same as a home in the White Oaks Elementary zone. Verify the exact assignment.</p>"
+          },
+          {
+           "q": "What should sellers know about White Oaks?",
+           "html": "<p>The school zone is your headline if your home is in the White Oaks Elementary boundary — confirm it and document it clearly. Smaller homes here outperform when staged well; they're not competing on square footage, they're competing on light, layout, and finish. Family buyers do most of the shopping here, so a clean, kid-friendly presentation matters.</p>"
+          }
+         ]
         }
-       ]
+       ],
+       "pct": 100.0
       }
+     ],
+     "rw": 79.06,
+     "mw": 1080,
+     "pad": [
+      27,
+      0,
+      27,
+      0
      ]
     },
     {
@@ -421,9 +643,31 @@
           "text": "Browse Neighborhood",
           "href": "https://sancarloslife.com/alder-manor/"
          },
-         "bg": "https://sancarloslife.com/wp-content/uploads/alder-manor-in-san-carlos-ca-photo-by-vabrato-real-estate-services.jpg"
+         "bg": "https://sancarloslife.com/wp-content/uploads/2022/08/alder-manor-in-san-carlos-ca-photo-by-vabrato-real-estate-services.jpg",
+         "look": {
+          "t": {
+           "ta": "left",
+           "f": "heading",
+           "c": "white",
+           "s": 35
+          },
+          "m": {
+           "pad": {
+            "t": 140,
+            "b": 0
+           },
+           "sh": 1
+          },
+          "h2": {
+           "f": "heading",
+           "c": "white",
+           "s": 35,
+           "ta": "left"
+          }
+         }
         }
-       ]
+       ],
+       "pct": 15.556
       },
       {
        "w": "1/5",
@@ -436,9 +680,31 @@
           "text": "Browse Neighborhood",
           "href": "https://sancarloslife.com/beverly-terrace/"
          },
-         "bg": "https://sancarloslife.com/wp-content/uploads/beverley-terraces-in-san-carlos-ca-photo-by-vabrato-real-estate-services.jpg"
+         "bg": "https://sancarloslife.com/wp-content/uploads/2022/08/beverley-terraces-in-san-carlos-ca-photo-by-vabrato-real-estate-services.jpg",
+         "look": {
+          "t": {
+           "ta": "left",
+           "f": "heading",
+           "c": "white",
+           "s": 35
+          },
+          "m": {
+           "sh": 1,
+           "pad": {
+            "t": 140,
+            "b": 0
+           }
+          },
+          "h2": {
+           "f": "heading",
+           "c": "white",
+           "s": 35,
+           "ta": "left"
+          }
+         }
         }
-       ]
+       ],
+       "pct": 15.556
       },
       {
        "w": "1/5",
@@ -451,9 +717,31 @@
           "text": "Browse Neighborhood",
           "href": "https://sancarloslife.com/clearfield-park/"
          },
-         "bg": "https://sancarloslife.com/wp-content/uploads/clearfield-park-in-san-carlos-ca-photo-by-vabrato-real-estate-services.jpg"
+         "bg": "https://sancarloslife.com/wp-content/uploads/2022/08/clearfield-park-in-san-carlos-ca-photo-by-vabrato-real-estate-services.jpg",
+         "look": {
+          "t": {
+           "ta": "left",
+           "f": "heading",
+           "c": "white",
+           "s": 35
+          },
+          "m": {
+           "sh": 1,
+           "pad": {
+            "t": 140,
+            "b": 0
+           }
+          },
+          "h2": {
+           "f": "heading",
+           "c": "white",
+           "s": 35,
+           "ta": "left"
+          }
+         }
         }
-       ]
+       ],
+       "pct": 15.556
       },
       {
        "w": "1/5",
@@ -466,9 +754,31 @@
           "text": "Browse Neighborhood",
           "href": "https://sancarloslife.com/cordes/"
          },
-         "bg": "https://sancarloslife.com/wp-content/uploads/cordes-in-san-carlos-ca-photo-by-vabrato-real-estate-services.jpg"
+         "bg": "https://sancarloslife.com/wp-content/uploads/2022/08/cordes-in-san-carlos-ca-photo-by-vabrato-real-estate-services.jpg",
+         "look": {
+          "t": {
+           "ta": "left",
+           "f": "heading",
+           "c": "white",
+           "s": 35
+          },
+          "m": {
+           "sh": 1,
+           "pad": {
+            "t": 140,
+            "b": 0
+           }
+          },
+          "h2": {
+           "f": "heading",
+           "c": "white",
+           "s": 35,
+           "ta": "left"
+          }
+         }
         }
-       ]
+       ],
+       "pct": 15.556
       },
       {
        "w": "1/5",
@@ -481,13 +791,48 @@
           "text": "Browse Neighborhood",
           "href": "https://sancarloslife.com/howard-park/"
          },
-         "bg": "https://sancarloslife.com/wp-content/uploads/howard-park-san-carlos-ca-v.jpg"
+         "bg": "https://sancarloslife.com/wp-content/uploads/2022/08/howard-park-san-carlos-ca-v.jpg",
+         "look": {
+          "t": {
+           "ta": "left",
+           "f": "heading",
+           "c": "white",
+           "s": 35
+          },
+          "m": {
+           "sh": 1,
+           "pad": {
+            "t": 140,
+            "b": 0
+           }
+          },
+          "h2": {
+           "f": "heading",
+           "c": "white",
+           "s": 35,
+           "ta": "left"
+          }
+         }
         }
-       ]
+       ],
+       "pct": 15.556
       }
+     ],
+     "rw": 79.06,
+     "mw": 1080,
+     "pad": [
+      27,
+      0,
+      27,
+      0
      ]
     }
+   ],
+   "pad": [
+    55,
+    55
    ]
   }
- ]
+ ],
+ "bare": true
 }

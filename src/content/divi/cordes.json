@@ -21,24 +21,46 @@
            "s": 36
           },
           "b": {
-           "f": "sans",
+           "f": "raleway-real",
            "w": "400",
            "c": "white",
            "s": 77,
            "ps": 80
           },
           "h1": {
-           "f": "sans",
-           "c": "ink-900",
+           "f": "raleway-real",
+           "c": "wp-black",
            "s": 77,
            "ps": 35
           }
          }
         }
-       ]
+       ],
+       "pct": 100.0
       }
+     ],
+     "rw": 79.06,
+     "mw": 1080,
+     "pad": [
+      27,
+      0,
+      27,
+      0
      ]
     }
+   ],
+   "hide": [
+    "desktop"
+   ],
+   "look": {
+    "pad": {
+     "t": 28,
+     "b": 14
+    }
+   },
+   "pad": [
+    55,
+    55
    ]
   },
   {
@@ -52,20 +74,35 @@
         {
          "t": "embed",
          "src": "https://player.vimeo.com/video/989203096?muted=1&autoplay=1&loop=1&autopause=1&controls=0&dnt=1",
-         "title": "reduced-size-parks-and-trails-cover-video"
+         "title": "reduced-size-parks-and-trails-cover-video",
+         "bg": "https://sancarloslife.com/wp-content/uploads/2022/11/san-carlos-ca-background-bay-area-view.jpg"
         },
         {
          "t": "hero",
          "title": "Cordes",
          "subtitle": "",
-         "html": "",
          "buttons": [],
+         "html": "",
+         "hide": [
+          "phone"
+         ],
          "poster": "https://sancarloslife.com/wp-content/uploads/san-carlos-ca-background-bay-area-view.jpg"
         }
        ]
       }
      ]
     }
+   ],
+   "look": {
+    "mt": -15,
+    "pad": {
+     "t": 0,
+     "b": 0
+    }
+   },
+   "pad": [
+    0,
+    0
    ]
   },
   {
@@ -74,7 +111,8 @@
      "cols": [
       {
        "w": "1/5",
-       "items": []
+       "items": [],
+       "pct": 15.556
       },
       {
        "w": "3/5",
@@ -95,14 +133,39 @@
           }
          }
         }
-       ]
+       ],
+       "pct": 57.778
       },
       {
        "w": "1/5",
-       "items": []
+       "items": [],
+       "pct": 15.556
       }
+     ],
+     "look": {
+      "pad": {
+       "b": 27
+      }
+     },
+     "rw": 79.06,
+     "mw": 1080,
+     "pad": [
+      27,
+      0,
+      27,
+      0
      ]
     }
+   ],
+   "look": {
+    "mt": -90,
+    "pad": {
+     "b": 6
+    }
+   },
+   "pad": [
+    55,
+    55
    ]
   },
   {
@@ -116,10 +179,36 @@
          "t": "video",
          "id": "wE-Mocsj7N0"
         }
-       ]
+       ],
+       "pct": 100.0
       }
+     ],
+     "look": {
+      "pad": {
+       "t": 0,
+       "r": 77,
+       "b": 0,
+       "l": 77
+      }
+     },
+     "rw": 79.06,
+     "mw": 1080,
+     "pad": [
+      27,
+      0,
+      27,
+      0
      ]
     }
+   ],
+   "look": {
+    "pad": {
+     "t": 0
+    }
+   },
+   "pad": [
+    55,
+    55
    ]
   },
   {
@@ -146,8 +235,17 @@
           }
          }
         }
-       ]
+       ],
+       "pct": 100.0
       }
+     ],
+     "rw": 79.06,
+     "mw": 1080,
+     "pad": [
+      27,
+      0,
+      27,
+      0
      ]
     },
     {
@@ -169,7 +267,8 @@
           }
          }
         }
-       ]
+       ],
+       "pct": 20.833
       },
       {
        "w": "1/4",
@@ -188,7 +287,8 @@
           }
          }
         }
-       ]
+       ],
+       "pct": 20.833
       },
       {
        "w": "1/4",
@@ -207,7 +307,8 @@
           }
          }
         }
-       ]
+       ],
+       "pct": 20.833
       },
       {
        "w": "1/4",
@@ -226,8 +327,22 @@
           }
          }
         }
-       ]
+       ],
+       "pct": 20.833
       }
+     ],
+     "look": {
+      "pad": {
+       "b": 30
+      }
+     },
+     "rw": 79.06,
+     "mw": 1080,
+     "pad": [
+      27,
+      0,
+      27,
+      0
      ]
     },
     {
@@ -249,7 +364,8 @@
           }
          }
         }
-       ]
+       ],
+       "pct": 20.833
       },
       {
        "w": "1/4",
@@ -268,7 +384,8 @@
           }
          }
         }
-       ]
+       ],
+       "pct": 20.833
       },
       {
        "w": "1/4",
@@ -287,7 +404,8 @@
           }
          }
         }
-       ]
+       ],
+       "pct": 20.833
       },
       {
        "w": "1/4",
@@ -306,10 +424,28 @@
           }
          }
         }
-       ]
+       ],
+       "pct": 20.833
       }
+     ],
+     "look": {
+      "pad": {
+       "b": 30
+      }
+     },
+     "rw": 79.06,
+     "mw": 1080,
+     "pad": [
+      27,
+      0,
+      27,
+      0
      ]
     }
+   ],
+   "pad": [
+    55,
+    55
    ]
   },
   {
@@ -323,10 +459,23 @@
          "t": "text",
          "html": "<h3 style=\"text-align: center;\"><span style=\"color: #12aa9b;\">PHOTO </span>GALLERY</h3>"
         }
-       ]
+       ],
+       "pct": 100.0
       }
+     ],
+     "rw": 79.06,
+     "mw": 1080,
+     "pad": [
+      27,
+      0,
+      27,
+      0
      ]
     }
+   ],
+   "pad": [
+    55,
+    55
    ]
   },
   {
@@ -340,8 +489,17 @@
          "t": "text",
          "html": "<h3 style=\"text-align: center;\"><span style=\"color: #12aa9b;\">MAPS AND </span>PLACES</h3>"
         }
-       ]
+       ],
+       "pct": 100.0
       }
+     ],
+     "rw": 79.06,
+     "mw": 1080,
+     "pad": [
+      27,
+      0,
+      27,
+      0
      ]
     },
     {
@@ -353,10 +511,23 @@
          "t": "map",
          "id": "24"
         }
-       ]
+       ],
+       "pct": 100.0
       }
+     ],
+     "rw": 79.06,
+     "mw": 1080,
+     "pad": [
+      27,
+      0,
+      27,
+      0
      ]
     }
+   ],
+   "pad": [
+    55,
+    55
    ]
   },
   {
@@ -369,6 +540,10 @@
         {
          "t": "text",
          "html": "<h3 style=\"text-align: center;\"><span style=\"color: #12aa9b;\">HOMES </span>FOR SALE</h3>"
+        },
+        {
+         "t": "idx",
+         "w": "map"
         },
         {
          "t": "text",
@@ -386,12 +561,26 @@
          }
         },
         {
-         "t": "listings"
+         "t": "idx",
+         "w": "results"
         }
-       ]
+       ],
+       "pct": 100.0
       }
+     ],
+     "rw": 79.06,
+     "mw": 1080,
+     "pad": [
+      27,
+      0,
+      27,
+      0
      ]
     }
+   ],
+   "pad": [
+    55,
+    55
    ]
   },
   {
@@ -402,13 +591,60 @@
        "w": "4/4",
        "items": [
         {
-         "t": "text",
-         "html": "<section class=\"scl-faq\">\n<p class=\"scl-label\">CORDES <span class=\"navy\">QUESTIONS</span></p>\n<details>\n<summary>What is Cordes known for?</summary>\n<p>History, variety, and the Carlmont High School zone. Cordes sits in the northern part of San Carlos and is the city's oldest developed neighborhood — some homes date to the late 1800s, and the original Arguello Adobe (the oldest home ever built in San Carlos) was located here. Today it's a mix of older character homes, mid-century traditionals, and newer custom builds, sometimes side by side on the same block.</p>\n</details>\n<details>\n<summary>Why is Cordes the only neighborhood zoned for Carlmont High?</summary>\n<p>Most of San Carlos feeds into Sequoia High School, but Cordes is one of the few areas zoned for <strong>Carlmont High School</strong>, which carries strong academic ratings and a competitive Biotechnology Institute program. That single school assignment is a major driver of buyer interest in Cordes, especially among families. Always verify current school assignment with the district before assuming.</p>\n</details>\n<details>\n<summary>What elementary and middle schools serve Cordes?</summary>\n<p>Most Cordes homes are assigned to Arundel Elementary (K–3), then Mariposa Upper Elementary (4–5), then Tierra Linda Middle School (6–8). All three are within the San Carlos School District. Arundel Elementary sits right next to Arguello Park, which makes the school-to-playground transition pretty seamless.</p>\n</details>\n<details>\n<summary>What kinds of homes are in Cordes?</summary>\n<p>The variety is unusual. You'll find Victorian-era homes near downtown, 1930s and pre-war character homes, 1970s and 80s builds, and modern custom homes. Lower Cordes (near downtown) tends to have smaller flat lots and is walkable. Upper Cordes (in the hills) has larger lots, more trees, and Bay or canyon views. Prices range widely — entry-level condos around $900K to $1.2M, and hillside homes up to $3.9M.</p>\n</details>\n<details>\n<summary>Is Cordes walkable to downtown?</summary>\n<p>Parts of it, yes — and this is one of Cordes' underrated features. The lower section is closer to the north end of Laurel Street and some of San Carlos's most popular restaurants than many residents realize. Upper Cordes is in the hills and not walkable. The split between \"walkable Cordes\" and \"hillside Cordes\" matters a lot when comparing homes.</p>\n</details>\n<details>\n<summary>What parks are in Cordes?</summary>\n<p>Three: Arguello Park (the largest park in San Carlos at over 23 acres, with playgrounds, baseball fields, and tennis courts), Cedar Street Park, and Hillcrest Circle Park. That's a lot of green space for one neighborhood, and it's part of why families with kids tend to gravitate here.</p>\n</details>\n<details>\n<summary>What should buyers watch for in Cordes?</summary>\n<p>The biggest one is condition variance — Cordes has some of the oldest housing stock in the city, so you can have a beautifully updated 1920s home next door to one that needs major work. Older homes mean older systems: foundation, electrical, plumbing, roof. Inspections matter more here than in newer neighborhoods. Also: hillside homes in upper Cordes need slope and drainage inspections, and some streets lack sidewalks.</p>\n</details>\n<details>\n<summary>What should sellers know about Cordes?</summary>\n<p>The Carlmont zoning is your headline if you're family-targeting. Beyond that, lean into Cordes' character — historic charm, mature trees, walkability for the lower section, views for the upper. Older homes benefit a lot from pre-listing inspections and disclosure packages that get ahead of buyer concerns about foundation, electrical, and roof.</p>\n</details>\n</section>"
+         "t": "faq",
+         "label": "CORDES <span class=\"navy\">QUESTIONS</span>",
+         "items": [
+          {
+           "q": "What is Cordes known for?",
+           "html": "<p>History, variety, and the Carlmont High School zone. Cordes sits in the northern part of San Carlos and is the city's oldest developed neighborhood — some homes date to the late 1800s, and the original Arguello Adobe (the oldest home ever built in San Carlos) was located here. Today it's a mix of older character homes, mid-century traditionals, and newer custom builds, sometimes side by side on the same block.</p>"
+          },
+          {
+           "q": "Why is Cordes the only neighborhood zoned for Carlmont High?",
+           "html": "<p>Most of San Carlos feeds into Sequoia High School, but Cordes is one of the few areas zoned for <strong>Carlmont High School</strong>, which carries strong academic ratings and a competitive Biotechnology Institute program. That single school assignment is a major driver of buyer interest in Cordes, especially among families. Always verify current school assignment with the district before assuming.</p>"
+          },
+          {
+           "q": "What elementary and middle schools serve Cordes?",
+           "html": "<p>Most Cordes homes are assigned to Arundel Elementary (K–3), then Mariposa Upper Elementary (4–5), then Tierra Linda Middle School (6–8). All three are within the San Carlos School District. Arundel Elementary sits right next to Arguello Park, which makes the school-to-playground transition pretty seamless.</p>"
+          },
+          {
+           "q": "What kinds of homes are in Cordes?",
+           "html": "<p>The variety is unusual. You'll find Victorian-era homes near downtown, 1930s and pre-war character homes, 1970s and 80s builds, and modern custom homes. Lower Cordes (near downtown) tends to have smaller flat lots and is walkable. Upper Cordes (in the hills) has larger lots, more trees, and Bay or canyon views. Prices range widely — entry-level condos around $900K to $1.2M, and hillside homes up to $3.9M.</p>"
+          },
+          {
+           "q": "Is Cordes walkable to downtown?",
+           "html": "<p>Parts of it, yes — and this is one of Cordes' underrated features. The lower section is closer to the north end of Laurel Street and some of San Carlos's most popular restaurants than many residents realize. Upper Cordes is in the hills and not walkable. The split between \"walkable Cordes\" and \"hillside Cordes\" matters a lot when comparing homes.</p>"
+          },
+          {
+           "q": "What parks are in Cordes?",
+           "html": "<p>Three: Arguello Park (the largest park in San Carlos at over 23 acres, with playgrounds, baseball fields, and tennis courts), Cedar Street Park, and Hillcrest Circle Park. That's a lot of green space for one neighborhood, and it's part of why families with kids tend to gravitate here.</p>"
+          },
+          {
+           "q": "What should buyers watch for in Cordes?",
+           "html": "<p>The biggest one is condition variance — Cordes has some of the oldest housing stock in the city, so you can have a beautifully updated 1920s home next door to one that needs major work. Older homes mean older systems: foundation, electrical, plumbing, roof. Inspections matter more here than in newer neighborhoods. Also: hillside homes in upper Cordes need slope and drainage inspections, and some streets lack sidewalks.</p>"
+          },
+          {
+           "q": "What should sellers know about Cordes?",
+           "html": "<p>The Carlmont zoning is your headline if you're family-targeting. Beyond that, lean into Cordes' character — historic charm, mature trees, walkability for the lower section, views for the upper. Older homes benefit a lot from pre-listing inspections and disclosure packages that get ahead of buyer concerns about foundation, electrical, and roof.</p>"
+          }
+         ]
         }
-       ]
+       ],
+       "pct": 100.0
       }
+     ],
+     "rw": 79.06,
+     "mw": 1080,
+     "pad": [
+      27,
+      0,
+      27,
+      0
      ]
     }
+   ],
+   "pad": [
+    55,
+    55
    ]
   },
   {
@@ -427,8 +663,17 @@
           }
          }
         }
-       ]
+       ],
+       "pct": 100.0
       }
+     ],
+     "rw": 79.06,
+     "mw": 1080,
+     "pad": [
+      27,
+      0,
+      27,
+      0
      ]
     },
     {
@@ -444,9 +689,31 @@
           "text": "Browse Neighborhood",
           "href": "https://sancarloslife.com/alder-manor/"
          },
-         "bg": "https://sancarloslife.com/wp-content/uploads/alder-manor-in-san-carlos-ca-photo-by-vabrato-real-estate-services.jpg"
+         "bg": "https://sancarloslife.com/wp-content/uploads/2022/08/alder-manor-in-san-carlos-ca-photo-by-vabrato-real-estate-services.jpg",
+         "look": {
+          "t": {
+           "ta": "left",
+           "f": "heading",
+           "c": "white",
+           "s": 35
+          },
+          "m": {
+           "pad": {
+            "t": 140,
+            "b": 0
+           },
+           "sh": 1
+          },
+          "h2": {
+           "f": "heading",
+           "c": "white",
+           "s": 35,
+           "ta": "left"
+          }
+         }
         }
-       ]
+       ],
+       "pct": 15.556
       },
       {
        "w": "1/5",
@@ -459,9 +726,31 @@
           "text": "Browse Neighborhood",
           "href": "https://sancarloslife.com/beverly-terrace/"
          },
-         "bg": "https://sancarloslife.com/wp-content/uploads/beverley-terraces-in-san-carlos-ca-photo-by-vabrato-real-estate-services.jpg"
+         "bg": "https://sancarloslife.com/wp-content/uploads/2022/08/beverley-terraces-in-san-carlos-ca-photo-by-vabrato-real-estate-services.jpg",
+         "look": {
+          "t": {
+           "ta": "left",
+           "f": "heading",
+           "c": "white",
+           "s": 35
+          },
+          "m": {
+           "sh": 1,
+           "pad": {
+            "t": 140,
+            "b": 0
+           }
+          },
+          "h2": {
+           "f": "heading",
+           "c": "white",
+           "s": 35,
+           "ta": "left"
+          }
+         }
         }
-       ]
+       ],
+       "pct": 15.556
       },
       {
        "w": "1/5",
@@ -474,9 +763,31 @@
           "text": "Browse Neighborhood",
           "href": "https://sancarloslife.com/clearfield-park/"
          },
-         "bg": "https://sancarloslife.com/wp-content/uploads/clearfield-park-in-san-carlos-ca-photo-by-vabrato-real-estate-services.jpg"
+         "bg": "https://sancarloslife.com/wp-content/uploads/2022/08/clearfield-park-in-san-carlos-ca-photo-by-vabrato-real-estate-services.jpg",
+         "look": {
+          "t": {
+           "ta": "left",
+           "f": "heading",
+           "c": "white",
+           "s": 35
+          },
+          "m": {
+           "sh": 1,
+           "pad": {
+            "t": 140,
+            "b": 0
+           }
+          },
+          "h2": {
+           "f": "heading",
+           "c": "white",
+           "s": 35,
+           "ta": "left"
+          }
+         }
         }
-       ]
+       ],
+       "pct": 15.556
       },
       {
        "w": "1/5",
@@ -489,9 +800,31 @@
           "text": "Browse Neighborhood",
           "href": "https://sancarloslife.com/el-sereno/"
          },
-         "bg": "https://sancarloslife.com/wp-content/uploads/el-sereno-corte-in-san-carlos-ca-photo-by-vabrato-real-estate-services.jpg"
+         "bg": "https://sancarloslife.com/wp-content/uploads/2022/08/el-sereno-corte-in-san-carlos-ca-photo-by-vabrato-real-estate-services.jpg",
+         "look": {
+          "t": {
+           "ta": "left",
+           "f": "heading",
+           "c": "white",
+           "s": 35
+          },
+          "m": {
+           "sh": 1,
+           "pad": {
+            "t": 140,
+            "b": 0
+           }
+          },
+          "h2": {
+           "f": "heading",
+           "c": "white",
+           "s": 35,
+           "ta": "left"
+          }
+         }
         }
-       ]
+       ],
+       "pct": 15.556
       },
       {
        "w": "1/5",
@@ -504,13 +837,48 @@
           "text": "Browse Neighborhood",
           "href": "https://sancarloslife.com/howard-park/"
          },
-         "bg": "https://sancarloslife.com/wp-content/uploads/howard-park-san-carlos-ca-v.jpg"
+         "bg": "https://sancarloslife.com/wp-content/uploads/2022/08/howard-park-san-carlos-ca-v.jpg",
+         "look": {
+          "t": {
+           "ta": "left",
+           "f": "heading",
+           "c": "white",
+           "s": 35
+          },
+          "m": {
+           "sh": 1,
+           "pad": {
+            "t": 140,
+            "b": 0
+           }
+          },
+          "h2": {
+           "f": "heading",
+           "c": "white",
+           "s": 35,
+           "ta": "left"
+          }
+         }
         }
-       ]
+       ],
+       "pct": 15.556
       }
+     ],
+     "rw": 79.06,
+     "mw": 1080,
+     "pad": [
+      27,
+      0,
+      27,
+      0
      ]
     }
+   ],
+   "pad": [
+    55,
+    55
    ]
   }
- ]
+ ],
+ "bare": true
 }

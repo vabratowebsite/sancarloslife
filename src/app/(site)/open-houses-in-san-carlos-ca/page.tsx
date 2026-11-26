@@ -2,6 +2,8 @@ import { Breadcrumbs } from "@/components/content/Breadcrumbs";
 import { IdxEmbed } from "@/components/realestate/IdxEmbed";
 import { metadataFromPage } from "@/lib/pageMeta";
 import { editablePage, EditMarker, T } from "@/lib/pageEdits";
+import { DiviPage } from "@/components/divi/DiviPage";
+import { diviLayout } from "@/lib/divi/layouts";
 
 const SLUG = "open-houses-in-san-carlos-ca";
 const PATH = `/${SLUG}/`;
@@ -13,6 +15,9 @@ export const generateMetadata = () =>
   });
 
 export default async function OpenHousesPage() {
+  // The live site's layout (src/content/divi); the code below is the earlier version (see the reminder list).
+  const layout = diviLayout("open-houses-in-san-carlos-ca");
+  if (layout) return <DiviPage layout={layout} />;
   await editablePage(SLUG, PATH);
   return (
     <>

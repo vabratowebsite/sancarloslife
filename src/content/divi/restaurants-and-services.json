@@ -21,15 +21,15 @@
            "s": 36
           },
           "b": {
-           "f": "sans",
+           "f": "raleway-real",
            "w": "400",
            "c": "white",
            "s": 77,
            "ps": 80
           },
           "h1": {
-           "f": "sans",
-           "c": "ink-900",
+           "f": "raleway-real",
+           "c": "wp-black",
            "s": 77,
            "ps": 35
           }
@@ -42,7 +42,13 @@
    ],
    "hide": [
     "desktop"
-   ]
+   ],
+   "look": {
+    "pad": {
+     "t": 28,
+     "b": 14
+    }
+   }
   },
   {
    "full": true,
@@ -55,20 +61,35 @@
         {
          "t": "embed",
          "src": "https://player.vimeo.com/video/931588150?muted=1&autoplay=1&loop=1&autopause=1&controls=0&dnt=1",
-         "title": "reduced-size-san-carlos-life-home-video (1)"
+         "title": "reduced-size-san-carlos-life-home-video (1)",
+         "bg": "https://sancarloslife.com/wp-content/uploads/2022/11/san-carlos-ca-background-bay-area-view.jpg"
         },
         {
          "t": "hero",
          "title": "Restaurants and Services",
          "subtitle": "",
-         "html": "",
          "buttons": [],
+         "html": "",
+         "hide": [
+          "phone"
+         ],
          "poster": "https://sancarloslife.com/wp-content/uploads/san-carlos-ca-background-bay-area-view.jpg"
         }
        ]
       }
      ]
     }
+   ],
+   "look": {
+    "mt": -15,
+    "pad": {
+     "t": 0,
+     "b": 0
+    }
+   },
+   "pad": [
+    0,
+    0
    ]
   },
   {
@@ -96,7 +117,7 @@
              "html": "<p>San Carlos is a small city with a quaint downtown scene of its own, which revolves around Laurel Street and El Camino Real. Boutique restaurants and shops owned by local residents occupy most of the spaces, which is good as these create a wider variety of restaurants aside from the usual fast-food and coffee chains.</p>\n<p>Here in downtown San Carlos, you’ll find cuisines from around the world – from the usual American, Mexican, Italian, Japanese, Chinese, and Greek cuisines; to more exotic tastes such as Indian, Native American, Thai, Vietnamese, Burmese, Georgian, or Lebanese cooking. Basking in the warm sun while having a cool drink, gelato ice cream, or coffee, is a relaxing delight since Laurel Street has been transformed into a pedestrian zone dedicated to alfresco dining.</p>\n<p>Boutique shops and services in downtown San Carlos not only provide for the residents’ essential needs but also a means to support local businesses. Some shops and buildings even date back to the early 1900s, serving as monuments of San Carlos’s rich culture and history. Places like the Reading Bug Bookstore, Diddam’s Toystore, The Clocktower Music, Bow-Wow Meow, Sarrtori Apparel, Footwear Inc., are all locally-owned shops and hold a lot of good memories from the people in San Carlos</p>\n<p> </p>\n<p> </p>",
              "look": {
               "b": {
-               "c": "ink-500",
+               "c": "wp-link",
                "s": 16
               },
               "h4": {
@@ -120,12 +141,28 @@
          "alt": "brown and black wooden house",
          "href": ""
         }
+       ],
+       "pad": [
+        31,
+        0,
+        31,
+        0
        ]
       }
      ]
     }
    ],
-   "id": "start"
+   "id": "start",
+   "look": {
+    "mt": -90,
+    "pad": {
+     "b": 5
+    }
+   },
+   "pad": [
+    55,
+    5
+   ]
   },
   {
    "rows": [
@@ -234,6 +271,18 @@
       }
      ]
     }
+   ],
+   "hide": [
+    "phone"
+   ],
+   "look": {
+    "pad": {
+     "b": 115
+    }
+   },
+   "pad": [
+    55,
+    115
    ],
    "bg": "https://sancarloslife.com/wp-content/uploads/2022/10/murale-in-laurel-street-san-carlos-ca-photo-by-vabrato-real-estate-services.jpg",
    "veil": "white"
@@ -393,8 +442,20 @@
           }
          ]
         }
-       ]
+       ],
+       "pct": 100.0
       }
+     ],
+     "look": {
+      "mt": -35
+     },
+     "rw": 80.01,
+     "mw": 1280,
+     "pad": [
+      27,
+      0,
+      27,
+      0
      ]
     },
     {
@@ -407,10 +468,23 @@
          "text": "Browse All Restaurants",
          "href": "https://sancarloslife.com/restaurants-and-services/all-restaurants/"
         }
-       ]
+       ],
+       "pct": 100.0
       }
+     ],
+     "rw": 80.01,
+     "mw": 1280,
+     "pad": [
+      27,
+      0,
+      27,
+      0
      ]
     }
+   ],
+   "pad": [
+    55,
+    55
    ]
   },
   {
@@ -534,10 +608,26 @@
           }
          ]
         }
-       ]
+       ],
+       "pct": 100.0
       }
+     ],
+     "look": {
+      "mt": -35
+     },
+     "rw": 80.01,
+     "mw": 1280,
+     "pad": [
+      27,
+      0,
+      27,
+      0
      ]
     }
+   ],
+   "pad": [
+    55,
+    55
    ]
   },
   {
@@ -565,10 +655,34 @@
          "text": "View Profile",
          "href": "https://sancarloslife.com/restaurant/ale-arsenal/"
         }
-       ]
+       ],
+       "pct": 100.0
       }
+     ],
+     "look": {
+      "pad": {
+       "r": 0,
+       "l": 0
+      }
+     },
+     "rw": 100.0,
+     "mw": 2560,
+     "pad": [
+      27,
+      0,
+      27,
+      0
      ]
     }
+   ],
+   "look": {
+    "pad": {
+     "b": 4
+    }
+   },
+   "pad": [
+    55,
+    4
    ]
   },
   {
@@ -697,8 +811,20 @@
           }
          ]
         }
-       ]
+       ],
+       "pct": 100.0
       }
+     ],
+     "look": {
+      "mt": -35
+     },
+     "rw": 80.01,
+     "mw": 1280,
+     "pad": [
+      27,
+      0,
+      27,
+      0
      ]
     },
     {
@@ -711,10 +837,23 @@
          "text": "Browse All Shops & Services",
          "href": "https://sancarloslife.com/restaurants-and-services/all-shops-services/"
         }
-       ]
+       ],
+       "pct": 100.0
       }
+     ],
+     "rw": 80.01,
+     "mw": 1280,
+     "pad": [
+      27,
+      0,
+      27,
+      0
      ]
     }
+   ],
+   "pad": [
+    55,
+    55
    ]
   },
   {
@@ -725,13 +864,56 @@
        "w": "4/4",
        "items": [
         {
-         "t": "text",
-         "html": "<section class=\"scl-faq\">\n<p class=\"scl-label\">DINING &amp; <span class=\"navy\">LOCAL SERVICES</span></p>\n<details>\n<summary>Where are most San Carlos restaurants?</summary>\n<p>Laurel Street is the heart of it, with El Camino Real picking up the overflow. A few notable spots sit off the main corridors, but if you’re starting from scratch, walk Laurel between San Carlos Avenue and Holly Street — that stretch covers most of what people talk about.</p>\n</details>\n<details>\n<summary>What kinds of restaurants are here?</summary>\n<p>More variety than the city’s size suggests. American, Italian, Mexican, Japanese, Thai, Vietnamese, Indian, Burmese, Georgian, Lebanese, Greek, Chinese — plus solid cafes, bakeries, and a few good cocktail bars. New places open regularly, especially along Laurel.</p>\n</details>\n<details>\n<summary>Is downtown good for outdoor dining?</summary>\n<p>Yes, especially in the warmer months. A number of Laurel Street restaurants have parklets, patios, or sidewalk seating that stays in use most of the year. Availability depends on the restaurant, the season, and what the city has approved at the time.</p>\n</details>\n<details>\n<summary>Are most downtown businesses locally owned?</summary>\n<p>A lot of them are. The mix skews toward local ownership and small operators, which is part of what gives Laurel Street its character. There are a few national chains, but they don’t dominate.</p>\n</details>\n<details>\n<summary>How often are listings updated?</summary>\n<p>We review business pages on a rolling basis. Hours, menus, and ownership change, so call ahead or check the restaurant’s own site before you go. If you notice something out of date, let us know.</p>\n</details>\n<details>\n<summary>Can local businesses be added?</summary>\n<p>Yes — send us your details, photos, and any updates and we’ll review and add or refresh the listing. We want this to be the most useful San Carlos directory on the internet, and that only works if local businesses help keep it current.</p>\n</details>\n<details>\n<summary>How does dining affect San Carlos real estate?</summary>\n<p>It matters more than people think. Walkable proximity to downtown dining is one of the things buyers pay a premium for, especially in neighborhoods like Howard Park. A strong restaurant scene also keeps property values steadier through slower markets.</p>\n</details>\n</section>"
+         "t": "faq",
+         "label": "DINING & <span class=\"navy\">LOCAL SERVICES</span>",
+         "items": [
+          {
+           "q": "Where are most San Carlos restaurants?",
+           "html": "<p>Laurel Street is the heart of it, with El Camino Real picking up the overflow. A few notable spots sit off the main corridors, but if you’re starting from scratch, walk Laurel between San Carlos Avenue and Holly Street — that stretch covers most of what people talk about.</p>"
+          },
+          {
+           "q": "What kinds of restaurants are here?",
+           "html": "<p>More variety than the city’s size suggests. American, Italian, Mexican, Japanese, Thai, Vietnamese, Indian, Burmese, Georgian, Lebanese, Greek, Chinese — plus solid cafes, bakeries, and a few good cocktail bars. New places open regularly, especially along Laurel.</p>"
+          },
+          {
+           "q": "Is downtown good for outdoor dining?",
+           "html": "<p>Yes, especially in the warmer months. A number of Laurel Street restaurants have parklets, patios, or sidewalk seating that stays in use most of the year. Availability depends on the restaurant, the season, and what the city has approved at the time.</p>"
+          },
+          {
+           "q": "Are most downtown businesses locally owned?",
+           "html": "<p>A lot of them are. The mix skews toward local ownership and small operators, which is part of what gives Laurel Street its character. There are a few national chains, but they don’t dominate.</p>"
+          },
+          {
+           "q": "How often are listings updated?",
+           "html": "<p>We review business pages on a rolling basis. Hours, menus, and ownership change, so call ahead or check the restaurant’s own site before you go. If you notice something out of date, let us know.</p>"
+          },
+          {
+           "q": "Can local businesses be added?",
+           "html": "<p>Yes — send us your details, photos, and any updates and we’ll review and add or refresh the listing. We want this to be the most useful San Carlos directory on the internet, and that only works if local businesses help keep it current.</p>"
+          },
+          {
+           "q": "How does dining affect San Carlos real estate?",
+           "html": "<p>It matters more than people think. Walkable proximity to downtown dining is one of the things buyers pay a premium for, especially in neighborhoods like Howard Park. A strong restaurant scene also keeps property values steadier through slower markets.</p>"
+          }
+         ]
         }
-       ]
+       ],
+       "pct": 100.0
       }
+     ],
+     "rw": 80.01,
+     "mw": 1280,
+     "pad": [
+      27,
+      0,
+      27,
+      0
      ]
     }
+   ],
+   "pad": [
+    55,
+    55
    ]
   },
   {
@@ -747,7 +929,8 @@
          "alt": "",
          "href": ""
         }
-       ]
+       ],
+       "pct": 47.224
       },
       {
        "w": "1/2",
@@ -778,11 +961,31 @@
          "text": "Contact US",
          "href": "https://sancarloslife.com/one-of-the-best-realtor-teams-in-san-carlos-ca/"
         }
-       ]
+       ],
+       "pct": 47.224
       }
+     ],
+     "rw": 91.0,
+     "mw": 1280,
+     "pad": [
+      27,
+      0,
+      27,
+      0
      ]
     }
+   ],
+   "look": {
+    "pad": {
+     "r": 0,
+     "l": 0
+    }
+   },
+   "pad": [
+    55,
+    55
    ]
   }
- ]
+ ],
+ "bare": true
 }

@@ -23,6 +23,13 @@ OUT = ROOT / "src/content/divi"
 PAGES = ("about-san-carlos history-of-san-carlos restaurants-and-services attractions parks-of-san-carlos "
          "events-and-activities hometown-days san-carlos-centennial-2025-celebrating-100-years "
          "alder-manor beverly-terrace clearfield-park cordes el-sereno howard-park").split()
+# Menu pages converted from the live page's HTML (data/divi-live/<slug>.full.html, saved with curl) instead of
+# the REST API, so module numbers already match the live stylesheet. Hidden modules and background photos for
+# these come from data/divi-harvest.json (read from the live page in a browser at 1366 and 390 px).
+LIVE_PAGES = ("home the-neighborhood san-carlos-life-blog san-carlos-ca-real-estate-and-homes-for-sale "
+              "homes-for-sale-in-san-carlos-ca open-houses-in-san-carlos-ca san-carlos-ca-real-estate-market-trends sell-my-house "
+              "buyers-and-sellers-guides how-much-house-can-i-afford-mortgage-calculator gallery videos-of-san-carlos-ca "
+              "one-of-the-best-realtor-teams-in-san-carlos-ca").split() + PAGES
 
 def cls(el):
     return el.get("class", []) if isinstance(el, Tag) else []
@@ -67,6 +74,23 @@ BG = {}  # background photos set by the live site's stylesheets (data/divi-bg.js
 def bg_of(el):
     f = CUR["bg"].get(live_key(el))
     return f"https://sancarloslife.com/wp-content/uploads/{f}" if f else ""
+
+def veil_of(el):
+    """The gradient laid over a background photo on the live page, as {c: black|white|sand, a: alpha}; None
+    when the photo shows as is. Only known for pages read from the live HTML (CUR["grad"])."""
+    g = (CUR.get("grad") or {}).get(live_key(el))
+    if not g:
+        return None
+    m = re.search(r"rgba?\(([\d.]+),\s*([\d.]+),\s*([\d.]+)(?:,\s*([\d.]+))?\)", g)
+    if not m:
+        return None
+    r, gg, b, a = float(m.group(1)), float(m.group(2)), float(m.group(3)), float(m.group(4) or 1)
+    c = "black" if r + gg + b < 200 else ("sand" if b < r - 4 else "white")
+    return {"c": c, "a": round(a, 2)}
+
+def metric(el):
+    """Live layout metrics read at 1366px (data/divi-metrics.json): x, w, h, p [t r b l], mw, bs, bp."""
+    return (CUR.get("metrics") or {}).get(live_key(el))
 
 def key(el):
     return next((k for k in cls(el) if re.fullmatch(r"et_pb_[a-z_]+_\d+(_tb_body)?", k) and not k.startswith("et_pb_column_inner_") or re.fullmatch(r"et_pb_column_\d+", k)), "")
@@ -134,7 +158,103 @@ def timeline(html):
         out["horizontal"] = True
     return out
 
+HOODS = {"alder-manor": "alder-manor", "beverley-terrace": "beverly-terrace", "beverly-terrace": "beverly-terrace",
+         "clearfield-park": "clearfield-park", "cordes": "cordes", "el-sereno": "el-sereno", "howard-park": "howard-park"}
+
+def special(m):
+    """Modules whose live content comes from a plugin (iHomefinder, MailOptin, a YouTube gallery, a contact
+    form, a hand-written FAQ). They become slots our own components fill: IDX widgets, forms, videos."""
+    h = str(m)
+    low = h.lower()
+    slug = CUR["slug"]
+    f = m.find("iframe")
+    src = (f.get("src") or f.get("data-src") or "") if f else ""
+    hood = re.search(r"iframe-map-([a-z-]+)", src)
+    if hood:
+        CUR["hood"] = HOODS.get(hood.group(1), hood.group(1))
+        return {"t": "skip"}  # the neighborhood map frame; its listings follow
+    if "scl-faq" in h or (m.find("details") and m.find("summary")):
+        box = m.find(class_="scl-faq") or m
+        label = box.find(class_="scl-label")
+        items = [{"q": text(d.find("summary")), "html": inner_html(BeautifulSoup("".join(str(c) for c in d.contents if getattr(c, "name", None) != "summary"), "html.parser"))}
+                 for d in box.find_all("details")]
+        return {"t": "faq", "label": inner_html(label) if label else "", "items": items}
+    if "ihf-map-canvas" in h:
+        return {"t": "idx", "w": "map"}
+    if "ihf-gallery-slider" in h or "ihf-grid-result" in h or "ihf-slideshow" in h:
+        out = {"t": "idx", "w": "results"}
+        if CUR.get("hood"):
+            out["hood"] = CUR.pop("hood")
+        return out
+    if "ihf" in low and "per month" in low:
+        return {"t": "calculator"}
+    if "currently unavailable" in low:
+        kind = {"open-houses-in-san-carlos-ca": {"t": "idx", "w": "open-houses"},
+                "san-carlos-ca-real-estate-market-trends": {"t": "idx", "w": "market-report"},
+                "sell-my-house": {"t": "valuation"}}.get(slug)
+        return kind or {"t": "skip"}
+    if slug == "homes-for-sale-in-san-carlos-ca" and "et_pb_text_1" in cls(m):
+        return {"t": "idx", "w": "search"}
+    if "moOptinForm" in h and "et_pb_fullwidth_header" not in cls(m):
+        return {"t": "signup"}
+    if "upload photo" in low and "<form" in low:
+        return {"t": "photoform"}
+    if m.find(class_="gform_wrapper") and slug == "buyers-and-sellers-guides":
+        # Two Gravity Forms side by side: the buyer's guide on the left, the seller's on the right.
+        CUR["gforms"] = CUR.get("gforms", 0) + 1
+        return {"t": "guideform", "guide": "buyer" if CUR["gforms"] == 1 else "seller"}
+    if m.find(class_="wpmtst-testimonial"):
+        items = []
+        for t in m.find_all(class_="wpmtst-testimonial"):
+            head = t.find(class_="testimonial-heading")
+            img = t.find("img")
+            fields = [text(f) for f in t.find_all(class_="testimonial-field")]
+            items.append({"title": text(head), "img": img_src(img) if img else "",
+                          "short": text(t.find(class_="readmore-excerpt")).rstrip("… ").strip(),
+                          "full": text(t.find(class_="readmore-content")) or text(t.find(class_="testimonial-content")),
+                          "author": fields[0] if fields else "", "where": fields[1] if len(fields) > 1 else ""})
+        return {"t": "testimonials", "items": items}
+    ids = []
+    for fr in m.find_all("iframe"):
+        v = youtube_id(fr.get("src") or fr.get("data-src") or "")
+        if v and v not in ids:
+            ids.append(v)
+    titles = {}
+    for a in m.find_all(attrs={"data-videoid": True}):  # YouTube Embed Plus gallery thumbnails
+        if a["data-videoid"] not in ids:
+            ids.append(a["data-videoid"])
+        t = a.find(class_=re.compile("title"))
+        if t:
+            titles[a["data-videoid"]] = text(t)
+    if len(ids) == 1 and m.find("iframe") and len(text(m)) < 40 and ("et_pb_text" in cls(m) or "et_pb_code" in cls(m)):
+        return {"t": "video", "id": ids[0]}  # a YouTube embed (YouTube Embed Plus) inside a text module
+    if len(ids) > 1 and "et_pb_code" in cls(m):
+        return {"t": "videos", "ids": ids, "titles": [titles.get(i, "") for i in ids], "grid": bool(titles)}
+    if "tg-grid-wrapper" in h and slug == "san-carlos-life-blog":
+        filters = [{"name": x.get_text(" ", strip=True), "cat": x.get("data-filter")} for x in m.find_all(class_="tg-filter")]
+        return {"t": "postgrid", "filters": [fl["name"] for fl in filters if fl["cat"] and fl["cat"] != "*"]}
+    if "et_pb_testimonial" in cls(m):
+        pos = m.find(class_="et_pb_testimonial_position")
+        return {"t": "testimonial", "html": inner_html(m.find(class_="et_pb_testimonial_content")),
+                "author": text(m.find(class_="et_pb_testimonial_author")), "where": text(pos)}
+    if "et_pb_blog" in cls(m):
+        arts = m.find_all("article")
+        sets = [{c[9:] for c in a.get("class", []) if c.startswith("category-")} for a in arts]
+        common = set.intersection(*sets) if sets else set()
+        cat = next(iter(sorted(common - {"headliner"})), None) or ("headliner" if "headliner" in common else None)
+        grid = bool(m.find(class_="et_grid_module")) or "et_pb_blog_grid" in h
+        return {"t": "posts", "layout": "grid" if grid else "list", "count": len(arts) or 3, "category": cat,
+                "meta": bool(m.find(class_="post-meta") and text(m.find(class_="post-meta"))), "excerpt": bool(m.find(class_="post-content"))}
+    return None
+
 def module(m):
+    sp = special(m)
+    if sp:
+        if sp["t"] == "skip":
+            return None
+        if hidden(m):
+            sp["hide"] = hidden(m)
+        return sp
     out = module_body(m)
     if out and out["t"] in ("text", "embed") and "ctl-story" in str(m):
         out = timeline(str(m))
@@ -147,7 +267,7 @@ def module(m):
     if out and bg_of(m):
         out["bg"] = bg_of(m)
     look = CUR.get("looks", {}).get(live_key(m))
-    if out and look and out["t"] in ("text", "blurb", "heading", "counter", "toggle"):
+    if out and look and out["t"] in ("text", "blurb", "heading", "counter", "toggle", "button", "cta", "testimonial", "image"):
         out["look"] = look
     if out and out["t"] == "cta" and not out.get("bg"):
         name = re.sub(r"\s+", " ", BeautifulSoup(out.get("html") or "", "html.parser").get_text(" ", strip=True)).lower()
@@ -221,8 +341,15 @@ def module_body(m):
     if "et_pb_fullwidth_header" in c:
         title = m.find(class_="et_pb_module_header"); sub = m.find(class_="et_pb_fullwidth_header_subhead")
         btns = [{"text": text(a), "href": clean_url(a.get("href"))} for a in m.find_all("a", class_="et_pb_button")]
-        return {"t": "hero", "title": text(title), "subtitle": text(sub),
-                "html": inner_html(m.find(class_="et_pb_header_content_wrapper")), "buttons": btns}
+        hero = {"t": "hero", "title": text(title), "subtitle": text(sub), "buttons": btns}
+        wrap = m.find(class_="et_pb_header_content_wrapper")
+        if wrap and wrap.find(class_="moOptinForm"):
+            h1 = wrap.find(re.compile(r"^h[1-6]$"))
+            hero["lead"] = text(h1)
+            hero["signup"] = True
+        else:
+            hero["html"] = inner_html(wrap)
+        return hero
     if "et_pb_slider" in c:
         slides = []
         for s in m.find_all(class_="et_pb_slide"):
@@ -258,6 +385,7 @@ WIDTH = re.compile(r"^et_pb_column_(\d)_(\d)$")
 def column(col):
     w = next((f"{m.group(1)}/{m.group(2)}" for k in cls(col) for m in [WIDTH.match(k)] if m), "1/1")
     items = []
+    look = CUR.get("looks", {}).get(live_key(col), {}).get("m")
     for child in col.find_all(recursive=False):
         if has(child, "et_pb_row_inner") or has(child, "et_pb_row"):
             r = {"t": "row", "cols": [column(c) for c in child.find_all(class_="et_pb_column", recursive=False)]}
@@ -268,7 +396,17 @@ def column(col):
             mod = module(child)
             if mod:
                 items.append(mod)
-    return {"w": w, "items": items}
+    out = {"w": w, "items": items}
+    if look:
+        out["look"] = look
+    mc = metric(col)
+    if mc and mc["w"]:
+        out["px"] = mc["w"]  # live width in px at 1366; the row turns it into a share of its width
+        if any(mc["p"]):
+            out["pad"] = mc["p"]
+    if bg_of(col):
+        out["bg"] = bg_of(col)
+    return out
 
 def section(sec):
     if has(sec, "et_pb_fullwidth_section"):
@@ -277,9 +415,31 @@ def section(sec):
     rows = []
     for row in sec.find_all(class_="et_pb_row", recursive=False):
         cols = [column(c) for c in row.find_all(class_="et_pb_column", recursive=False)]
-        if any(c["items"] for c in cols):
+        if any(c["items"] for c in cols) or bg_of(row):
             r = {"cols": cols}
+            if bg_of(row):
+                r["bg"] = bg_of(row)
+                v = veil_of(row)
+                if v: r["veil"] = v
+                bx = (CUR.get("box") or {}).get(live_key(row))
+                if bx and bx[0]:
+                    r["ratio"] = round(bx[0] / bx[1], 3)
+                    r["h"] = bx[1]
+                    r["vw"] = round(bx[0] / 13.66, 1)  # width as a share of the 1366px window it was read at
             if hidden(row): r["hide"] = hidden(row)
+            rl = CUR.get("looks", {}).get(live_key(row), {}).get("m")
+            if rl: r["look"] = rl
+            mr = metric(row)
+            if mr and mr["w"]:
+                inner = mr["w"] - mr["p"][1] - mr["p"][3]
+                r["rw"] = round(mr["w"] / 13.66, 2)  # share of the window, in vw
+                if mr["mw"]: r["mw"] = mr["mw"]
+                r["pad"] = mr["p"]
+                for c in cols:
+                    if c.get("px") and inner > 0:
+                        c["pct"] = round(c.pop("px") / inner * 100, 3)
+            for c in cols:
+                c.pop("px", None)
             rows.append(r)
     # specialty sections hold columns directly under one row
     return {"rows": rows} if rows else None
@@ -296,8 +456,18 @@ def convert(html):
                 sec["id"] = anchor
             if hidden(s):
                 sec["hide"] = hidden(s)
+            sl = CUR.get("looks", {}).get(live_key(s), {}).get("m")
+            if sl:
+                sec["look"] = sl
+            ms = metric(s)
+            if ms and ms["w"]:
+                sec["pad"] = [ms["p"][0], ms["p"][2]]
+                if ms["bs"] not in ("auto", "cover", "cover, cover") or ms["bp"] not in ("50% 50%", "50% 50%, 50% 50%"):
+                    sec["bgfit"] = [ms["bs"].split(",")[-1].strip(), ms["bp"].split(",")[-1].strip()]
             if bg_of(s):
                 sec["bg"] = bg_of(s)
+                if CUR.get("grad") is not None:
+                    sec["veil"] = veil_of(s) or "none"
             par = s.find(class_="et-pb-parallax-background", recursive=True)
             if par and par.find_parent(class_="et_pb_section") is s and not sec.get("bg"):
                 m = re.search(r"url\(([^)]+)\)", par.get("style", ""))
@@ -328,21 +498,46 @@ def main():
     if hp.exists():
         HIDDEN.update(json.load(open(hp)))
     OUT.mkdir(parents=True, exist_ok=True)
-    wanted = sys.argv[1:] or PAGES
+    wanted = sys.argv[1:] or list(dict.fromkeys(PAGES + LIVE_PAGES))
+    harvest = json.load(open(DATA / "divi-harvest.json")) if (DATA / "divi-harvest.json").exists() else {}
+    metrics = json.load(open(DATA / "divi-metrics.json")) if (DATA / "divi-metrics.json").exists() else {}
+    pages["home"] = next(p for p in pages.values() if p["id"] == 2)
     summary = {}
     for slug in wanted:
         p = pages[slug]
-        CUR["hidden"] = HIDDEN.get(slug, {})
-        CUR["bg"] = BG.get(slug, {})
         CUR["slug"] = slug
-        CUR["restbase"] = bases(p["content"]["rendered"])
+        CUR.pop("hood", None)
+        CUR.pop("gforms", None)
+        CUR["metrics"] = metrics.get(slug, {})
         css = DATA / "divi-css" / f"{slug}.css"
         CUR["looks"] = divi_styles.looks(css.read_text()) if css.exists() else {}
-        CUR["livebase"] = BG.get("_livebase", {}).get(slug, {})
-        secs = convert(p["content"]["rendered"])
-        doc = {"slug": slug, "title": BeautifulSoup(p["title"]["rendered"], "html.parser").get_text(),
-               "wpId": p["id"], "modified": p["modified"], "sections": secs}
-        if slug in BG.get("_banner", []):
+        live = DATA / "divi-live" / f"{slug}.full.html"
+        if slug in LIVE_PAGES and live.exists():
+            full = live.read_text()
+            html = str(BeautifulSoup(full, "html.parser").find(class_="et-l--post"))
+            h = harvest.get(slug, {})
+            CUR["hidden"] = {k: v for k, v in h.get("hidden", {}).items() if v}
+            CUR["bg"] = h.get("bg", {})
+            CUR["grad"] = h.get("grad", {})
+            CUR["box"] = h.get("box", {})
+            CUR["restbase"] = CUR["livebase"] = {}
+            banner = "et_pb_post_title_0_tb_header" in full
+            bare = "page-template-page-template-blank" in full
+        else:
+            html = p["content"]["rendered"]
+            CUR["grad"] = CUR["box"] = None
+            CUR["hidden"] = HIDDEN.get(slug, {})
+            CUR["bg"] = BG.get(slug, {})
+            CUR["restbase"] = bases(html)
+            CUR["livebase"] = BG.get("_livebase", {}).get(slug, {})
+            banner = slug in BG.get("_banner", [])
+            bare = False
+        secs = convert(html)
+        title = "San Carlos Life" if slug == "home" else BeautifulSoup(p["title"]["rendered"], "html.parser").get_text()
+        doc = {"slug": slug, "title": title, "wpId": p["id"], "modified": p["modified"], "sections": secs}
+        if bare:
+            doc["bare"] = True  # WordPress "blank page" template: no site header or footer
+        if banner:
             doc["banner"] = "https://sancarloslife.com/wp-content/uploads/san-carlos-ca-bay-area.png"
         (OUT / f"{slug}.json").write_text(json.dumps(doc, ensure_ascii=False, indent=1))
         kinds = {}

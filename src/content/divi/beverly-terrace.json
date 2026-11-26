@@ -21,15 +21,15 @@
            "s": 36
           },
           "b": {
-           "f": "sans",
+           "f": "raleway-real",
            "w": "400",
            "c": "white",
            "s": 77,
            "ps": 80
           },
           "h1": {
-           "f": "sans",
-           "c": "ink-900",
+           "f": "raleway-real",
+           "c": "wp-black",
            "s": 77,
            "ps": 35
           }
@@ -42,7 +42,13 @@
    ],
    "hide": [
     "desktop"
-   ]
+   ],
+   "look": {
+    "pad": {
+     "t": 28,
+     "b": 14
+    }
+   }
   },
   {
    "full": true,
@@ -55,20 +61,35 @@
         {
          "t": "embed",
          "src": "https://player.vimeo.com/video/965346686?muted=1&autoplay=1&loop=1&autopause=1&controls=0&dnt=1",
-         "title": "reduced-size-parks-and-trails-cover-video"
+         "title": "reduced-size-parks-and-trails-cover-video",
+         "bg": "https://sancarloslife.com/wp-content/uploads/2022/11/san-carlos-ca-background-bay-area-view.jpg"
         },
         {
          "t": "hero",
          "title": "Beverly Terrace",
          "subtitle": "",
-         "html": "",
          "buttons": [],
+         "html": "",
+         "hide": [
+          "phone"
+         ],
          "poster": "https://sancarloslife.com/wp-content/uploads/san-carlos-ca-background-bay-area-view.jpg"
         }
        ]
       }
      ]
     }
+   ],
+   "look": {
+    "mt": -15,
+    "pad": {
+     "t": 0,
+     "b": 0
+    }
+   },
+   "pad": [
+    0,
+    0
    ]
   },
   {
@@ -77,7 +98,8 @@
      "cols": [
       {
        "w": "1/5",
-       "items": []
+       "items": [],
+       "pct": 15.554
       },
       {
        "w": "3/5",
@@ -98,14 +120,36 @@
           }
          }
         }
-       ]
+       ],
+       "pct": 57.823
       },
       {
        "w": "1/5",
-       "items": []
+       "items": [],
+       "pct": 15.554
       }
+     ],
+     "look": {
+      "pad": {
+       "b": 27
+      }
+     },
+     "rw": 80.01,
+     "mw": 1280,
+     "pad": [
+      27,
+      0,
+      27,
+      0
      ]
     }
+   ],
+   "look": {
+    "mt": -90
+   },
+   "pad": [
+    55,
+    55
    ]
   },
   {
@@ -119,10 +163,36 @@
          "t": "video",
          "id": "vXk8D_W4D-w"
         }
-       ]
+       ],
+       "pct": 100.0
       }
+     ],
+     "look": {
+      "pad": {
+       "t": 0,
+       "r": 77,
+       "b": 0,
+       "l": 77
+      }
+     },
+     "rw": 93.7,
+     "mw": 1280,
+     "pad": [
+      0,
+      77,
+      0,
+      77
      ]
     }
+   ],
+   "look": {
+    "pad": {
+     "t": 0
+    }
+   },
+   "pad": [
+    0,
+    55
    ]
   },
   {
@@ -149,8 +219,17 @@
           }
          }
         }
-       ]
+       ],
+       "pct": 100.0
       }
+     ],
+     "rw": 80.01,
+     "mw": 1280,
+     "pad": [
+      27,
+      0,
+      27,
+      0
      ]
     },
     {
@@ -172,7 +251,8 @@
           }
          }
         }
-       ]
+       ],
+       "pct": 20.86
       },
       {
        "w": "1/4",
@@ -191,7 +271,8 @@
           }
          }
         }
-       ]
+       ],
+       "pct": 20.86
       },
       {
        "w": "1/4",
@@ -210,7 +291,8 @@
           }
          }
         }
-       ]
+       ],
+       "pct": 20.86
       },
       {
        "w": "1/4",
@@ -229,8 +311,22 @@
           }
          }
         }
-       ]
+       ],
+       "pct": 20.86
       }
+     ],
+     "look": {
+      "pad": {
+       "b": 30
+      }
+     },
+     "rw": 80.01,
+     "mw": 1280,
+     "pad": [
+      27,
+      0,
+      30,
+      0
      ]
     },
     {
@@ -252,7 +348,8 @@
           }
          }
         }
-       ]
+       ],
+       "pct": 20.86
       },
       {
        "w": "1/4",
@@ -271,7 +368,8 @@
           }
          }
         }
-       ]
+       ],
+       "pct": 20.86
       },
       {
        "w": "1/4",
@@ -290,7 +388,8 @@
           }
          }
         }
-       ]
+       ],
+       "pct": 20.86
       },
       {
        "w": "1/4",
@@ -309,10 +408,28 @@
           }
          }
         }
-       ]
+       ],
+       "pct": 20.86
       }
+     ],
+     "look": {
+      "pad": {
+       "b": 30
+      }
+     },
+     "rw": 80.01,
+     "mw": 1280,
+     "pad": [
+      27,
+      0,
+      30,
+      0
      ]
     }
+   ],
+   "pad": [
+    55,
+    55
    ]
   },
   {
@@ -326,10 +443,23 @@
          "t": "text",
          "html": "<h3 style=\"text-align: center;\"><span style=\"color: #12aa9b;\">PHOTO </span>GALLERY</h3>"
         }
-       ]
+       ],
+       "pct": 100.0
       }
+     ],
+     "rw": 80.01,
+     "mw": 1280,
+     "pad": [
+      27,
+      0,
+      27,
+      0
      ]
     }
+   ],
+   "pad": [
+    55,
+    55
    ]
   },
   {
@@ -343,8 +473,17 @@
          "t": "text",
          "html": "<h3 style=\"text-align: center;\"><span style=\"color: #12aa9b;\">MAP AND </span>PLACES</h3>"
         }
-       ]
+       ],
+       "pct": 100.0
       }
+     ],
+     "rw": 80.01,
+     "mw": 1280,
+     "pad": [
+      27,
+      0,
+      27,
+      0
      ]
     },
     {
@@ -356,10 +495,23 @@
          "t": "map",
          "id": "22"
         }
-       ]
+       ],
+       "pct": 100.0
       }
+     ],
+     "rw": 93.7,
+     "mw": 1280,
+     "pad": [
+      27,
+      0,
+      27,
+      0
      ]
     }
+   ],
+   "pad": [
+    55,
+    55
    ]
   },
   {
@@ -372,6 +524,10 @@
         {
          "t": "text",
          "html": "<h3 style=\"text-align: center;\"><span style=\"color: #12aa9b;\">HOMES </span>FOR SALE</h3>"
+        },
+        {
+         "t": "idx",
+         "w": "map"
         },
         {
          "t": "text",
@@ -389,12 +545,26 @@
          }
         },
         {
-         "t": "listings"
+         "t": "idx",
+         "w": "results"
         }
-       ]
+       ],
+       "pct": 100.0
       }
+     ],
+     "rw": 93.7,
+     "mw": 1280,
+     "pad": [
+      27,
+      0,
+      27,
+      0
      ]
     }
+   ],
+   "pad": [
+    55,
+    55
    ]
   },
   {
@@ -405,13 +575,60 @@
        "w": "4/4",
        "items": [
         {
-         "t": "text",
-         "html": "<section class=\"scl-faq\">\n<p class=\"scl-label\">BEVERLY TERRACE <span class=\"navy\">QUESTIONS</span></p>\n<details>\n<summary>What is Beverly Terrace known for?</summary>\n<p>It's the largest neighborhood in the \"San Carlos Hills\" — the area people are usually talking about when they say that. Hillside terrain, larger lots, more trees, and serious Bay and canyon views. Beverly Terrace residents trade downtown walkability for serenity, privacy, and space. Highlands Park, Big Canyon Park, and part of Pulgas Ridge Open Space Preserve are all within the neighborhood's boundaries.</p>\n</details>\n<details>\n<summary>What schools serve Beverly Terrace?</summary>\n<p>Children typically attend Heather Elementary, Mariposa Upper Elementary, and Tierra Linda Middle School, all within the San Carlos School District. Part of Beverly Terrace falls within the Carlmont High School boundary, which is well-regarded by local families. Always verify current school assignment for the specific address — boundaries can change.</p>\n</details>\n<details>\n<summary>What kinds of homes are in Beverly Terrace?</summary>\n<p>A wide range — that's part of the appeal. You'll find century-old cabins, pre-war ranch homes, mid-1960s traditionals, and new-construction mini-mansions, sometimes within a few blocks of each other. Prices range from around $1 million for a two-bedroom condo up to $5 million-plus for a large hillside home on a half-acre lot, with most properties falling in the mid-$2 million range.</p>\n</details>\n<details>\n<summary>Is Beverly Terrace walkable to downtown?</summary>\n<p>No. It's roughly two miles from downtown San Carlos, and the hilly terrain makes walking impractical for most residents. Most trips to Laurel Street, Burton Park, or Caltrain are by car. That's the trade-off — you get views and quiet, not walk-to-coffee.</p>\n</details>\n<details>\n<summary>What outdoor amenities does Beverly Terrace have?</summary>\n<p>Four city parks fall within Beverly Terrace, plus access to Pulgas Ridge Open Space Preserve and Highlands Park (the neighborhood's main recreation hub). Big Canyon Park is also right there. If you like trails and open space without driving across town, this is probably the strongest neighborhood for it.</p>\n</details>\n<details>\n<summary>What's commute access like?</summary>\n<p>Highway 280 is close by, which is the main draw for commuters heading south to Silicon Valley or north to San Francisco. Highway 101 and Caltrain are further away, accessed by driving down to El Camino. If you commute by car on 280, Beverly Terrace works well. If you rely on Caltrain, neighborhoods closer to downtown are easier.</p>\n</details>\n<details>\n<summary>What should buyers watch for in Beverly Terrace?</summary>\n<p>The terrain is the main one. Many homes are on hillsides, which can bring drainage, foundation, retaining wall, and slope stability concerns. Get hillside-specific inspections. Also watch for usable yard space — large lots aren't always flat or buildable. Street access varies — some streets are narrow with limited parking.</p>\n</details>\n<details>\n<summary>What should sellers know about Beverly Terrace?</summary>\n<p>Lead with the views, the lot, the privacy, and the outdoor access. Beverly Terrace buyers self-select — they're not the same buyers fighting for walkable Howard Park homes — so emphasize what makes this lifestyle unique. Pre-listing inspections on hillside issues build buyer confidence and reduce surprises during contingencies.</p>\n</details>\n</section>"
+         "t": "faq",
+         "label": "BEVERLY TERRACE <span class=\"navy\">QUESTIONS</span>",
+         "items": [
+          {
+           "q": "What is Beverly Terrace known for?",
+           "html": "<p>It's the largest neighborhood in the \"San Carlos Hills\" — the area people are usually talking about when they say that. Hillside terrain, larger lots, more trees, and serious Bay and canyon views. Beverly Terrace residents trade downtown walkability for serenity, privacy, and space. Highlands Park, Big Canyon Park, and part of Pulgas Ridge Open Space Preserve are all within the neighborhood's boundaries.</p>"
+          },
+          {
+           "q": "What schools serve Beverly Terrace?",
+           "html": "<p>Children typically attend Heather Elementary, Mariposa Upper Elementary, and Tierra Linda Middle School, all within the San Carlos School District. Part of Beverly Terrace falls within the Carlmont High School boundary, which is well-regarded by local families. Always verify current school assignment for the specific address — boundaries can change.</p>"
+          },
+          {
+           "q": "What kinds of homes are in Beverly Terrace?",
+           "html": "<p>A wide range — that's part of the appeal. You'll find century-old cabins, pre-war ranch homes, mid-1960s traditionals, and new-construction mini-mansions, sometimes within a few blocks of each other. Prices range from around $1 million for a two-bedroom condo up to $5 million-plus for a large hillside home on a half-acre lot, with most properties falling in the mid-$2 million range.</p>"
+          },
+          {
+           "q": "Is Beverly Terrace walkable to downtown?",
+           "html": "<p>No. It's roughly two miles from downtown San Carlos, and the hilly terrain makes walking impractical for most residents. Most trips to Laurel Street, Burton Park, or Caltrain are by car. That's the trade-off — you get views and quiet, not walk-to-coffee.</p>"
+          },
+          {
+           "q": "What outdoor amenities does Beverly Terrace have?",
+           "html": "<p>Four city parks fall within Beverly Terrace, plus access to Pulgas Ridge Open Space Preserve and Highlands Park (the neighborhood's main recreation hub). Big Canyon Park is also right there. If you like trails and open space without driving across town, this is probably the strongest neighborhood for it.</p>"
+          },
+          {
+           "q": "What's commute access like?",
+           "html": "<p>Highway 280 is close by, which is the main draw for commuters heading south to Silicon Valley or north to San Francisco. Highway 101 and Caltrain are further away, accessed by driving down to El Camino. If you commute by car on 280, Beverly Terrace works well. If you rely on Caltrain, neighborhoods closer to downtown are easier.</p>"
+          },
+          {
+           "q": "What should buyers watch for in Beverly Terrace?",
+           "html": "<p>The terrain is the main one. Many homes are on hillsides, which can bring drainage, foundation, retaining wall, and slope stability concerns. Get hillside-specific inspections. Also watch for usable yard space — large lots aren't always flat or buildable. Street access varies — some streets are narrow with limited parking.</p>"
+          },
+          {
+           "q": "What should sellers know about Beverly Terrace?",
+           "html": "<p>Lead with the views, the lot, the privacy, and the outdoor access. Beverly Terrace buyers self-select — they're not the same buyers fighting for walkable Howard Park homes — so emphasize what makes this lifestyle unique. Pre-listing inspections on hillside issues build buyer confidence and reduce surprises during contingencies.</p>"
+          }
+         ]
         }
-       ]
+       ],
+       "pct": 100.0
       }
+     ],
+     "rw": 80.01,
+     "mw": 1280,
+     "pad": [
+      27,
+      0,
+      27,
+      0
      ]
     }
+   ],
+   "pad": [
+    55,
+    55
    ]
   },
   {
@@ -430,8 +647,17 @@
           }
          }
         }
-       ]
+       ],
+       "pct": 100.0
       }
+     ],
+     "rw": 80.01,
+     "mw": 1280,
+     "pad": [
+      27,
+      0,
+      27,
+      0
      ]
     },
     {
@@ -447,9 +673,31 @@
           "text": "Browse Neighborhood",
           "href": "https://sancarloslife.com/alder-manor/"
          },
-         "bg": "https://sancarloslife.com/wp-content/uploads/alder-manor-in-san-carlos-ca-photo-by-vabrato-real-estate-services.jpg"
+         "bg": "https://sancarloslife.com/wp-content/uploads/2022/08/alder-manor-in-san-carlos-ca-photo-by-vabrato-real-estate-services.jpg",
+         "look": {
+          "t": {
+           "ta": "left",
+           "f": "heading",
+           "c": "white",
+           "s": 35
+          },
+          "m": {
+           "pad": {
+            "t": 140,
+            "b": 0
+           },
+           "sh": 1
+          },
+          "h2": {
+           "f": "heading",
+           "c": "white",
+           "s": 35,
+           "ta": "left"
+          }
+         }
         }
-       ]
+       ],
+       "pct": 15.622
       },
       {
        "w": "1/5",
@@ -462,9 +710,31 @@
           "text": "Browse Neighborhood",
           "href": "https://sancarloslife.com/clearfield-park/"
          },
-         "bg": "https://sancarloslife.com/wp-content/uploads/clearfield-park-in-san-carlos-ca-photo-by-vabrato-real-estate-services.jpg"
+         "bg": "https://sancarloslife.com/wp-content/uploads/2022/08/clearfield-park-in-san-carlos-ca-photo-by-vabrato-real-estate-services.jpg",
+         "look": {
+          "t": {
+           "ta": "left",
+           "f": "heading",
+           "c": "white",
+           "s": 35
+          },
+          "m": {
+           "sh": 1,
+           "pad": {
+            "t": 140,
+            "b": 0
+           }
+          },
+          "h2": {
+           "f": "heading",
+           "c": "white",
+           "s": 35,
+           "ta": "left"
+          }
+         }
         }
-       ]
+       ],
+       "pct": 15.622
       },
       {
        "w": "1/5",
@@ -477,9 +747,31 @@
           "text": "Browse Neighborhood",
           "href": "https://sancarloslife.com/cordes/"
          },
-         "bg": "https://sancarloslife.com/wp-content/uploads/cordes-in-san-carlos-ca-photo-by-vabrato-real-estate-services.jpg"
+         "bg": "https://sancarloslife.com/wp-content/uploads/2022/08/cordes-in-san-carlos-ca-photo-by-vabrato-real-estate-services.jpg",
+         "look": {
+          "t": {
+           "ta": "left",
+           "f": "heading",
+           "c": "white",
+           "s": 35
+          },
+          "m": {
+           "sh": 1,
+           "pad": {
+            "t": 140,
+            "b": 0
+           }
+          },
+          "h2": {
+           "f": "heading",
+           "c": "white",
+           "s": 35,
+           "ta": "left"
+          }
+         }
         }
-       ]
+       ],
+       "pct": 15.622
       },
       {
        "w": "1/5",
@@ -492,9 +784,31 @@
           "text": "Browse Neighborhood",
           "href": "https://sancarloslife.com/el-sereno/"
          },
-         "bg": "https://sancarloslife.com/wp-content/uploads/el-sereno-corte-in-san-carlos-ca-photo-by-vabrato-real-estate-services.jpg"
+         "bg": "https://sancarloslife.com/wp-content/uploads/2022/08/el-sereno-corte-in-san-carlos-ca-photo-by-vabrato-real-estate-services.jpg",
+         "look": {
+          "t": {
+           "ta": "left",
+           "f": "heading",
+           "c": "white",
+           "s": 35
+          },
+          "m": {
+           "sh": 1,
+           "pad": {
+            "t": 140,
+            "b": 0
+           }
+          },
+          "h2": {
+           "f": "heading",
+           "c": "white",
+           "s": 35,
+           "ta": "left"
+          }
+         }
         }
-       ]
+       ],
+       "pct": 15.622
       },
       {
        "w": "1/5",
@@ -507,13 +821,48 @@
           "text": "Browse Neighborhood",
           "href": "https://sancarloslife.com/howard-park/"
          },
-         "bg": "https://sancarloslife.com/wp-content/uploads/howard-park-san-carlos-ca-v.jpg"
+         "bg": "https://sancarloslife.com/wp-content/uploads/2022/08/howard-park-san-carlos-ca-v.jpg",
+         "look": {
+          "t": {
+           "ta": "left",
+           "f": "heading",
+           "c": "white",
+           "s": 35
+          },
+          "m": {
+           "sh": 1,
+           "pad": {
+            "t": 140,
+            "b": 0
+           }
+          },
+          "h2": {
+           "f": "heading",
+           "c": "white",
+           "s": 35,
+           "ta": "left"
+          }
+         }
         }
-       ]
+       ],
+       "pct": 15.622
       }
+     ],
+     "rw": 89.97,
+     "mw": 1280,
+     "pad": [
+      27,
+      0,
+      27,
+      0
      ]
     }
+   ],
+   "pad": [
+    55,
+    55
    ]
   }
- ]
+ ],
+ "bare": true
 }

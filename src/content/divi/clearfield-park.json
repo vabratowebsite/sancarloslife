@@ -21,15 +21,15 @@
            "s": 36
           },
           "b": {
-           "f": "sans",
+           "f": "raleway-real",
            "w": "400",
            "c": "white",
            "s": 77,
            "ps": 80
           },
           "h1": {
-           "f": "sans",
-           "c": "ink-900",
+           "f": "raleway-real",
+           "c": "wp-black",
            "s": 77,
            "ps": 35
           }
@@ -39,7 +39,16 @@
       }
      ]
     }
-   ]
+   ],
+   "hide": [
+    "desktop"
+   ],
+   "look": {
+    "pad": {
+     "t": 28,
+     "b": 14
+    }
+   }
   },
   {
    "full": true,
@@ -52,20 +61,35 @@
         {
          "t": "embed",
          "src": "https://player.vimeo.com/video/902037960?muted=1&autoplay=1&loop=1&autopause=1&controls=0&dnt=1",
-         "title": "reduced-size-parks-and-trails-cover-video"
+         "title": "reduced-size-parks-and-trails-cover-video",
+         "bg": "https://sancarloslife.com/wp-content/uploads/2022/11/san-carlos-ca-background-bay-area-view.jpg"
         },
         {
          "t": "hero",
          "title": "Clearfield Park",
          "subtitle": "",
-         "html": "",
          "buttons": [],
+         "html": "",
+         "hide": [
+          "phone"
+         ],
          "poster": "https://sancarloslife.com/wp-content/uploads/san-carlos-ca-background-bay-area-view.jpg"
         }
        ]
       }
      ]
     }
+   ],
+   "look": {
+    "mt": -15,
+    "pad": {
+     "t": 0,
+     "b": 0
+    }
+   },
+   "pad": [
+    0,
+    0
    ]
   },
   {
@@ -74,7 +98,8 @@
      "cols": [
       {
        "w": "1/5",
-       "items": []
+       "items": [],
+       "pct": 15.554
       },
       {
        "w": "3/5",
@@ -95,14 +120,39 @@
           }
          }
         }
-       ]
+       ],
+       "pct": 57.823
       },
       {
        "w": "1/5",
-       "items": []
+       "items": [],
+       "pct": 15.554
       }
+     ],
+     "look": {
+      "pad": {
+       "b": 27
+      }
+     },
+     "rw": 80.01,
+     "mw": 1280,
+     "pad": [
+      27,
+      0,
+      27,
+      0
      ]
     }
+   ],
+   "look": {
+    "mt": -90,
+    "pad": {
+     "b": 3
+    }
+   },
+   "pad": [
+    55,
+    3
    ]
   },
   {
@@ -116,10 +166,36 @@
          "t": "video",
          "id": "lGujkxLr3wM"
         }
-       ]
+       ],
+       "pct": 100.0
       }
+     ],
+     "look": {
+      "pad": {
+       "t": 3,
+       "r": 77,
+       "b": 3,
+       "l": 77
+      }
+     },
+     "rw": 93.7,
+     "mw": 1280,
+     "pad": [
+      3,
+      77,
+      3,
+      77
      ]
     }
+   ],
+   "look": {
+    "pad": {
+     "t": 0
+    }
+   },
+   "pad": [
+    0,
+    55
    ]
   },
   {
@@ -146,8 +222,17 @@
           }
          }
         }
-       ]
+       ],
+       "pct": 100.0
       }
+     ],
+     "rw": 80.01,
+     "mw": 1280,
+     "pad": [
+      27,
+      0,
+      27,
+      0
      ]
     },
     {
@@ -169,7 +254,8 @@
           }
          }
         }
-       ]
+       ],
+       "pct": 20.86
       },
       {
        "w": "1/4",
@@ -188,7 +274,8 @@
           }
          }
         }
-       ]
+       ],
+       "pct": 20.86
       },
       {
        "w": "1/4",
@@ -207,7 +294,8 @@
           }
          }
         }
-       ]
+       ],
+       "pct": 20.86
       },
       {
        "w": "1/4",
@@ -226,8 +314,22 @@
           }
          }
         }
-       ]
+       ],
+       "pct": 20.86
       }
+     ],
+     "look": {
+      "pad": {
+       "b": 30
+      }
+     },
+     "rw": 80.01,
+     "mw": 1280,
+     "pad": [
+      27,
+      0,
+      30,
+      0
      ]
     },
     {
@@ -249,7 +351,8 @@
           }
          }
         }
-       ]
+       ],
+       "pct": 20.86
       },
       {
        "w": "1/4",
@@ -265,10 +368,16 @@
           "t": {
            "f": "label",
            "s": 28
+          },
+          "m": {
+           "pad": {
+            "b": 0
+           }
           }
          }
         }
-       ]
+       ],
+       "pct": 20.86
       },
       {
        "w": "1/4",
@@ -287,7 +396,8 @@
           }
          }
         }
-       ]
+       ],
+       "pct": 20.86
       },
       {
        "w": "1/4",
@@ -306,10 +416,28 @@
           }
          }
         }
-       ]
+       ],
+       "pct": 20.86
       }
+     ],
+     "look": {
+      "pad": {
+       "b": 30
+      }
+     },
+     "rw": 80.01,
+     "mw": 1280,
+     "pad": [
+      27,
+      0,
+      30,
+      0
      ]
     }
+   ],
+   "pad": [
+    55,
+    55
    ]
   },
   {
@@ -323,10 +451,23 @@
          "t": "text",
          "html": "<h3 style=\"text-align: center;\"><span style=\"color: #12aa9b;\">PHOTO </span>GALLERY</h3>"
         }
-       ]
+       ],
+       "pct": 100.0
       }
+     ],
+     "rw": 100.0,
+     "mw": 1920,
+     "pad": [
+      27,
+      0,
+      27,
+      0
      ]
     }
+   ],
+   "pad": [
+    55,
+    55
    ]
   },
   {
@@ -340,8 +481,17 @@
          "t": "text",
          "html": "<h3 style=\"text-align: center;\"><span style=\"color: #12aa9b;\">MAP AND </span>PLACES</h3>"
         }
-       ]
+       ],
+       "pct": 100.0
       }
+     ],
+     "rw": 80.01,
+     "mw": 1280,
+     "pad": [
+      27,
+      0,
+      27,
+      0
      ]
     },
     {
@@ -353,10 +503,23 @@
          "t": "map",
          "id": "25"
         }
-       ]
+       ],
+       "pct": 100.0
       }
+     ],
+     "rw": 93.7,
+     "mw": 1280,
+     "pad": [
+      27,
+      0,
+      27,
+      0
      ]
     }
+   ],
+   "pad": [
+    55,
+    55
    ]
   },
   {
@@ -369,6 +532,10 @@
         {
          "t": "text",
          "html": "<h3 style=\"text-align: center;\"><span style=\"color: #12aa9b;\">HOMES </span>FOR SALE</h3>"
+        },
+        {
+         "t": "idx",
+         "w": "map"
         },
         {
          "t": "text",
@@ -386,12 +553,26 @@
          }
         },
         {
-         "t": "listings"
+         "t": "idx",
+         "w": "results"
         }
-       ]
+       ],
+       "pct": 100.0
       }
+     ],
+     "rw": 93.7,
+     "mw": 1280,
+     "pad": [
+      27,
+      0,
+      27,
+      0
      ]
     }
+   ],
+   "pad": [
+    55,
+    55
    ]
   },
   {
@@ -402,13 +583,52 @@
        "w": "4/4",
        "items": [
         {
-         "t": "text",
-         "html": "<section class=\"scl-faq\">\n<p class=\"scl-label\">CLEARFIELD PARK <span class=\"navy\">QUESTIONS</span></p>\n<details>\n<summary>What is Clearfield Park known for?</summary>\n<p>Relative value and access. Clearfield Park sits close to Caltrain, 101, and the airport, with mixed residential and light commercial nearby. For buyers who want into San Carlos at a more accessible price point — and who prioritize commute convenience — it's often the entry point.</p>\n</details>\n<details>\n<summary>Is Clearfield Park close to downtown San Carlos?</summary>\n<p>Yes. Laurel Street and El Camino are a short drive or bike ride away, and parts of the neighborhood are walkable to it. The east side of Clearfield Park sits closer to commercial corridors; the west side is quieter and more residential.</p>\n</details>\n<details>\n<summary>What kinds of homes are in Clearfield Park?</summary>\n<p>A wide mix — older originals, modernized homes, smaller lots, and some properties closer to commercial uses. Condition and price range vary widely, which is part of the appeal but also why street-level due diligence matters here.</p>\n</details>\n<details>\n<summary>Why do buyers consider Clearfield Park?</summary>\n<p>Two main reasons: price and commute. You can usually get into San Carlos for less here than in the more sought-after pockets, and commuters who use 101 or Caltrain love the location. Buyers willing to update an older home often find good value.</p>\n</details>\n<details>\n<summary>What should buyers watch for here?</summary>\n<p>Traffic and noise vary block by block — some streets back up to commercial or industrial uses. Walk the area at rush hour and on weekend nights. Check lot orientation, parking, and how close the home is to El Camino or 101 sound-wise.</p>\n</details>\n<details>\n<summary>What should sellers highlight in Clearfield Park?</summary>\n<p>Convenience is the headline — transit, downtown, freeway access. Any updates you've made matter. Buyers here are often pricing the neighborhood against other San Carlos options, so good prep and honest disclosures help close the gap.</p>\n</details>\n</section>"
+         "t": "faq",
+         "label": "CLEARFIELD PARK <span class=\"navy\">QUESTIONS</span>",
+         "items": [
+          {
+           "q": "What is Clearfield Park known for?",
+           "html": "<p>Relative value and access. Clearfield Park sits close to Caltrain, 101, and the airport, with mixed residential and light commercial nearby. For buyers who want into San Carlos at a more accessible price point — and who prioritize commute convenience — it's often the entry point.</p>"
+          },
+          {
+           "q": "Is Clearfield Park close to downtown San Carlos?",
+           "html": "<p>Yes. Laurel Street and El Camino are a short drive or bike ride away, and parts of the neighborhood are walkable to it. The east side of Clearfield Park sits closer to commercial corridors; the west side is quieter and more residential.</p>"
+          },
+          {
+           "q": "What kinds of homes are in Clearfield Park?",
+           "html": "<p>A wide mix — older originals, modernized homes, smaller lots, and some properties closer to commercial uses. Condition and price range vary widely, which is part of the appeal but also why street-level due diligence matters here.</p>"
+          },
+          {
+           "q": "Why do buyers consider Clearfield Park?",
+           "html": "<p>Two main reasons: price and commute. You can usually get into San Carlos for less here than in the more sought-after pockets, and commuters who use 101 or Caltrain love the location. Buyers willing to update an older home often find good value.</p>"
+          },
+          {
+           "q": "What should buyers watch for here?",
+           "html": "<p>Traffic and noise vary block by block — some streets back up to commercial or industrial uses. Walk the area at rush hour and on weekend nights. Check lot orientation, parking, and how close the home is to El Camino or 101 sound-wise.</p>"
+          },
+          {
+           "q": "What should sellers highlight in Clearfield Park?",
+           "html": "<p>Convenience is the headline — transit, downtown, freeway access. Any updates you've made matter. Buyers here are often pricing the neighborhood against other San Carlos options, so good prep and honest disclosures help close the gap.</p>"
+          }
+         ]
         }
-       ]
+       ],
+       "pct": 100.0
       }
+     ],
+     "rw": 80.01,
+     "mw": 1280,
+     "pad": [
+      27,
+      0,
+      27,
+      0
      ]
     }
+   ],
+   "pad": [
+    55,
+    55
    ]
   },
   {
@@ -422,8 +642,17 @@
          "t": "text",
          "html": "<h3 style=\"text-align: center;\"><span style=\"color: #12aa9b;\">OTHER </span>neighborhoodS</h3>"
         }
-       ]
+       ],
+       "pct": 100.0
       }
+     ],
+     "rw": 80.01,
+     "mw": 1280,
+     "pad": [
+      27,
+      0,
+      27,
+      0
      ]
     },
     {
@@ -439,9 +668,31 @@
           "text": "Browse Neighborhood",
           "href": "https://sancarloslife.com/alder-manor/"
          },
-         "bg": "https://sancarloslife.com/wp-content/uploads/alder-manor-in-san-carlos-ca-photo-by-vabrato-real-estate-services.jpg"
+         "bg": "https://sancarloslife.com/wp-content/uploads/2022/08/alder-manor-in-san-carlos-ca-photo-by-vabrato-real-estate-services.jpg",
+         "look": {
+          "t": {
+           "ta": "left",
+           "f": "heading",
+           "c": "white",
+           "s": 35
+          },
+          "m": {
+           "pad": {
+            "t": 140,
+            "b": 0
+           },
+           "sh": 1
+          },
+          "h2": {
+           "f": "heading",
+           "c": "white",
+           "s": 35,
+           "ta": "left"
+          }
+         }
         }
-       ]
+       ],
+       "pct": 15.622
       },
       {
        "w": "1/5",
@@ -454,9 +705,31 @@
           "text": "Browse Neighborhood",
           "href": "https://sancarloslife.com/beverly-terrace/"
          },
-         "bg": "https://sancarloslife.com/wp-content/uploads/beverley-terraces-in-san-carlos-ca-photo-by-vabrato-real-estate-services.jpg"
+         "bg": "https://sancarloslife.com/wp-content/uploads/2022/08/beverley-terraces-in-san-carlos-ca-photo-by-vabrato-real-estate-services.jpg",
+         "look": {
+          "t": {
+           "ta": "left",
+           "f": "heading",
+           "c": "white",
+           "s": 35
+          },
+          "m": {
+           "sh": 1,
+           "pad": {
+            "t": 140,
+            "b": 0
+           }
+          },
+          "h2": {
+           "f": "heading",
+           "c": "white",
+           "s": 35,
+           "ta": "left"
+          }
+         }
         }
-       ]
+       ],
+       "pct": 15.622
       },
       {
        "w": "1/5",
@@ -469,9 +742,31 @@
           "text": "Browse Neighborhood",
           "href": "https://sancarloslife.com/cordes/"
          },
-         "bg": "https://sancarloslife.com/wp-content/uploads/cordes-in-san-carlos-ca-photo-by-vabrato-real-estate-services.jpg"
+         "bg": "https://sancarloslife.com/wp-content/uploads/2022/08/cordes-in-san-carlos-ca-photo-by-vabrato-real-estate-services.jpg",
+         "look": {
+          "t": {
+           "ta": "left",
+           "f": "heading",
+           "c": "white",
+           "s": 35
+          },
+          "m": {
+           "sh": 1,
+           "pad": {
+            "t": 140,
+            "b": 0
+           }
+          },
+          "h2": {
+           "f": "heading",
+           "c": "white",
+           "s": 35,
+           "ta": "left"
+          }
+         }
         }
-       ]
+       ],
+       "pct": 15.622
       },
       {
        "w": "1/5",
@@ -484,9 +779,31 @@
           "text": "Browse Neighborhood",
           "href": "https://sancarloslife.com/el-sereno/"
          },
-         "bg": "https://sancarloslife.com/wp-content/uploads/el-sereno-corte-in-san-carlos-ca-photo-by-vabrato-real-estate-services.jpg"
+         "bg": "https://sancarloslife.com/wp-content/uploads/2022/08/el-sereno-corte-in-san-carlos-ca-photo-by-vabrato-real-estate-services.jpg",
+         "look": {
+          "t": {
+           "ta": "left",
+           "f": "heading",
+           "c": "white",
+           "s": 35
+          },
+          "m": {
+           "sh": 1,
+           "pad": {
+            "t": 140,
+            "b": 0
+           }
+          },
+          "h2": {
+           "f": "heading",
+           "c": "white",
+           "s": 35,
+           "ta": "left"
+          }
+         }
         }
-       ]
+       ],
+       "pct": 15.622
       },
       {
        "w": "1/5",
@@ -499,13 +816,48 @@
           "text": "Browse Neighborhood",
           "href": "https://sancarloslife.com/howard-park/"
          },
-         "bg": "https://sancarloslife.com/wp-content/uploads/howard-park-san-carlos-ca-v.jpg"
+         "bg": "https://sancarloslife.com/wp-content/uploads/2022/08/howard-park-san-carlos-ca-v.jpg",
+         "look": {
+          "t": {
+           "ta": "left",
+           "f": "heading",
+           "c": "white",
+           "s": 35
+          },
+          "m": {
+           "sh": 1,
+           "pad": {
+            "t": 140,
+            "b": 0
+           }
+          },
+          "h2": {
+           "f": "heading",
+           "c": "white",
+           "s": 35,
+           "ta": "left"
+          }
+         }
         }
-       ]
+       ],
+       "pct": 15.622
       }
+     ],
+     "rw": 89.97,
+     "mw": 1280,
+     "pad": [
+      27,
+      0,
+      27,
+      0
      ]
     }
+   ],
+   "pad": [
+    55,
+    55
    ]
   }
- ]
+ ],
+ "bare": true
 }

@@ -5,6 +5,8 @@ import { PostList } from "@/components/content/PostList";
 import { getCategories, listPosts } from "@/lib/queries/posts";
 import { buildMetadata } from "@/lib/seo";
 import type { Post } from "@/payload-types";
+import { DiviPage } from "@/components/divi/DiviPage";
+import { diviLayout } from "@/lib/divi/layouts";
 
 type Props = { searchParams: Promise<{ page?: string; q?: string }> };
 
@@ -21,6 +23,9 @@ export async function generateMetadata({ searchParams }: Props): Promise<Metadat
 }
 
 export default async function BlogIndex({ searchParams }: Props) {
+  // The live site's layout (src/content/divi); the code below is the earlier version (see the reminder list).
+  const layout = diviLayout("san-carlos-life-blog");
+  if (layout) return <DiviPage layout={layout} query={await searchParams} />;
   const { page: pageParam, q } = await searchParams;
   const page = Math.max(1, Number(pageParam) || 1);
   const query = q?.trim().slice(0, 80) || undefined;

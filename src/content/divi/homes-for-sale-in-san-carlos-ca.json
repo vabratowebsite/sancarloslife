@@ -1,0 +1,264 @@
+{
+ "slug": "homes-for-sale-in-san-carlos-ca",
+ "title": "San Carlos CA Homes for Sale",
+ "wpId": 3146,
+ "modified": "2026-07-08T13:44:30",
+ "sections": [
+  {
+   "rows": [
+    {
+     "cols": [
+      {
+       "w": "3/4",
+       "items": [
+        {
+         "t": "text",
+         "html": "<p>Find real estate, homes for sale in San Carlos. Search houses for sale via the search form below, or you may also browse per neighborhood below</p>",
+         "look": {
+          "h2": {
+           "f": "label",
+           "tt": "uppercase",
+           "s": 36
+          },
+          "m": {
+           "ta": "center"
+          }
+         }
+        },
+        {
+         "t": "idx",
+         "w": "search"
+        },
+        {
+         "t": "text",
+         "html": "<h2>HOMES FOR SALE IN SAN CARLOS CA</h2>",
+         "look": {
+          "m": {
+           "ta": "center"
+          },
+          "b": {
+           "f": "oswald-real",
+           "w": "400",
+           "tt": "uppercase",
+           "s": 25
+          }
+         }
+        },
+        {
+         "t": "idx",
+         "w": "map",
+         "hide": [
+          "phone"
+         ]
+        },
+        {
+         "t": "idx",
+         "w": "results"
+        },
+        {
+         "t": "text",
+         "html": "<h2 style=\"text-align: center;\"><span style=\"color: #999999;\">HOMES FOR SALE IN ALDER MANOR</span></h2>",
+         "look": {
+          "b": {
+           "f": "label",
+           "w": "400",
+           "tt": "uppercase",
+           "s": 25
+          }
+         }
+        },
+        {
+         "t": "idx",
+         "w": "results",
+         "hood": "alder-manor"
+        },
+        {
+         "t": "text",
+         "html": "<h2 style=\"text-align: center;\"><span style=\"color: #999999;\">HOMES FOR SALE IN BEVERLY TERRACE</span></h2>",
+         "look": {
+          "b": {
+           "f": "label",
+           "w": "400",
+           "tt": "uppercase",
+           "s": 25
+          }
+         }
+        },
+        {
+         "t": "idx",
+         "w": "results",
+         "hood": "beverly-terrace"
+        },
+        {
+         "t": "text",
+         "html": "<h2 style=\"text-align: center;\"><span style=\"color: #999999;\">HOMES FOR SALE IN CLEARFIELD PARK</span></h2>",
+         "look": {
+          "b": {
+           "f": "label",
+           "w": "400",
+           "tt": "uppercase",
+           "s": 25
+          }
+         }
+        },
+        {
+         "t": "idx",
+         "w": "results",
+         "hood": "clearfield-park"
+        },
+        {
+         "t": "text",
+         "html": "<h2 style=\"text-align: center;\"><span style=\"color: #999999;\">HOMES FOR SALE IN CORDES</span></h2>",
+         "look": {
+          "b": {
+           "f": "label",
+           "w": "400",
+           "tt": "uppercase",
+           "s": 25
+          }
+         }
+        },
+        {
+         "t": "idx",
+         "w": "results",
+         "hood": "cordes"
+        },
+        {
+         "t": "text",
+         "html": "<h2 style=\"text-align: center;\"><span style=\"color: #999999;\">HOMES FOR SALE IN EL SERENO</span></h2>",
+         "look": {
+          "b": {
+           "f": "label",
+           "w": "400",
+           "tt": "uppercase",
+           "s": 25
+          }
+         }
+        },
+        {
+         "t": "idx",
+         "w": "results",
+         "hood": "el-sereno"
+        },
+        {
+         "t": "text",
+         "html": "<h2 style=\"text-align: center;\"><span style=\"color: #999999;\">HOMES FOR SALE IN HOWARD PARK</span></h2>",
+         "look": {
+          "b": {
+           "f": "label",
+           "w": "400",
+           "tt": "uppercase",
+           "s": 25
+          }
+         }
+        },
+        {
+         "t": "idx",
+         "w": "results",
+         "hood": "howard-park"
+        }
+       ],
+       "pct": 74.199
+      },
+      {
+       "w": "1/4",
+       "items": [
+        {
+         "t": "image",
+         "src": "https://sancarloslife.com/wp-content/uploads/2024/07/Mark-and-Viv-Vabrato-2024.jpg",
+         "alt": "",
+         "href": ""
+        },
+        {
+         "t": "text",
+         "html": "<p><span style=\"color: #ffffff;\"> Thinking of Buying or Selling a Home? </span></p>",
+         "look": {
+          "m": {
+           "ta": "center"
+          },
+          "b": {
+           "w": "700",
+           "c": "white",
+           "s": 17
+          }
+         }
+        },
+        {
+         "t": "text",
+         "html": "<p><span style=\"color: #ffffff;\">Seek people who will put their full effort into representing your interests, treat you like a person and not a transaction, and experts who are well-respected in their profession. </span></p>\n<p><span style=\"color: #ffffff;\">With over 30 years of combined experience and 95% of their clients coming from referrals, Mark and Viv take great pride and joy in exceeding your expectations.</span></p>",
+         "look": {
+          "m": {
+           "pad": {
+            "t": 5,
+            "r": 5,
+            "b": 5,
+            "l": 5
+           }
+          },
+          "b": {
+           "c": "white",
+           "s": 13
+          }
+         }
+        },
+        {
+         "t": "button",
+         "text": "CALL US",
+         "href": "tel:+16502917241"
+        },
+        {
+         "t": "button",
+         "text": "SEND US AN EMAIL",
+         "href": "mailto:viv@vabrato.com"
+        },
+        {
+         "t": "text",
+         "html": "<p><span style=\"color: #fcfcfc;\">San Carlos Life is maintained by the Vabrato Team as part of the San Carlos Community.</span></p>",
+         "look": {
+          "m": {
+           "ta": "center"
+          },
+          "b": {
+           "c": "white",
+           "s": 10
+          }
+         }
+        }
+       ],
+       "look": {
+        "bg": "wp-sea",
+        "pad": {
+         "t": 14,
+         "r": 14,
+         "b": 14,
+         "l": 14
+        }
+       },
+       "pad": [
+        14,
+        14,
+        14,
+        14
+       ],
+       "pct": 22.781
+      }
+     ],
+     "rw": 80.01,
+     "mw": 1280,
+     "pad": [
+      27,
+      0,
+      27,
+      0
+     ]
+    }
+   ],
+   "pad": [
+    55,
+    55
+   ]
+  }
+ ],
+ "bare": true,
+ "banner": "https://sancarloslife.com/wp-content/uploads/san-carlos-ca-bay-area.png"
+}

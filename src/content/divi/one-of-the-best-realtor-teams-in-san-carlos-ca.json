@@ -1,0 +1,1116 @@
+{
+ "slug": "one-of-the-best-realtor-teams-in-san-carlos-ca",
+ "title": "Viv and Mark, one of the Best Realtor Teams in San Carlos CA",
+ "wpId": 2939,
+ "modified": "2026-07-08T13:44:28",
+ "sections": [
+  {
+   "rows": [
+    {
+     "cols": [
+      {
+       "w": "4/4",
+       "items": [
+        {
+         "t": "text",
+         "html": "<h1 style=\"text-align: center;\"><span style=\"color: #0c0c0c;\">Viv &amp; Mark</span></h1>",
+         "look": {
+          "h2": {
+           "f": "label",
+           "tt": "uppercase",
+           "s": 36
+          },
+          "b": {
+           "f": "raleway-real",
+           "w": "400",
+           "c": "white",
+           "s": 77,
+           "ps": 80
+          },
+          "h1": {
+           "f": "raleway-real",
+           "c": "wp-black",
+           "s": 77,
+           "ps": 35
+          }
+         }
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "hide": [
+    "desktop"
+   ],
+   "look": {
+    "pad": {
+     "t": 28,
+     "b": 14
+    }
+   }
+  },
+  {
+   "full": true,
+   "rows": [
+    {
+     "cols": [
+      {
+       "w": "1/1",
+       "items": [
+        {
+         "t": "embed",
+         "src": "https://player.vimeo.com/video/925493820?muted=1&autoplay=1&loop=1&autopause=1&controls=0&dnt=1",
+         "title": "reduced-size-san-carlos-life-home-video (1)",
+         "bg": "https://sancarloslife.com/wp-content/uploads/2022/11/san-carlos-ca-background-bay-area-view.jpg"
+        },
+        {
+         "t": "hero",
+         "title": "Viv & Mark",
+         "subtitle": "",
+         "buttons": [
+          {
+           "text": "Scroll Down",
+           "href": "#meetvabrato"
+          }
+         ],
+         "html": "",
+         "hide": [
+          "phone"
+         ],
+         "poster": "https://sancarloslife.com/wp-content/uploads/san-carlos-ca-background-bay-area-view.jpg"
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "pad": [
+    0,
+    0
+   ]
+  },
+  {
+   "rows": [
+    {
+     "cols": [
+      {
+       "w": "1/2",
+       "items": [
+        {
+         "t": "image",
+         "src": "https://sancarloslife.com/wp-content/uploads/2022/08/viv-kelvin-and-mark-martinho-of-vabrato-real-estate-san-carlos-realtors.jpg",
+         "alt": "",
+         "href": "",
+         "look": {
+          "m": {
+           "ta": "center"
+          }
+         }
+        }
+       ],
+       "pad": [
+        31,
+        0,
+        31,
+        0
+       ]
+      },
+      {
+       "w": "1/2",
+       "items": [
+        {
+         "t": "row",
+         "cols": [
+          {
+           "w": "4/4",
+           "items": [
+            {
+             "t": "text",
+             "html": "<h3 style=\"text-align: left;\"><span class=\"blue\">MEET</span> VABRATO</h3>",
+             "look": {
+              "h3": {
+               "s": 39,
+               "ta": "left"
+              }
+             }
+            },
+            {
+             "t": "divider"
+            },
+            {
+             "t": "text",
+             "html": "<h4>Mark Martinho and Vivienne Kelvin are <span>among the best Realtor teams in San Carlos CA and </span>the co-owners of Vabrato, a top real estate brokerage serving San Carlos CA in Silicon Valley.</h4>\n<p>With over 30 years of combined experience and 95% of their clients coming from referrals, Mark and Viv take great pride and joy in exceeding your expectations. They achieve this by carefully listening to your unique needs and creating custom solutions to achieve your goals.</p>\n<p>Mark and Viv provide clients in San Mateo and Santa Clara Counties with quality and flexible professional real estate assistance.</p>"
+            },
+            {
+             "t": "button",
+             "text": "Contact Mark & Viv",
+             "href": "#contact"
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "id": "meetvabrato",
+   "look": {
+    "mt": -277,
+    "pad": {
+     "t": 61
+    }
+   },
+   "pad": [
+    61,
+    55
+   ]
+  },
+  {
+   "rows": [
+    {
+     "cols": [
+      {
+       "w": "4/4",
+       "items": [
+        {
+         "t": "text",
+         "html": "<h1 style=\"text-align: center;\"><span class=\"blue\">YOUR LOCAL SAN CARLOS</span> REAL ESTATE EXPERTS</h1>",
+         "look": {
+          "h1": {
+           "f": "heading",
+           "s": 39
+          },
+          "h3": {
+           "s": 39,
+           "ps": 39
+          }
+         }
+        },
+        {
+         "t": "video",
+         "id": "IYLONiahfYs"
+        }
+       ],
+       "pct": 100.0
+      }
+     ],
+     "rw": 93.7,
+     "mw": 1280,
+     "pad": [
+      27,
+      0,
+      27,
+      0
+     ]
+    }
+   ],
+   "pad": [
+    55,
+    55
+   ]
+  },
+  {
+   "rows": [
+    {
+     "cols": [
+      {
+       "w": "4/4",
+       "items": [
+        {
+         "t": "text",
+         "html": "<h3 style=\"text-align: center;\"><span class=\"blue\">OUR SKILLS AT</span> WORK FOR YOU</h3>",
+         "look": {
+          "h3": {
+           "s": 39
+          }
+         }
+        }
+       ],
+       "pct": 100.0
+      }
+     ],
+     "rw": 80.01,
+     "mw": 1280,
+     "pad": [
+      27,
+      0,
+      27,
+      0
+     ]
+    },
+    {
+     "cols": [
+      {
+       "w": "1/4",
+       "items": [
+        {
+         "t": "text",
+         "html": "<p style=\"text-align: left;\">OVER 30 YEARS OF COMBINED EXPERIENCE</p>",
+         "look": {
+          "m": {
+           "pad": {
+            "t": 0,
+            "r": 0,
+            "b": 0,
+            "l": 0
+           },
+           "ta": "center"
+          },
+          "b": {
+           "f": "oswald-real",
+           "w": "400",
+           "tt": "uppercase",
+           "s": 25
+          }
+         }
+        },
+        {
+         "t": "text",
+         "html": "<p>Vabrato is a team of <strong>multi-awarded real estate agents</strong> with decades of experience in the industry.</p>",
+         "look": {
+          "m": {
+           "pad": {
+            "l": 14
+           },
+           "bl": 1,
+           "blc": "wp-teal"
+          }
+         }
+        }
+       ],
+       "pct": 22.781
+      },
+      {
+       "w": "1/4",
+       "items": [
+        {
+         "t": "text",
+         "html": "<p style=\"text-align: left;\">EXTENSIVE LOCAL REAL ESTATE MARKET KNOWLEDGE</p>",
+         "look": {
+          "m": {
+           "pad": {
+            "t": 0,
+            "r": 0,
+            "b": 0,
+            "l": 0
+           }
+          },
+          "b": {
+           "f": "oswald-real",
+           "w": "400",
+           "tt": "uppercase",
+           "s": 25
+          }
+         }
+        },
+        {
+         "t": "text",
+         "html": "<p>With years of experience in the Silicon Valley and Bay Area real estate market, <strong>homes by Vabrato sell well over list price, and sell quickly</strong>.</p>",
+         "look": {
+          "m": {
+           "pad": {
+            "l": 14
+           },
+           "bl": 1,
+           "blc": "wp-teal"
+          }
+         }
+        }
+       ],
+       "pct": 22.781
+      },
+      {
+       "w": "1/4",
+       "items": [
+        {
+         "t": "text",
+         "html": "<p style=\"text-align: left;\">FREE FINANCING + HELP WITH HOME FLIPPING</p>",
+         "look": {
+          "m": {
+           "pad": {
+            "t": 0,
+            "r": 0,
+            "b": 0,
+            "l": 0
+           }
+          },
+          "b": {
+           "f": "oswald-real",
+           "w": "400",
+           "tt": "uppercase",
+           "s": 25
+          }
+         }
+        },
+        {
+         "t": "text",
+         "html": "<p>Vabrato has a team of professional designers, stagers, that they bring in to maximize the way your home looks when it goes on the market.</p>",
+         "look": {
+          "m": {
+           "pad": {
+            "l": 14
+           },
+           "bl": 1,
+           "blc": "wp-teal"
+          }
+         }
+        }
+       ],
+       "pct": 22.781
+      },
+      {
+       "w": "1/4",
+       "items": [
+        {
+         "t": "text",
+         "html": "<p style=\"text-align: left;\">Connected in the Community</p>",
+         "look": {
+          "b": {
+           "f": "oswald-real",
+           "w": "400",
+           "tt": "uppercase",
+           "s": 25
+          },
+          "m": {
+           "pad": {
+            "t": 0,
+            "r": 0,
+            "b": 0,
+            "l": 0
+           }
+          }
+         }
+        },
+        {
+         "t": "text",
+         "html": "<p><strong>Viv Kelvin is an active leader of several local, business networking groups</strong> in San Carlos, from the Chamber of Commerce to Adult Care Programs.</p>",
+         "look": {
+          "m": {
+           "pad": {
+            "l": 14
+           },
+           "bl": 1,
+           "blc": "wp-teal"
+          }
+         }
+        }
+       ],
+       "pct": 22.781
+      }
+     ],
+     "rw": 80.01,
+     "mw": 1280,
+     "pad": [
+      27,
+      0,
+      27,
+      0
+     ]
+    },
+    {
+     "cols": [
+      {
+       "w": "1/4",
+       "items": [
+        {
+         "t": "text",
+         "html": "<p style=\"text-align: left;\">PROFESSIONAL MARKETING STRATEGIES</p>",
+         "look": {
+          "m": {
+           "pad": {
+            "t": 0,
+            "r": 0,
+            "b": 0,
+            "l": 0
+           },
+           "ta": "center"
+          },
+          "b": {
+           "f": "oswald-real",
+           "w": "400",
+           "tt": "uppercase",
+           "s": 25
+          }
+         }
+        },
+        {
+         "t": "text",
+         "html": "<p>With professional staging, photos, drone videos, web and social media marketing, Vabrato makes sure your home looks top-notch online.</p>",
+         "look": {
+          "m": {
+           "pad": {
+            "l": 14
+           },
+           "bl": 1,
+           "blc": "wp-teal"
+          }
+         }
+        }
+       ],
+       "pct": 22.781
+      },
+      {
+       "w": "1/4",
+       "items": [
+        {
+         "t": "text",
+         "html": "<p style=\"text-align: left;\">LEGAL &amp; FINANCING EXPERTISE</p>",
+         "look": {
+          "m": {
+           "pad": {
+            "t": 0,
+            "r": 0,
+            "b": 0,
+            "l": 0
+           }
+          },
+          "b": {
+           "f": "oswald-real",
+           "w": "400",
+           "tt": "uppercase",
+           "s": 25
+          }
+         }
+        },
+        {
+         "t": "text",
+         "html": "<p>Real Estate is all about legally binding agreements, and <strong>Mark Martinho is a Law-Degree holder</strong> with expertise in legal requirements for real estate.</p>",
+         "look": {
+          "m": {
+           "pad": {
+            "l": 14
+           },
+           "bl": 1,
+           "blc": "wp-teal"
+          }
+         }
+        }
+       ],
+       "pct": 22.781
+      },
+      {
+       "w": "1/4",
+       "items": [
+        {
+         "t": "text",
+         "html": "<p style=\"text-align: left;\">INTERIOR DESIGN KNOWLEDGE</p>",
+         "look": {
+          "m": {
+           "pad": {
+            "t": 0,
+            "r": 0,
+            "b": 0,
+            "l": 0
+           }
+          },
+          "b": {
+           "f": "oswald-real",
+           "w": "400",
+           "tt": "uppercase",
+           "s": 25
+          }
+         }
+        },
+        {
+         "t": "text",
+         "html": "<p><strong>Viv Kelvin is formally trained in interior design</strong>; she specializes in \"design to sell\" and in keeping with the modern trends of design.</p>",
+         "look": {
+          "m": {
+           "pad": {
+            "l": 14
+           },
+           "bl": 1,
+           "blc": "wp-teal"
+          }
+         }
+        }
+       ],
+       "pct": 22.781
+      },
+      {
+       "w": "1/4",
+       "items": [
+        {
+         "t": "text",
+         "html": "<p style=\"text-align: left;\">ENGINEERING AND CONSTRUCTION EXPERIENCE</p>",
+         "look": {
+          "b": {
+           "f": "oswald-real",
+           "w": "400",
+           "tt": "uppercase",
+           "s": 25
+          },
+          "m": {
+           "pad": {
+            "t": 0,
+            "r": 0,
+            "b": 0,
+            "l": 0
+           }
+          }
+         }
+        },
+        {
+         "t": "text",
+         "html": "<p><strong>Mark Martinho is a certified Mechanical Engineer and a licensed General Contractor</strong> with years of experience in the field, from foundations to <span>roofs</span></p>",
+         "look": {
+          "m": {
+           "pad": {
+            "l": 14
+           },
+           "bl": 1,
+           "blc": "wp-teal"
+          }
+         }
+        }
+       ],
+       "pct": 22.781
+      }
+     ],
+     "rw": 80.01,
+     "mw": 1280,
+     "pad": [
+      27,
+      0,
+      27,
+      0
+     ]
+    }
+   ],
+   "id": "ourskillsforyou",
+   "look": {
+    "pad": {
+     "t": 3
+    }
+   },
+   "pad": [
+    3,
+    55
+   ]
+  },
+  {
+   "rows": [
+    {
+     "cols": [
+      {
+       "w": "1/2",
+       "items": [
+        {
+         "t": "text",
+         "html": "<h3 style=\"text-align: left;\"><span class=\"blue\">VIV</span> KELVIN</h3>",
+         "look": {
+          "h3": {
+           "s": 39,
+           "ta": "left"
+          }
+         }
+        },
+        {
+         "t": "text",
+         "html": "<p>Broker Associate / Partner/ SRES/ Interior Designer</p>",
+         "look": {
+          "b": {
+           "s": 21
+          }
+         }
+        },
+        {
+         "t": "divider"
+        },
+        {
+         "t": "text",
+         "html": "<p><strong>As a real estate agent, I enjoy helping people feel at home</strong> in their new San Carlos CA house and neighborhood, whether they are relocating from across the pond or somewhere closer. I have firsthand experience raising children who went through the San Carlos school system and have gone on to be successful in college.</p>\n<p>Most people can’t remember their realtor’s name, but my clients know my name because they hear from me on a regular basis through my client appreciation program. I know how hard it is when you don’t know anyone in your new surroundings, so I can recommend the best schools in San Carlos CA to my clients as well as local good eats, health care professionals and other community resources. I give back to the community by supporting other small business owners and am the leader of the San Carlos Chamber of Commerce Business Networking Group, for which I became the 2018 San Carlos Chamber Champion.</p>"
+        },
+        {
+         "t": "text",
+         "html": "<p><strong>License</strong> | <strong>CA DRE Lic. # 01909927</strong></p>"
+        },
+        {
+         "t": "text",
+         "html": "<p><strong>Call</strong> | <strong><a class=\"textbutton\" href=\"tel:+16502917241\"><span class=\"dsm_icon_list_text\">650.291.7241</span></a></strong></p>"
+        },
+        {
+         "t": "text",
+         "html": "<p><strong>Email</strong> | <strong><a class=\"textbutton\" href=\"mailto:%20viv@vabrato.com\"><span class=\"dsm_icon_list_text\">viv@vabrato.com</span></a></strong></p>",
+         "look": {
+          "m": {
+           "mt": -11
+          }
+         }
+        }
+       ],
+       "look": {
+        "pad": {
+         "r": 14,
+         "l": 14
+        }
+       },
+       "pad": [
+        0,
+        14,
+        0,
+        14
+       ],
+       "pct": 48.516
+      },
+      {
+       "w": "1/2",
+       "items": [
+        {
+         "t": "image",
+         "src": "https://sancarloslife.com/wp-content/uploads/2022/08/viv-kelvin-of-vabrato-real-estate-san-carlos-realtors.jpg",
+         "alt": "",
+         "href": "",
+         "look": {
+          "m": {
+           "ta": "center"
+          }
+         }
+        }
+       ],
+       "pct": 48.516
+      }
+     ],
+     "rw": 93.7,
+     "mw": 1280,
+     "pad": [
+      27,
+      0,
+      27,
+      0
+     ]
+    }
+   ],
+   "pad": [
+    55,
+    55
+   ]
+  },
+  {
+   "rows": [
+    {
+     "cols": [
+      {
+       "w": "1/2",
+       "items": [
+        {
+         "t": "image",
+         "src": "https://sancarloslife.com/wp-content/uploads/2022/08/mark-martinho-of-vabrato-real-estate-san-carlos-realtors.jpg",
+         "alt": "",
+         "href": "",
+         "look": {
+          "m": {
+           "ta": "center"
+          }
+         }
+        }
+       ],
+       "pct": 48.516
+      },
+      {
+       "w": "1/2",
+       "items": [
+        {
+         "t": "text",
+         "html": "<h3 style=\"text-align: left;\"><span class=\"blue\">MARK</span> MARTINHO</h3>",
+         "look": {
+          "h3": {
+           "s": 39,
+           "ta": "left"
+          }
+         }
+        },
+        {
+         "t": "text",
+         "html": "<p>Broker / Partner/ J.D./ General Contractor</p>",
+         "look": {
+          "b": {
+           "s": 21
+          }
+         }
+        },
+        {
+         "t": "divider"
+        },
+        {
+         "t": "text",
+         "html": "<p><strong>I am one of the luckiest guys in the world – I have a great family and I love my job!</strong> I always tell my kids to find something to do in life that will allow them to wake up each morning and look forward to their day. I’m very fortunate to have found that when I transitioned into real estate in 2003.</p>\n<p>I’m extremely privileged to have the opportunity to assist people find the home of their dreams and/or transition out of their existing home. I do not take this privilege for granted nor the trust that my clients bestow upon me. People deserve expert advice and support, that is why I have invested a great deal of personal time and effort to develop valuable skills that better assist my clients.</p>"
+        },
+        {
+         "t": "text",
+         "html": "<p><strong>License</strong> | <strong>CA DRE Lic. # 01372898 | GC Lic. # 1088685</strong></p>"
+        },
+        {
+         "t": "text",
+         "html": "<p><strong>Call</strong> |<strong> <a class=\"textbutton\" href=\"tel:+16503461595\"><span class=\"dsm_icon_list_text\">650.346.1595</span></a></strong></p>",
+         "look": {
+          "m": {
+           "mt": -4
+          }
+         }
+        },
+        {
+         "t": "text",
+         "html": "<p><strong>Email</strong> | <strong><a class=\"textbutton\" href=\"mailto:%20mark@vabrato.com\"><span class=\"dsm_icon_list_text\">mark@vabrato.com</span></a></strong></p>",
+         "look": {
+          "m": {
+           "mt": -11,
+           "pad": {
+            "b": 14
+           }
+          }
+         }
+        }
+       ],
+       "look": {
+        "pad": {
+         "r": 14,
+         "l": 14
+        }
+       },
+       "pad": [
+        0,
+        14,
+        0,
+        14
+       ],
+       "pct": 48.516
+      }
+     ],
+     "rw": 93.7,
+     "mw": 1280,
+     "pad": [
+      27,
+      0,
+      27,
+      0
+     ]
+    }
+   ],
+   "pad": [
+    55,
+    55
+   ]
+  },
+  {
+   "rows": [
+    {
+     "cols": [
+      {
+       "w": "4/4",
+       "items": [
+        {
+         "t": "text",
+         "html": "<h3 style=\"text-align: center;\">TESTIMONIALS</h3>",
+         "look": {
+          "h3": {
+           "s": 39
+          }
+         }
+        },
+        {
+         "t": "testimonials",
+         "items": [
+          {
+           "title": "Mark truly goes above and beyond!",
+           "img": "https://sancarloslife.com/wp-content/uploads/2022/08/Testimonials-Amisha-S.jpg",
+           "short": "We don’t even know where to start on everything that Mark has done for us in our recent home search. We are first time home buyers and were naturally a bit nervous about the whole process. We met Mark at an open house and instantly liked his honest and data-driven approach. He spent a lot of time understanding our requirements and came well prepared with market research on the neighborhoods we were interested in. Not only that, he also recommended us specific streets in those neighborhoods that once again reflected his knowledge of the area. We saw a few homes",
+           "full": "We don’t even know where to start on everything that Mark has done for us in our recent home search. We are first time home buyers and were naturally a bit nervous about the whole process. We met Mark at an open house and instantly liked his honest and data-driven approach. He spent a lot of time understanding our requirements and came well prepared with market research on the neighborhoods we were interested in. Not only that, he also recommended us specific streets in those neighborhoods that once again reflected his knowledge of the area. We saw a few homes with him and he made note of the things we liked in a house like open concept, storage space, etc. Over the next few weeks, he gave us feedback on every home that was available in the market based on our requirements. But most importantly he gave us broad estimates on how much the house might end up selling for or how much repairs would cost (if any), so we could be efficient with our time. He saw a lot of homes himself and often times shot a video of the house on his phone to supplement his feedback (those were super helpful and saved us a lot of time to narrow down options). When Mark looked at houses, he truly looked out for us and imagined our day to day living in that house when giving us his genuine feedback. When it came time to put our first offer, Mark patiently walked us through every single document and answered all our questions. Mark also worked closely with our mortgage broker and Escrow officers at every step in the closing process. When we got the keys, my husband moved in the same day with very little (our stuff was still in storage), and Mark stopped by to give him essential items so his first few days can be comfortable. We were truly touched by his thoughtfulness. Mark continues to help us with immediate fixes around the house and we’re brainstorming several remodeling projects with him as well. His background in law, engineering, finance and the SF bay area market was super helpful as we navigated this home purchase. But most of all, he is such a pleasure to work with! This was a stressful time for us but working with Mark eased us a lot. I would recommend Mark to anyone looking to buy/sell a home! He truly goes above and beyond.",
+           "author": "AMISHA S.",
+           "where": "San Carlos, CA"
+          },
+          {
+           "title": "“Just SOLD by Viv!”",
+           "img": "https://sancarloslife.com/wp-content/uploads/2022/08/Testimonials-Chary-P.jpg",
+           "short": "“JUST SOLD by Viv!” This is to rave (not just put in a good word) about Viv as our realtor. She was there for us 110%. She gave her best and gave her all to achieve her A+ on this project: the sale of our condo in San Carlos. She was enthusiastic! She wanted to do this. And she did it with flying colors and excellently I might add. Let us give you an example. It is an hour before Open House. The pool was clean but not immaculate. There were some leaves in it. Viv went out to the pool, found the pool net",
+           "full": "“JUST SOLD by Viv!” This is to rave (not just put in a good word) about Viv as our realtor. She was there for us 110%. She gave her best and gave her all to achieve her A+ on this project: the sale of our condo in San Carlos. She was enthusiastic! She wanted to do this. And she did it with flying colors and excellently I might add. Let us give you an example. It is an hour before Open House. The pool was clean but not immaculate. There were some leaves in it. Viv went out to the pool, found the pool net and started swooping those leaves off the pool. You see, as a prospective buyer walked to our unit, up on the 3rd floor, they passed a hall that looked over the pool and spa. What better first impression than perfect was what she wanted to give. And she did! She stages, too! She and her husband, Myles, partnered a perfect showing of our wonderful condo. We couldn’t have been happier with the outcome. We highly recommend Viv. It was very easy to work with her. We know you will be as pleased and satisfied. Thank you, Viv!!",
+           "author": "CHARY P.",
+           "where": "Escondido, CA"
+          },
+          {
+           "title": "Viv is genuine and caring",
+           "img": "https://sancarloslife.com/wp-content/uploads/2022/08/Testimonials-Clare-T.jpg",
+           "short": "Vivienne (Viv 🙂 is one of the best realtors out there, and I recommend her whole-heartedly. She truly cares about her clients and their happiness. She is extremely smart, knowledgeable, thorough, responsible, and proactive. Viv is so genuine and caring…she has a heart of gold and she immediately makes you feel comfortable with the whole process. If you are looking to buy or sell your home, I would highly recommend you reach out to Viv. You are in such good hands with her! She is a true gem and I’m so lucky to know her. I really want to spread the good word",
+           "full": "Vivienne (Viv 🙂 is one of the best realtors out there, and I recommend her whole-heartedly. She truly cares about her clients and their happiness. She is extremely smart, knowledgeable, thorough, responsible, and proactive. Viv is so genuine and caring…she has a heart of gold and she immediately makes you feel comfortable with the whole process. If you are looking to buy or sell your home, I would highly recommend you reach out to Viv. You are in such good hands with her! She is a true gem and I’m so lucky to know her. I really want to spread the good word about her because there are not many realtors out there like her…she really cares about you as a person.",
+           "author": "CLARE T.",
+           "where": "Palo Alto, CA"
+          },
+          {
+           "title": "It was such a pleasure to work with Mark and Viv!",
+           "img": "https://sancarloslife.com/wp-content/uploads/2023/03/user-icon-woman.png",
+           "short": "It was such a pleasure to work with Mark and Viv of Vabrato Real Estate! I was pretty confident when I chose them to sell my home because I saw what they were able to do as agents for a home around the corner from mine. They completely exceeded my expectations! My home needed renovations before the sale and they handled everything. Mark has a contractor’s license in addition to his real estate license. He made suggestions on updates and provided quotes by item. I was able to tell him what I wanted done and what I didn’t. He listened",
+           "full": "It was such a pleasure to work with Mark and Viv of Vabrato Real Estate! I was pretty confident when I chose them to sell my home because I saw what they were able to do as agents for a home around the corner from mine. They completely exceeded my expectations! My home needed renovations before the sale and they handled everything. Mark has a contractor’s license in addition to his real estate license. He made suggestions on updates and provided quotes by item. I was able to tell him what I wanted done and what I didn’t. He listened to everything and there was no work on my part. I just looked at the pictures they sent as my house was transformed. It was a completely stress-free process. Once the house was ready for sale, they came in and provided good advice on how we should price it, when to hold open houses, and when to accept offers. The marketing was amazing! They provided professional pictures, a virtual walk-though, an agent tour video, a drone video, and exceptional pamphlets. I was searching for a home in another city and read many home descriptions and looked at the marketing material. The Vabrato marketing was far superior. Viv also posted some TikTok videos on the renovation and staging process that were hilarious! Mark, Viv, and their whole team were incredibly responsive to me if I ever had a question or needed anything. They actually knew what I needed before I did, and provided me with a brochure that explained the whole process and had great tips from making sure I had a bank account in my trust’s name since the title was in the name of the trust, to giving me a list of the utilities and services that might need to be closed after the sale. My house had solar panels that were leased and they coordinated the whole lease transfer. It was a huge help! To top it all off, they are nice people and really a pleasure to work with. I would not hesitate to work with them again.",
+           "author": "ANNE H.",
+           "where": "San Jose, CA"
+          },
+          {
+           "title": "I highly recommend Mark for anyone looking for a top-notch real estate agent",
+           "img": "https://sancarloslife.com/wp-content/uploads/2023/03/sharon-l-vabrato-testimonies.jpg",
+           "short": "5 stars isn’t high enough! Mark Martinho was the perfect real estate agent. My brother and I were selling a family home in San Carlos that was held in a trust and had been the family for over 50 years. We both live out of town. Mark orchestrated the entire re-model and staging. It was a huge job. He coordinated all of the workers, painters, floor people, haulers, and stagers. Mark has connections with people that do all of these things. We never had to lift a finger! Mark also has the knack for knowing exactly what needs to be",
+           "full": "5 stars isn’t high enough! Mark Martinho was the perfect real estate agent. My brother and I were selling a family home in San Carlos that was held in a trust and had been the family for over 50 years. We both live out of town. Mark orchestrated the entire re-model and staging. It was a huge job. He coordinated all of the workers, painters, floor people, haulers, and stagers. Mark has connections with people that do all of these things. We never had to lift a finger! Mark also has the knack for knowing exactly what needs to be done and how the house needs to look. We received well over the asking price. I know that was in a large part because of his eye for color and decor. Mark also holds a law degree. Although he does not practice law (that I know of), he is well-informed when it comes to the legalities of trust paperwork, proper filings with government agencies, and those kinds of things. Last but not least, Mark is personable and easy to work with. He went above and beyond what we would have ever expected a real estate agent to do. It is obvious he enjoys his work and takes pride in getting good results. He even went so far as to meet the fire department out at the house in the middle of the night when the fire alarm was malfunctioning. Now that is dedication! I highly recommend Mark for anyone looking for a top-notch real estate agent.",
+           "author": "SHARON L.",
+           "where": "Rio Vista, CA"
+          },
+          {
+           "title": "Viv is terrific!",
+           "img": "https://sancarloslife.com/wp-content/uploads/2023/03/user-icon-man.png",
+           "short": "",
+           "full": "Viv is terrific! We are first time home buyers. Viv was great to work with–she listened carefully to us, helped us figure out what was realistic in this crazy market, and helped us make an offer in lightening time (she stayed up late into the night answering all of our questions and remaining calm and patient). If you are looking in the San Carlos area and surrounding areas I highly recommend Viv!",
+           "author": "J D.",
+           "where": "San Jose, CA"
+          }
+         ]
+        },
+        {
+         "t": "button",
+         "text": "Read More",
+         "href": "https://www.vabrato.com/testimonials/"
+        }
+       ],
+       "pct": 100.0
+      }
+     ],
+     "rw": 80.01,
+     "mw": 1280,
+     "pad": [
+      27,
+      0,
+      27,
+      0
+     ]
+    }
+   ],
+   "id": "testimonies",
+   "look": {
+    "pad": {
+     "t": 1,
+     "b": 4
+    }
+   },
+   "pad": [
+    1,
+    4
+   ]
+  },
+  {
+   "rows": [
+    {
+     "cols": [
+      {
+       "w": "4/4",
+       "items": [
+        {
+         "t": "text",
+         "html": "<h3 style=\"text-align: center;\"><span class=\"blue\">CONTACT</span> US</h3>",
+         "look": {
+          "h3": {
+           "s": 39
+          }
+         }
+        }
+       ],
+       "pct": 100.0
+      }
+     ],
+     "look": {
+      "pad": {
+       "b": 3
+      }
+     },
+     "rw": 80.01,
+     "mw": 1280,
+     "pad": [
+      27,
+      0,
+      3,
+      0
+     ]
+    }
+   ],
+   "id": "contact",
+   "look": {
+    "pad": {
+     "t": 35,
+     "b": 1
+    }
+   },
+   "pad": [
+    35,
+    1
+   ]
+  },
+  {
+   "rows": [
+    {
+     "cols": [
+      {
+       "w": "1/2",
+       "items": [
+        {
+         "t": "image",
+         "src": "https://sancarloslife.com/wp-content/uploads/2022/11/mark-martinho-and-viv-kelvin-of-vabrato-real-estate-services-1.jpg",
+         "alt": "",
+         "href": ""
+        }
+       ],
+       "pad": [
+        31,
+        0,
+        31,
+        0
+       ]
+      },
+      {
+       "w": "1/2",
+       "items": [
+        {
+         "t": "row",
+         "cols": [
+          {
+           "w": "4/4",
+           "items": [
+            {
+             "t": "text",
+             "html": "<p style=\"text-align: left;\">CALL OR EMAIL</p>",
+             "look": {
+              "m": {
+               "pad": {
+                "t": 0,
+                "r": 0,
+                "b": 0,
+                "l": 0
+               },
+               "ta": "center"
+              },
+              "b": {
+               "f": "oswald-real",
+               "w": "400",
+               "tt": "uppercase",
+               "s": 25
+              }
+             }
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "t": "row",
+         "cols": [
+          {
+           "w": "1/4",
+           "items": [
+            {
+             "t": "text",
+             "html": "<p>Mark Martinho</p>",
+             "look": {
+              "b": {
+               "f": "heading",
+               "w": "700",
+               "s": 21
+              }
+             }
+            },
+            {
+             "t": "text",
+             "html": "<p><strong>Call</strong> |<strong> <a class=\"textbutton\" href=\"tel:+16503461595\"><span class=\"dsm_icon_list_text\">650.346.1595</span></a></strong><br/><strong>Email</strong> | <strong><a class=\"textbutton\" href=\"mailto:%20mark@vabrato.com\"><span class=\"dsm_icon_list_text\">mark@vabrato.com</span></a></strong></p>",
+             "look": {
+              "m": {
+               "pad": {
+                "l": 14
+               },
+               "bl": 1,
+               "blc": "wp-teal"
+              }
+             }
+            }
+           ]
+          },
+          {
+           "w": "1/4",
+           "items": [
+            {
+             "t": "text",
+             "html": "<p>Viv Kelvin</p>",
+             "look": {
+              "b": {
+               "f": "heading",
+               "w": "700",
+               "s": 21
+              }
+             }
+            },
+            {
+             "t": "text",
+             "html": "<p><strong>Call</strong> | <strong><a class=\"textbutton\" href=\"tel:+16502917241\"><span class=\"dsm_icon_list_text\">650.291.7241</span></a></strong><br/><strong>Email</strong> | <strong><a class=\"textbutton\" href=\"mailto:%20viv@vabrato.com\"><span class=\"dsm_icon_list_text\">viv@vabrato.com</span></a></strong><strong></strong></p>",
+             "look": {
+              "m": {
+               "pad": {
+                "l": 14
+               },
+               "bl": 1,
+               "blc": "wp-teal"
+              }
+             }
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "t": "row",
+         "cols": [
+          {
+           "w": "4/4",
+           "items": [
+            {
+             "t": "text",
+             "html": "<p style=\"text-align: left;\">SEND A MESSAGE</p>",
+             "look": {
+              "b": {
+               "f": "oswald-real",
+               "w": "400",
+               "tt": "uppercase",
+               "s": 25
+              },
+              "m": {
+               "pad": {
+                "t": 0,
+                "r": 0,
+                "b": 14,
+                "l": 0
+               },
+               "ta": "center"
+              }
+             }
+            },
+            {
+             "t": "embed",
+             "src": "about:blank",
+             "title": "This iframe contains the logic required to handle Ajax powered Gravity Forms."
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "look": {
+    "pad": {
+     "t": 3
+    }
+   },
+   "pad": [
+    3,
+    55
+   ]
+  }
+ ],
+ "bare": true
+}

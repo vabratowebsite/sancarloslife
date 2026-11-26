@@ -27,10 +27,10 @@ export function MobileNav({ settings }: { settings: SiteSettings }) {
         aria-label="Open menu"
         aria-haspopup="dialog"
         onClick={() => dialogRef.current?.showModal()}
-        className="flex size-11 items-center justify-center rounded-button bg-teal-700 text-white"
+        className="flex size-11 items-center justify-center text-wp-link"
       >
-        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" aria-hidden="true">
-          <path d="M4 7h16M4 12h16M4 17h16" />
+        <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.5" aria-hidden="true">
+          <path d="M3 6.5h18M3 12h18M3 17.5h18" />
         </svg>
       </button>
 

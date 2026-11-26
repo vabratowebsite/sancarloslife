@@ -3,6 +3,8 @@ import { MortgageCalculator } from "@/components/realestate/MortgageCalculator";
 import { getSettings, telHref } from "@/lib/queries/settings";
 import { metadataFromPage } from "@/lib/pageMeta";
 import { editablePage, EditMarker, T } from "@/lib/pageEdits";
+import { DiviPage } from "@/components/divi/DiviPage";
+import { diviLayout } from "@/lib/divi/layouts";
 
 const SLUG = "how-much-house-can-i-afford-mortgage-calculator";
 const PATH = `/${SLUG}/`;
@@ -14,6 +16,9 @@ export const generateMetadata = () =>
   });
 
 export default async function MortgageCalculatorPage() {
+  // The live site's layout (src/content/divi); the code below is the earlier version (see the reminder list).
+  const layout = diviLayout("how-much-house-can-i-afford-mortgage-calculator");
+  if (layout) return <DiviPage layout={layout} />;
   await editablePage(SLUG, PATH);
   const settings = await getSettings();
   return (

@@ -12,6 +12,8 @@ import {
 import { IMAGES } from "@/content/images";
 import { metadataFromPage } from "@/lib/pageMeta";
 import { editablePage, EditMarker, T } from "@/lib/pageEdits";
+import { DiviPage } from "@/components/divi/DiviPage";
+import { diviLayout } from "@/lib/divi/layouts";
 
 const SLUG = "one-of-the-best-realtor-teams-in-san-carlos-ca";
 const TITLE = "Viv and Mark, one of the Best Realtor Teams in San Carlos CA";
@@ -26,6 +28,9 @@ export const generateMetadata = () =>
   });
 
 export default async function VivAndMarkPage() {
+  // The live site's layout (src/content/divi); the code below is the earlier version (see the reminder list).
+  const layout = diviLayout("one-of-the-best-realtor-teams-in-san-carlos-ca");
+  if (layout) return <DiviPage layout={layout} />;
   await editablePage(SLUG, `/${SLUG}/`);
   return (
     <>

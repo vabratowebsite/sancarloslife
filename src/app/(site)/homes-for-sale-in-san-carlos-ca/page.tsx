@@ -6,6 +6,8 @@ import { NeighborhoodGrid } from "@/components/realestate/NeighborhoodGrid";
 import { metadataFromPage } from "@/lib/pageMeta";
 import { editablePage, EditMarker, T } from "@/lib/pageEdits";
 import { listNeighborhoods } from "@/lib/queries/pages";
+import { DiviPage } from "@/components/divi/DiviPage";
+import { diviLayout } from "@/lib/divi/layouts";
 
 const SLUG = "homes-for-sale-in-san-carlos-ca";
 const PATH = `/${SLUG}/`;
@@ -18,6 +20,9 @@ export const generateMetadata = () =>
 
 /** The IDX search entry page (it keeps the old URL, per docs/PLAN.md). */
 export default async function HomesForSalePage() {
+  // The live site's layout (src/content/divi); the code below is the earlier version (see the reminder list).
+  const layout = diviLayout("homes-for-sale-in-san-carlos-ca");
+  if (layout) return <DiviPage layout={layout} />;
   await editablePage(SLUG, PATH);
   const hoods = await listNeighborhoods();
   return (

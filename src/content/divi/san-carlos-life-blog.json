@@ -1,0 +1,210 @@
+{
+ "slug": "san-carlos-life-blog",
+ "title": "San Carlos Life Blog – The #1 Source for the Best News in San Carlos, CA",
+ "wpId": 160,
+ "modified": "2026-07-08T13:44:00",
+ "sections": [
+  {
+   "rows": [
+    {
+     "cols": [
+      {
+       "w": "4/4",
+       "items": [
+        {
+         "t": "text",
+         "html": "<h3 style=\"text-align: center;\"><span class=\"blue\">Browse</span> All San Carlos Blogs</h3>",
+         "look": {
+          "h2": {
+           "f": "label",
+           "tt": "uppercase",
+           "s": 36
+          },
+          "h3": {
+           "s": 39
+          }
+         }
+        }
+       ],
+       "pct": 100.0
+      }
+     ],
+     "look": {
+      "pad": {
+       "t": 77,
+       "b": 7
+      }
+     },
+     "rw": 80.01,
+     "mw": 1280,
+     "pad": [
+      77,
+      0,
+      7,
+      0
+     ]
+    }
+   ],
+   "look": {
+    "pad": {
+     "t": 3,
+     "b": 3
+    }
+   },
+   "pad": [
+    3,
+    3
+   ]
+  },
+  {
+   "rows": [
+    {
+     "cols": [
+      {
+       "w": "4/4",
+       "items": [
+        {
+         "t": "postgrid",
+         "filters": [
+          "Headliner",
+          "Holiday Blogs",
+          "Real Estate Blogs",
+          "Attractions Blogs",
+          "Restaurant Blogs",
+          "Shops and Services Blogs"
+         ]
+        }
+       ],
+       "pct": 100.0
+      }
+     ],
+     "rw": 80.01,
+     "mw": 1280,
+     "pad": [
+      27,
+      0,
+      27,
+      0
+     ]
+    }
+   ],
+   "look": {
+    "pad": {
+     "t": 3
+    }
+   },
+   "pad": [
+    3,
+    55
+   ]
+  },
+  {
+   "rows": [
+    {
+     "cols": [
+      {
+       "w": "4/4",
+       "items": [
+        {
+         "t": "image",
+         "src": "https://sancarloslife.com/wp-content/uploads/2022/10/Arts_logo.png",
+         "alt": "",
+         "href": "",
+         "look": {
+          "m": {
+           "ta": "center",
+           "wpx": 200
+          }
+         }
+        },
+        {
+         "t": "text",
+         "html": "<h3 style=\"text-align: center;\"><span style=\"color: #12aa9b;\">NEWS FROM THE </span>CITY GOVERNMENT</h3>",
+         "look": {
+          "h3": {
+           "s": 39
+          }
+         }
+        },
+        {
+         "t": "image",
+         "src": "https://sancarloslife.com/wp-content/uploads/2023/01/san-carlos-city-news-releases.jpg",
+         "alt": "",
+         "href": "https://www.cityofsancarlos.org/government/departments/city-manager-s-office-communications/community-news/news-releases",
+         "look": {
+          "m": {
+           "ta": "center"
+          }
+         }
+        },
+        {
+         "t": "text",
+         "html": "<p><span>Announcements from the Police Department, Office of the Mayor, The Sheriff, and other City-wide Events</span></p>",
+         "look": {
+          "m": {
+           "ta": "center"
+          }
+         }
+        },
+        {
+         "t": "image",
+         "src": "https://sancarloslife.com/wp-content/uploads/2023/01/san-carlos-city-spotlight-newsletter2.jpg",
+         "alt": "",
+         "href": "https://www.cityofsancarlos.org/government/departments/city-manager-s-office-communications/community-news/community-newsletters#1895_3328_3320",
+         "look": {
+          "m": {
+           "ta": "center"
+          }
+         }
+        },
+        {
+         "t": "text",
+         "html": "<p><span>The Spotlight newsletter is focused on a single topic, providing in-depth information about important community issues such as public safety, transportation, and housing.</span></p>",
+         "look": {
+          "m": {
+           "ta": "center"
+          }
+         }
+        },
+        {
+         "t": "image",
+         "src": "https://sancarloslife.com/wp-content/uploads/2023/01/san-carlos-city-spotlight-newsletter3.jpg",
+         "alt": "",
+         "href": "https://www.cityofsancarlos.org/government/departments/city-manager-s-office-communications/community-news/community-newsletters#1895_3328_3321",
+         "look": {
+          "m": {
+           "ta": "center"
+          }
+         }
+        },
+        {
+         "t": "text",
+         "html": "<p><span>The Good Living Newsletter covers a wider range of city happenings, keeping you informed on the latest news, events, and programs taking place in San Carlos.</span></p>",
+         "look": {
+          "m": {
+           "ta": "center"
+          }
+         }
+        }
+       ],
+       "pct": 100.0
+      }
+     ],
+     "rw": 80.01,
+     "mw": 1280,
+     "pad": [
+      27,
+      0,
+      27,
+      0
+     ]
+    }
+   ],
+   "pad": [
+    55,
+    55
+   ]
+  }
+ ],
+ "bare": true
+}

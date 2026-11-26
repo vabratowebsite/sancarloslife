@@ -1,0 +1,316 @@
+{
+ "slug": "gallery",
+ "title": "Gallery",
+ "wpId": 8369,
+ "modified": "2026-07-08T13:45:02",
+ "sections": [
+  {
+   "rows": [
+    {
+     "cols": [
+      {
+       "w": "1/2",
+       "items": [
+        {
+         "t": "text",
+         "html": "<h1>San Carlos<br/>Photo Gallery</h1>",
+         "look": {
+          "b": {
+           "f": "raleway-real",
+           "w": "400"
+          },
+          "h1": {
+           "f": "raleway-real",
+           "s": 68,
+           "ps": 44
+          }
+         }
+        },
+        {
+         "t": "text",
+         "html": "<p>A collaborative gallery by the people of San Carlos. Really good photos will win a gift!</p>",
+         "look": {
+          "b": {
+           "f": "raleway-real",
+           "w": "400",
+           "s": 21
+          },
+          "h1": {
+           "f": "raleway-real",
+           "s": 68
+          }
+         }
+        },
+        {
+         "t": "image",
+         "src": "https://sancarloslife.com/wp-content/uploads/2024/10/Rainbow-San-Carlos-CA-Ver-2-1.jpg",
+         "alt": "Rainbow San Carlos CA",
+         "href": "",
+         "hide": [
+          "desktop"
+         ]
+        },
+        {
+         "t": "button",
+         "text": "Send A Photo",
+         "href": "#send"
+        },
+        {
+         "t": "button",
+         "text": "Browse Gallery",
+         "href": "#gallery"
+        }
+       ],
+       "pct": 48.49
+      },
+      {
+       "w": "1/2",
+       "items": [],
+       "pct": 48.49
+      }
+     ],
+     "rw": 80.01,
+     "mw": 1280,
+     "pad": [
+      27,
+      0,
+      27,
+      0
+     ]
+    }
+   ],
+   "look": {
+    "pad": {
+     "t": 4
+    }
+   },
+   "pad": [
+    4,
+    55
+   ],
+   "bgfit": [
+    "55% auto",
+    "100% 0%"
+   ],
+   "bg": "https://sancarloslife.com/wp-content/uploads/2024/08/San-Carlos-Life-Laurel-Street-Bees-by-Vabrato-Real-Estate.jpg",
+   "veil": "none"
+  },
+  {
+   "rows": [
+    {
+     "cols": [
+      {
+       "w": "4/4",
+       "items": [
+        {
+         "t": "text",
+         "html": "<h3><span class=\"blue\">FEATURED</span> PHOTO</h3>",
+         "look": {
+          "m": {
+           "pad": {
+            "b": 0
+           },
+           "ta": "center"
+          },
+          "h3": {
+           "s": 39,
+           "ta": "center"
+          }
+         }
+        },
+        {
+         "t": "divider"
+        }
+       ],
+       "pct": 100.0
+      }
+     ],
+     "rw": 80.01,
+     "mw": 1280,
+     "pad": [
+      27,
+      0,
+      27,
+      0
+     ]
+    },
+    {
+     "cols": [
+      {
+       "w": "4/4",
+       "items": [
+        {
+         "t": "image",
+         "src": "https://sancarloslife.com/wp-content/uploads/2025/05/Children-at-Laurel-Street-by-Linda-Townsend.jpeg",
+         "alt": "Children at Laurel Street by Linda Townsend",
+         "href": ""
+        },
+        {
+         "t": "text",
+         "html": "<p style=\"text-align: center;\">Winning photo, \"Little Hugs on Laurel Street\", by Linda Townsend<span>, </span>resident of San Carlos.</p>",
+         "look": {
+          "b": {
+           "s": 12
+          }
+         }
+        }
+       ],
+       "pct": 100.0
+      }
+     ],
+     "rw": 80.01,
+     "mw": 1280,
+     "pad": [
+      27,
+      0,
+      27,
+      0
+     ]
+    },
+    {
+     "cols": [
+      {
+       "w": "4/4",
+       "items": [
+        {
+         "t": "text",
+         "html": "<h3><span class=\"blue\">SEND IN</span> YOUR PHOTOS</h3>",
+         "look": {
+          "m": {
+           "pad": {
+            "b": 0
+           },
+           "ta": "center"
+          },
+          "h3": {
+           "s": 39,
+           "ta": "center"
+          }
+         }
+        },
+        {
+         "t": "divider"
+        }
+       ],
+       "pct": 100.0
+      }
+     ],
+     "rw": 80.01,
+     "mw": 1280,
+     "pad": [
+      27,
+      0,
+      27,
+      0
+     ]
+    },
+    {
+     "cols": [
+      {
+       "w": "1/2",
+       "items": [
+        {
+         "t": "text",
+         "html": "<p>The San Carlos Photo Gallery is a collection of photos from everyone in San Carlos – meant to tell the story of our city through pictures. Please feel free to <strong>send in your photo using the form below</strong>.</p>\n<p>Should your photos be chosen, they will be <strong>posted on the San Carlos Life website and social media </strong>with credit to yourself. The basic rules are<strong> <u>(</u>1<u>)</u> the photo was taken in San Carlos, </strong>and<strong> (2) the photo was taken by yourself.</strong></p>\n<p>At the end of the year, on December, the team of San Carlos Life will choose <strong>the best photo from all that was sent, and the photographer will win a gift certificate </strong>courtesy of Vabrato Real Estate<strong>.</strong></p>",
+         "look": {
+          "b": {
+           "s": 16
+          }
+         }
+        }
+       ],
+       "look": {
+        "pad": {
+         "t": 14,
+         "r": 14,
+         "b": 14,
+         "l": 14
+        }
+       },
+       "pad": [
+        14,
+        14,
+        14,
+        14
+       ],
+       "pct": 48.49
+      },
+      {
+       "w": "1/2",
+       "items": [
+        {
+         "t": "photoform"
+        }
+       ],
+       "look": {
+        "pad": {
+         "t": 14,
+         "r": 14,
+         "b": 14,
+         "l": 14
+        }
+       },
+       "pad": [
+        14,
+        14,
+        14,
+        14
+       ],
+       "pct": 48.49
+      }
+     ],
+     "rw": 80.01,
+     "mw": 1280,
+     "pad": [
+      27,
+      0,
+      27,
+      0
+     ]
+    },
+    {
+     "cols": [
+      {
+       "w": "4/4",
+       "items": [
+        {
+         "t": "text",
+         "html": "<h3 style=\"text-align: center;\"><span class=\"blue\">BROWSE </span>THE GALLERY </h3>\n<p> </p>",
+         "look": {
+          "h3": {
+           "s": 39
+          }
+         }
+        }
+       ],
+       "pct": 100.0
+      }
+     ],
+     "look": {
+      "pad": {
+       "t": 114
+      }
+     },
+     "rw": 80.01,
+     "mw": 1280,
+     "pad": [
+      114,
+      0,
+      27,
+      0
+     ]
+    }
+   ],
+   "look": {
+    "pad": {
+     "t": 77
+    }
+   },
+   "pad": [
+    77,
+    55
+   ]
+  }
+ ],
+ "bare": true
+}

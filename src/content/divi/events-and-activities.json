@@ -21,15 +21,15 @@
            "s": 36
           },
           "b": {
-           "f": "sans",
+           "f": "raleway-real",
            "w": "400",
            "c": "white",
            "s": 77,
            "ps": 80
           },
           "h1": {
-           "f": "sans",
-           "c": "ink-900",
+           "f": "raleway-real",
+           "c": "wp-black",
            "s": 77,
            "ps": 35
           }
@@ -42,7 +42,13 @@
    ],
    "hide": [
     "desktop"
-   ]
+   ],
+   "look": {
+    "pad": {
+     "t": 28,
+     "b": 14
+    }
+   }
   },
   {
    "full": true,
@@ -55,18 +61,22 @@
         {
          "t": "embed",
          "src": "https://player.vimeo.com/video/925493869?muted=1&autoplay=1&loop=1&autopause=1&controls=0&dnt=1",
-         "title": "reduced-size-events-and-activities-cover-video (1)"
+         "title": "reduced-size-events-and-activities-cover-video (1)",
+         "bg": "https://sancarloslife.com/wp-content/uploads/2022/11/san-carlos-ca-background-bay-area-view.jpg"
         },
         {
          "t": "hero",
          "title": "Events and Activities",
          "subtitle": "",
-         "html": "",
          "buttons": [
           {
            "text": "Scroll Down",
            "href": "#start"
           }
+         ],
+         "html": "",
+         "hide": [
+          "phone"
          ],
          "poster": "https://sancarloslife.com/wp-content/uploads/san-carlos-ca-background-bay-area-view.jpg"
         }
@@ -74,6 +84,10 @@
       }
      ]
     }
+   ],
+   "pad": [
+    0,
+    0
    ]
   },
   {
@@ -99,10 +113,15 @@
          "t": "text",
          "html": "<h2>A quaint little town with lots of events and activities</h2>",
          "look": {
+          "m": {
+           "pad": {
+            "b": 1
+           }
+          },
           "b": {
            "f": "heading",
            "w": "400",
-           "c": "ink-500",
+           "c": "wp-gray",
            "s": 35
           },
           "h2": {
@@ -116,7 +135,7 @@
          "html": "<p>It’s not an exaggeration to say that San Carlos really “has it all”. For a small town with six neighborhoods, San Carlos has developed over the years to have its own commercial and downtown district, with most shops and restaurants owned by local residents.</p>\n<p>If you walk along Laurel Street, you might stumble upon a cute little park named “Frank D. Harrington”. This park is dedicated to a guy who everyone knew as “Frank” – a much-loved citizen and volunteer of San Carlos who greeted everyone in town by name. This kind of closeness among local residents is what we hope we’ll never lose. At the end of the day, the life, laughter, and love we share with others, is what makes life good in this place we call the “City of Good Living”.</p>\n<p>Indeed, for a small town of about forty thousand people, San Carlos has maintained its own local annual parade and traditional events over the years; from weekend markets, festival, and fairs of all types, to outdoor family camp-outs, concerts, and movie nights under the stars. Not to mention the weekly activities the City Council and its Volunteers organize for both seniors and young people. Never a dull moment here in San Carlos!</p>\n<p> </p>",
          "look": {
           "b": {
-           "c": "ink-500",
+           "c": "wp-link",
            "s": 16
           },
           "h4": {
@@ -125,7 +144,8 @@
           }
          }
         }
-       ]
+       ],
+       "pct": 47.266
       },
       {
        "w": "1/2",
@@ -136,12 +156,25 @@
          "alt": "brown and black wooden house",
          "href": ""
         }
-       ]
+       ],
+       "pct": 47.266
       }
+     ],
+     "rw": 93.7,
+     "mw": 1280,
+     "pad": [
+      27,
+      0,
+      27,
+      0
      ]
     }
    ],
-   "id": "start"
+   "id": "start",
+   "pad": [
+    55,
+    55
+   ]
   },
   {
    "rows": [
@@ -282,10 +315,28 @@
          "text": "Go to the Calendar",
          "href": "https://sancarloslife.com/events/category/main-events/"
         }
-       ]
+       ],
+       "pct": 100.0
       }
+     ],
+     "rw": 93.7,
+     "mw": 1280,
+     "pad": [
+      27,
+      0,
+      27,
+      0
      ]
     }
+   ],
+   "look": {
+    "pad": {
+     "b": 4
+    }
+   },
+   "pad": [
+    55,
+    4
    ]
   },
   {
@@ -331,7 +382,12 @@
         },
         {
          "t": "text",
-         "html": "<h3 style=\"text-align: center;\"><span class=\"blue\">FARMERS’ </span>MARKET</h3>"
+         "html": "<h3 style=\"text-align: center;\"><span class=\"blue\">FARMERS’ </span>MARKET</h3>",
+         "look": {
+          "m": {
+           "mt": -1
+          }
+         }
         },
         {
          "t": "text",
@@ -343,7 +399,7 @@
           "b": {
            "f": "label",
            "w": "400",
-           "c": "teal-700",
+           "c": "wp-link",
            "s": 28
           }
          }
@@ -352,7 +408,8 @@
          "t": "text",
          "html": "<p>The San Carlos Farmers Market is the city’s weekend market where everyone can buy produce directly from farmers, and others like fresh flowers, organic fruits &amp; vegetables, specialty food such as bread, juices, preserved meat, jams and oils, cookies and buns, roast chicken, and more.</p>\n<p>Farmers’ Market is held Sundays, 9:00 AM to 1:00 PM, in Downtown San Carlos, on Laurel Street between San Carlos Avenue and Cherry Street.</p>"
         }
-       ]
+       ],
+       "pct": 46.016
       },
       {
        "w": "1/2",
@@ -389,7 +446,12 @@
         },
         {
          "t": "text",
-         "html": "<h3 style=\"text-align: center;\"><span class=\"blue\">AAPI </span> Event</h3>"
+         "html": "<h3 style=\"text-align: center;\"><span class=\"blue\">AAPI </span> Event</h3>",
+         "look": {
+          "m": {
+           "mt": -1
+          }
+         }
         },
         {
          "t": "text",
@@ -401,7 +463,7 @@
           "b": {
            "f": "label",
            "w": "400",
-           "c": "teal-700",
+           "c": "wp-link",
            "s": 28
           }
          }
@@ -410,12 +472,36 @@
          "t": "text",
          "html": "<p>AAPI stands for Asian Americans and Pacific Islanders. For the whole month of May, San Carlos and the rest of the country would celebrate Asian &amp; Pacific American Heritage Month – a month-long celebration where the contributions of Asians and Pacific Islanders to the US are commemorated.</p>\n<p>In San Carlos, the Community Foundation celebrates this month by holding a one-day festival at Devil’s Brewery, with cultural performances, great food, and crafts.</p>\n<p> </p>"
         }
-       ]
+       ],
+       "pct": 46.016
       }
+     ],
+     "look": {
+      "pad": {
+       "t": 77,
+       "b": 3
+      }
+     },
+     "rw": 93.7,
+     "mw": 1280,
+     "pad": [
+      77,
+      0,
+      3,
+      0
      ]
     }
    ],
-   "id": "hometowndays"
+   "id": "hometowndays",
+   "look": {
+    "pad": {
+     "t": 4
+    }
+   },
+   "pad": [
+    4,
+    0
+   ]
   },
   {
    "rows": [
@@ -426,7 +512,12 @@
        "items": [
         {
          "t": "text",
-         "html": "<h3 style=\"text-align: center;\"><span class=\"blue\">HOMETOWN </span> DAYS</h3>"
+         "html": "<h3 style=\"text-align: center;\"><span class=\"blue\">HOMETOWN </span> DAYS</h3>",
+         "look": {
+          "m": {
+           "mt": -1
+          }
+         }
         },
         {
          "t": "text",
@@ -438,17 +529,41 @@
           "b": {
            "f": "label",
            "w": "400",
-           "c": "teal-700",
+           "c": "wp-link",
            "s": 28
           }
          }
         }
-       ]
+       ],
+       "pct": 100.0
       }
+     ],
+     "look": {
+      "pad": {
+       "t": 71,
+       "b": 3
+      }
+     },
+     "rw": 80.01,
+     "mw": 1280,
+     "pad": [
+      71,
+      0,
+      3,
+      0
      ]
     }
    ],
-   "id": "hometowndays"
+   "id": "hometowndays",
+   "look": {
+    "pad": {
+     "t": 4
+    }
+   },
+   "pad": [
+    4,
+    0
+   ]
   },
   {
    "rows": [
@@ -466,7 +581,8 @@
          "text": "See Website",
          "href": "https://www.sancarloshometowndays.com/"
         }
-       ]
+       ],
+       "pct": 29.688
       },
       {
        "w": "2/3",
@@ -480,10 +596,28 @@
           "1aWdvgfskkQ"
          ]
         }
-       ]
+       ],
+       "pct": 64.844
       }
+     ],
+     "rw": 93.7,
+     "mw": 1280,
+     "pad": [
+      27,
+      0,
+      27,
+      0
      ]
     }
+   ],
+   "look": {
+    "pad": {
+     "t": 4
+    }
+   },
+   "pad": [
+    4,
+    55
    ]
   },
   {
@@ -495,7 +629,12 @@
        "items": [
         {
          "t": "text",
-         "html": "<h3 style=\"text-align: center;\"><span class=\"blue\">Summer </span> Weekends</h3>"
+         "html": "<h3 style=\"text-align: center;\"><span class=\"blue\">Summer </span> Weekends</h3>",
+         "look": {
+          "m": {
+           "mt": -1
+          }
+         }
         },
         {
          "t": "text",
@@ -507,13 +646,22 @@
           "b": {
            "f": "label",
            "w": "400",
-           "c": "teal-700",
+           "c": "wp-link",
            "s": 28
           }
          }
         }
-       ]
+       ],
+       "pct": 100.0
       }
+     ],
+     "rw": 80.01,
+     "mw": 1280,
+     "pad": [
+      27,
+      0,
+      27,
+      0
      ]
     },
     {
@@ -537,7 +685,7 @@
           "b": {
            "f": "label",
            "w": "400",
-           "c": "teal-700",
+           "c": "wp-link",
            "s": 35
           }
          }
@@ -546,7 +694,8 @@
          "t": "text",
          "html": "<p>Every other Saturday evening from the months June to July, a large movie screen is put up at the Flanagan Field in Burton Park and FREE outdoor family movies are shown just after sunset at 8:30 PM.</p>\n<p>Enjoy the magic of Disney, Marvel, and other inspirational films under the stars with your family. Viewers are advised to bring their own snacks, lawn chairs, and blankets.</p>"
         }
-       ]
+       ],
+       "pct": 29.688
       },
       {
        "w": "1/3",
@@ -595,7 +744,7 @@
           "b": {
            "f": "label",
            "w": "400",
-           "c": "teal-700",
+           "c": "wp-link",
            "s": 35
           }
          }
@@ -604,7 +753,8 @@
          "t": "text",
          "html": "<p>Family Campout happens every summer, 2nd week of August 12th-13th. Friends and families participate by pitching a tent and camping under the stars in Burton Park – a great way to gather and enjoy a variety of activities like crafts, field games, s’more roasting, and a movie at dusk with BBQ dinner and continental breakfast. Camping begins Friday at 4:00 p.m. and ends Saturday at 10:00 a.m.</p>"
         }
-       ]
+       ],
+       "pct": 29.688
       },
       {
        "w": "1/3",
@@ -625,7 +775,7 @@
           "b": {
            "f": "label",
            "w": "400",
-           "c": "teal-700",
+           "c": "wp-link",
            "s": 35
           }
          }
@@ -634,10 +784,23 @@
          "t": "text",
          "html": "<p>The Music in the Park brings the community together to enjoy the summer with great music and the outdoors. Free concerts are held every Friday throughout June to August at the Burton Park Amphitheater from 6:00 PM – 8:00 PM. Local favorites from around San Carlos and beyond will play all kinds of music, having a different theme every night – like mainstream pop, country, rock classics, southern twang, and more.</p>"
         }
-       ]
+       ],
+       "pct": 29.688
       }
+     ],
+     "rw": 93.7,
+     "mw": 1280,
+     "pad": [
+      27,
+      0,
+      27,
+      0
      ]
     }
+   ],
+   "pad": [
+    55,
+    55
    ]
   },
   {
@@ -649,7 +812,12 @@
        "items": [
         {
          "t": "text",
-         "html": "<h3 style=\"text-align: center;\"><span class=\"blue\">ART AND</span> WINE FAIRE</h3>"
+         "html": "<h3 style=\"text-align: center;\"><span class=\"blue\">ART AND</span> WINE FAIRE</h3>",
+         "look": {
+          "m": {
+           "mt": -1
+          }
+         }
         },
         {
          "t": "text",
@@ -661,17 +829,35 @@
           "b": {
            "f": "label",
            "w": "400",
-           "c": "teal-700",
+           "c": "wp-link",
            "s": 28
           }
          }
         }
-       ]
+       ],
+       "pct": 100.0
       }
+     ],
+     "look": {
+      "pad": {
+       "b": 3
+      }
+     },
+     "rw": 80.01,
+     "mw": 1280,
+     "pad": [
+      27,
+      0,
+      3,
+      0
      ]
     }
    ],
-   "id": "artandwinefaire"
+   "id": "artandwinefaire",
+   "pad": [
+    55,
+    0
+   ]
   },
   {
    "rows": [
@@ -689,14 +875,45 @@
          "text": "See Website",
          "href": "http://sancarlosartandwinefaire.com/"
         }
-       ]
+       ],
+       "look": {
+        "pad": {
+         "r": 14,
+         "l": 14
+        }
+       },
+       "pad": [
+        0,
+        14,
+        0,
+        14
+       ],
+       "pct": 29.688
       },
       {
        "w": "2/3",
-       "items": []
+       "items": [],
+       "pct": 64.844
       }
+     ],
+     "rw": 93.7,
+     "mw": 1280,
+     "pad": [
+      27,
+      0,
+      27,
+      0
      ]
     }
+   ],
+   "look": {
+    "pad": {
+     "t": 4
+    }
+   },
+   "pad": [
+    4,
+    55
    ]
   },
   {
@@ -708,7 +925,12 @@
        "items": [
         {
          "t": "text",
-         "html": "<h3 style=\"text-align: center;\"><span class=\"blue\">GOBLIN </span>WALK</h3>"
+         "html": "<h3 style=\"text-align: center;\"><span class=\"blue\">GOBLIN </span>WALK</h3>",
+         "look": {
+          "m": {
+           "mt": -1
+          }
+         }
         },
         {
          "t": "text",
@@ -720,17 +942,35 @@
           "b": {
            "f": "label",
            "w": "400",
-           "c": "teal-700",
+           "c": "wp-link",
            "s": 28
           }
          }
         }
-       ]
+       ],
+       "pct": 100.0
       }
+     ],
+     "look": {
+      "pad": {
+       "b": 3
+      }
+     },
+     "rw": 80.01,
+     "mw": 1280,
+     "pad": [
+      27,
+      0,
+      3,
+      0
      ]
     }
    ],
-   "id": "goblinwalk"
+   "id": "goblinwalk",
+   "pad": [
+    55,
+    0
+   ]
   },
   {
    "rows": [
@@ -741,7 +981,12 @@
        "items": [
         {
          "t": "text",
-         "html": "<h3 style=\"text-align: center;\"><span class=\"blue\">NIGHT OF </span> HOLIDAY LIGHTS</h3>"
+         "html": "<h3 style=\"text-align: center;\"><span class=\"blue\">NIGHT OF </span> HOLIDAY LIGHTS</h3>",
+         "look": {
+          "m": {
+           "mt": -1
+          }
+         }
         },
         {
          "t": "text",
@@ -753,17 +998,35 @@
           "b": {
            "f": "label",
            "w": "400",
-           "c": "teal-700",
+           "c": "wp-link",
            "s": 28
           }
          }
         }
-       ]
+       ],
+       "pct": 100.0
       }
+     ],
+     "look": {
+      "pad": {
+       "b": 3
+      }
+     },
+     "rw": 80.01,
+     "mw": 1280,
+     "pad": [
+      27,
+      0,
+      3,
+      0
      ]
     }
    ],
-   "id": "nightofholidaylights"
+   "id": "nightofholidaylights",
+   "pad": [
+    55,
+    0
+   ]
   },
   {
    "rows": [
@@ -781,14 +1044,33 @@
          "text": "See Website",
          "href": "https://www.cityofsancarlos.org/residents/community-events/night-of-holiday-lights"
         }
-       ]
+       ],
+       "pct": 29.688
       },
       {
        "w": "2/3",
-       "items": []
+       "items": [],
+       "pct": 64.844
       }
+     ],
+     "rw": 93.7,
+     "mw": 1280,
+     "pad": [
+      27,
+      0,
+      27,
+      0
      ]
     }
+   ],
+   "look": {
+    "pad": {
+     "t": 4
+    }
+   },
+   "pad": [
+    4,
+    55
    ]
   },
   {
@@ -799,13 +1081,56 @@
        "w": "4/4",
        "items": [
         {
-         "t": "text",
-         "html": "<section class=\"scl-faq\">\n<p class=\"scl-label\">EVENTS &amp; <span class=\"navy\">ACTIVITIES</span></p>\n<details>\n<summary>What kinds of events happen in San Carlos?</summary>\n<p>Concerts, outdoor movies, parades, the farmers market, holiday events, art and music nights, fundraisers, school events, and a steady stream of community pop-ups. Most center on downtown, Laurel Street, or Burton Park.</p>\n</details>\n<details>\n<summary>Does San Carlos have annual community events?</summary>\n<p>Yes. Hometown Days is the big one, during the month of May. The Art and Wine Fair happens in October. There are also annual summer concert series, and seasonal markets, holiday events. Dates shift year to year, so check the current calendar before planning around them.</p>\n</details>\n<details>\n<summary>Where do most events take place?</summary>\n<p>Downtown along Laurel Street and at Burton Park, primarily. Some events happen at schools, churches, restaurants, or community centers. Bigger events usually shut down a stretch of Laurel for the day.</p>\n</details>\n<details>\n<summary>Is the San Carlos Farmers Market still active?</summary>\n<p>Yes, when in season. It typically runs downtown on Laurel Street on a weekday afternoon, with the schedule shifting by season. Check the current calendar before going so you don’t show up to a closed street.</p>\n</details>\n<details>\n<summary>Are events family-friendly?</summary>\n<p>Most are. Outdoor movies, the farmers market, parades, summer concerts, and the bigger community events are designed for families. Some evening events are more adult-leaning — the event listing will usually note that.</p>\n</details>\n<details>\n<summary>Can local organizations submit events?</summary>\n<p>Yes. Schools, nonprofits, businesses, and community groups can submit events for review. Just send us the details — date, time, location, who it’s for, and a link to learn more.</p>\n</details>\n<details>\n<summary>Why do events matter to San Carlos living?</summary>\n<p>They’re a big part of why the city feels like a community and not just a zip code. Seeing the same neighbors at the farmers market every week, at the holiday parade, at the summer concerts — that’s how people actually meet each other here.</p>\n</details>\n</section>"
+         "t": "faq",
+         "label": "EVENTS & <span class=\"navy\">ACTIVITIES</span>",
+         "items": [
+          {
+           "q": "What kinds of events happen in San Carlos?",
+           "html": "<p>Concerts, outdoor movies, parades, the farmers market, holiday events, art and music nights, fundraisers, school events, and a steady stream of community pop-ups. Most center on downtown, Laurel Street, or Burton Park.</p>"
+          },
+          {
+           "q": "Does San Carlos have annual community events?",
+           "html": "<p>Yes. Hometown Days is the big one, during the month of May. The Art and Wine Fair happens in October. There are also annual summer concert series, and seasonal markets, holiday events. Dates shift year to year, so check the current calendar before planning around them.</p>"
+          },
+          {
+           "q": "Where do most events take place?",
+           "html": "<p>Downtown along Laurel Street and at Burton Park, primarily. Some events happen at schools, churches, restaurants, or community centers. Bigger events usually shut down a stretch of Laurel for the day.</p>"
+          },
+          {
+           "q": "Is the San Carlos Farmers Market still active?",
+           "html": "<p>Yes, when in season. It typically runs downtown on Laurel Street on a weekday afternoon, with the schedule shifting by season. Check the current calendar before going so you don’t show up to a closed street.</p>"
+          },
+          {
+           "q": "Are events family-friendly?",
+           "html": "<p>Most are. Outdoor movies, the farmers market, parades, summer concerts, and the bigger community events are designed for families. Some evening events are more adult-leaning — the event listing will usually note that.</p>"
+          },
+          {
+           "q": "Can local organizations submit events?",
+           "html": "<p>Yes. Schools, nonprofits, businesses, and community groups can submit events for review. Just send us the details — date, time, location, who it’s for, and a link to learn more.</p>"
+          },
+          {
+           "q": "Why do events matter to San Carlos living?",
+           "html": "<p>They’re a big part of why the city feels like a community and not just a zip code. Seeing the same neighbors at the farmers market every week, at the holiday parade, at the summer concerts — that’s how people actually meet each other here.</p>"
+          }
+         ]
         }
-       ]
+       ],
+       "pct": 100.0
       }
+     ],
+     "rw": 80.01,
+     "mw": 1280,
+     "pad": [
+      27,
+      0,
+      27,
+      0
      ]
     }
+   ],
+   "pad": [
+    55,
+    55
    ]
   },
   {
@@ -821,7 +1146,8 @@
          "alt": "",
          "href": ""
         }
-       ]
+       ],
+       "pct": 47.224
       },
       {
        "w": "1/2",
@@ -852,11 +1178,25 @@
          "text": "Contact US",
          "href": "https://sancarloslife.com/one-of-the-best-realtor-teams-in-san-carlos-ca/"
         }
-       ]
+       ],
+       "pct": 47.224
       }
+     ],
+     "rw": 91.0,
+     "mw": 1280,
+     "pad": [
+      27,
+      0,
+      27,
+      0
      ]
     }
+   ],
+   "pad": [
+    55,
+    55
    ]
   }
- ]
+ ],
+ "bare": true
 }

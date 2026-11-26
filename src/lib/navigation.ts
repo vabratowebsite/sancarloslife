@@ -22,7 +22,7 @@ export const mainNav: NavItem[] = [
     children: [
       { label: "Community Calendar", href: "/events/" },
       { label: "Annual Events", href: "/events-and-activities/" },
-      { label: "San Carlos Hometown Days", href: "/hometown-days/" },
+      { label: "San Carlos Hometown Days 2026", href: "/hometown-days/" },
       { label: "Centennial Celebrations 2025", href: "/san-carlos-centennial-2025-celebrating-100-years/" },
       { label: "Submit an Event", href: "/events/submit/" },
     ],
@@ -70,6 +70,7 @@ export const defaultContact = {
   email: "hello@sancarloslife.com",
   social: [
     { platform: "facebook", url: "https://www.facebook.com/sancarloslife" },
+    { platform: "tiktok", url: "https://www.tiktok.com/@vabratorealestate?lang=en" },
     { platform: "instagram", url: "https://www.instagram.com/sancarloslife/" },
     { platform: "youtube", url: "https://www.youtube.com/channel/UCK5b9EEXChGFvuo-0XdaLsg" },
   ],

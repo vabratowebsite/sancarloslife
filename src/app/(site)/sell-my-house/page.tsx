@@ -3,6 +3,8 @@ import { SellMyHouseForm } from "@/components/forms/SiteForms";
 import { getSettings, telHref } from "@/lib/queries/settings";
 import { metadataFromPage } from "@/lib/pageMeta";
 import { editablePage, EditMarker, T } from "@/lib/pageEdits";
+import { DiviPage } from "@/components/divi/DiviPage";
+import { diviLayout } from "@/lib/divi/layouts";
 
 const SLUG = "sell-my-house";
 
@@ -20,6 +22,9 @@ const STEPS = [
 
 /** Words and the steps are editable on the page; the form itself is not. */
 export default async function SellMyHousePage() {
+  // The live site's layout (src/content/divi); the code below is the earlier version (see the reminder list).
+  const layout = diviLayout("sell-my-house");
+  if (layout) return <DiviPage layout={layout} />;
   await editablePage(SLUG, `/${SLUG}/`);
   const settings = await getSettings();
   return (

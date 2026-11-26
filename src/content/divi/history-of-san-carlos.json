@@ -480,14 +480,25 @@
          "t": "image",
          "src": "https://sancarloslife.com/wp-content/uploads/2022/08/city-of-san-carlos-logo.png",
          "alt": "",
-         "href": ""
+         "href": "",
+         "look": {
+          "m": {
+           "ta": "center"
+          }
+         }
         },
         {
          "t": "text",
          "html": "<p>Many thanks to the <a href=\"https://sancarloshistorymuseum.org/\" rel=\"noopener\" target=\"_blank\">Museum of San Carlos History</a>, <a href=\"https://www.cityofsancarlos.org/residents/about-san-carlos/san-carlos-history/-fsiteid-1\" rel=\"noopener\" target=\"_blank\">City of San Carlos Website (History Section)</a>, <a href=\"http://www.harker.com/History/PDF/Booklets/AShortWalkThroughSanCarlosHistory-stdres.pdf\" rel=\"noopener\" target=\"_blank\">“A Short Walk Through San Carlos History” by the San Carlos Villagers</a>, and <a href=\"https://www.walkbackintime.com\" rel=\"noopener\" target=\"_blank\">“A Walk Back In Time” Website</a>, for most of the content used in this section. For all resources, please go to the <a href=\"https://sancarloslife.com/references/\" rel=\"noopener\" target=\"_blank\">Reference Section</a> of this website.</p>",
          "look": {
           "m": {
-           "bg": "sand-100"
+           "bg": "wp-sand",
+           "pad": {
+            "t": 10,
+            "r": 10,
+            "b": 10,
+            "l": 10
+           }
           }
          }
         },
@@ -496,9 +507,31 @@
          "text": "Add To History",
          "href": "#contributetohistory"
         }
+       ],
+       "look": {
+        "pad": {
+         "t": 20,
+         "r": 20,
+         "b": 20,
+         "l": 20
+        }
+       },
+       "pad": [
+        20,
+        20,
+        20,
+        20
        ]
       }
-     ]
+     ],
+     "look": {
+      "pad": {
+       "t": 35,
+       "r": 35,
+       "b": 35,
+       "l": 35
+      }
+     }
     },
     {
      "cols": [
@@ -523,7 +556,12 @@
          "t": "image",
          "src": "https://sancarloslife.com/wp-content/uploads/2022/08/city-of-san-carlos-logo.png",
          "alt": "",
-         "href": ""
+         "href": "",
+         "look": {
+          "m": {
+           "ta": "center"
+          }
+         }
         },
         {
          "t": "text",
@@ -537,6 +575,23 @@
      ]
     }
    ],
+   "hide": [
+    "desktop",
+    "phone"
+   ],
+   "look": {
+    "pad": {
+     "t": 0,
+     "r": 0,
+     "b": 0,
+     "l": 0
+    },
+    "r": 7
+   },
+   "pad": [
+    0,
+    0
+   ],
    "bg": "https://sancarloslife.com/wp-content/uploads/2022/08/1950s-san-carlos-history-of-san-carlos-ca.jpg",
    "veil": "sand"
   },
@@ -549,15 +604,59 @@
        "items": [
         {
          "t": "text",
-         "html": "<h4 style=\"text-align: center;\">Contribute to the History of San Carlos</h4>\n<p>Got a piece of San Carlos history we missed? If you know of an important milestone or moment that belongs on our timeline, we’d love to hear from you. Use the form below to send us your story, date, or historical gem—big or small. Let’s build this together and make sure no key chapter gets left out!</p>"
+         "html": "<h4 style=\"text-align: center;\">Contribute to the History of San Carlos</h4>\n<p>Got a piece of San Carlos history we missed? If you know of an important milestone or moment that belongs on our timeline, we’d love to hear from you. Use the form below to send us your story, date, or historical gem—big or small. Let’s build this together and make sure no key chapter gets left out!</p>",
+         "look": {
+          "h2": {
+           "f": "label",
+           "tt": "uppercase",
+           "s": 36
+          },
+          "m": {
+           "ta": "center"
+          },
+          "b": {
+           "f": "label",
+           "w": "400",
+           "s": 21
+          },
+          "h4": {
+           "s": 28
+          }
+         }
         }
        ]
       }
-     ]
+     ],
+     "look": {
+      "pad": {
+       "t": 35,
+       "r": 35,
+       "b": 35,
+       "l": 35
+      }
+     }
     }
    ],
-   "id": "contributetohistory"
+   "id": "contributetohistory",
+   "hide": [
+    "desktop",
+    "phone"
+   ],
+   "look": {
+    "pad": {
+     "t": 0,
+     "r": 0,
+     "b": 0,
+     "l": 0
+    },
+    "r": 7
+   },
+   "pad": [
+    0,
+    0
+   ]
   }
  ],
+ "bare": true,
  "banner": "https://sancarloslife.com/wp-content/uploads/san-carlos-ca-bay-area.png"
 }

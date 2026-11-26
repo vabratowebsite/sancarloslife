@@ -6,6 +6,8 @@ import { loadPageHtml } from "@/content/pages/load";
 import { applyHtmlEdits, editablePage, EditMarker } from "@/lib/pageEdits";
 import { getPageSeo } from "@/lib/queries/pages";
 import { buildMetadata } from "@/lib/seo";
+import { DiviPage } from "@/components/divi/DiviPage";
+import { diviLayout } from "@/lib/divi/layouts";
 
 export async function generateMetadata(): Promise<Metadata> {
   const page = await getPageSeo("buyers-and-sellers-guides");
@@ -19,6 +21,9 @@ export async function generateMetadata(): Promise<Metadata> {
 }
 
 export default async function GuidesPage() {
+  // The live site's layout (src/content/divi); the code below is the earlier version (see the reminder list).
+  const layout = diviLayout("buyers-and-sellers-guides");
+  if (layout) return <DiviPage layout={layout} />;
   const edit = await editablePage(
     "buyers-and-sellers-guides",
     "/buyers-and-sellers-guides/",

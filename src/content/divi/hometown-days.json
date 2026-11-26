@@ -15,7 +15,12 @@
          "t": "image",
          "src": "https://sancarloslife.com/wp-content/uploads/2026/04/San-Carlos-Hometown-Days-Logo.jpg",
          "alt": "San Carlos Hometown Days Logo",
-         "href": ""
+         "href": "",
+         "look": {
+          "m": {
+           "wpx": 250
+          }
+         }
         },
         {
          "t": "heading",
@@ -23,51 +28,60 @@
          "text": "San Carlos Hometown Days 2026",
          "look": {
           "h1": {
-           "f": "sans",
-           "c": "ink-900",
+           "f": "raleway-real",
+           "c": "wp-black",
            "s": 77,
            "ta": "center",
            "ps": 42
           },
           "h2": {
-           "f": "sans",
-           "c": "ink-900",
+           "f": "raleway-real",
+           "c": "wp-black",
            "s": 77,
            "ta": "center",
            "ps": 42
           },
           "h3": {
-           "f": "sans",
-           "c": "ink-900",
+           "f": "raleway-real",
+           "c": "wp-black",
            "s": 77,
            "ta": "center",
            "ps": 42
           },
           "h4": {
-           "f": "sans",
-           "c": "ink-900",
+           "f": "raleway-real",
+           "c": "wp-black",
            "s": 77,
            "ta": "center",
            "ps": 42
           },
           "h5": {
-           "f": "sans",
-           "c": "ink-900",
+           "f": "raleway-real",
+           "c": "wp-black",
            "s": 77,
            "ta": "center",
            "ps": 42
           },
           "h6": {
-           "f": "sans",
-           "c": "ink-900",
+           "f": "raleway-real",
+           "c": "wp-black",
            "s": 77,
            "ta": "center",
            "ps": 42
           }
          }
         }
-       ]
+       ],
+       "pct": 100.0
       }
+     ],
+     "rw": 80.01,
+     "mw": 1280,
+     "pad": [
+      27,
+      0,
+      27,
+      0
      ]
     },
     {
@@ -79,12 +93,36 @@
          "t": "image",
          "src": "https://sancarloslife.com/wp-content/uploads/2025/04/Wider-Train-Photo-Hometown-Days-2025-San-Carlos-CA.jpg",
          "alt": "Wider Train Photo Hometown Days 2025 San Carlos CA",
-         "href": ""
+         "href": "",
+         "look": {
+          "m": {
+           "ta": "center"
+          }
+         }
         }
-       ]
+       ],
+       "pct": 100.0
       }
+     ],
+     "rw": 80.01,
+     "mw": 1280,
+     "pad": [
+      27,
+      0,
+      27,
+      0
      ]
     }
+   ],
+   "look": {
+    "pad": {
+     "t": 0,
+     "b": 4
+    }
+   },
+   "pad": [
+    0,
+    4
    ]
   },
   {
@@ -100,7 +138,7 @@
          "text": "MAY 15",
          "look": {
           "m": {
-           "bg": "teal-700"
+           "bg": "wp-link"
           },
           "h1": {
            "c": "white",
@@ -140,32 +178,32 @@
          "text": "FRIDAY",
          "look": {
           "h1": {
-           "c": "teal-700",
+           "c": "wp-link",
            "s": 28,
            "ta": "center"
           },
           "h2": {
-           "c": "teal-700",
+           "c": "wp-link",
            "s": 28,
            "ta": "center"
           },
           "h3": {
-           "c": "teal-700",
+           "c": "wp-link",
            "s": 28,
            "ta": "center"
           },
           "h4": {
-           "c": "teal-700",
+           "c": "wp-link",
            "s": 28,
            "ta": "center"
           },
           "h5": {
-           "c": "teal-700",
+           "c": "wp-link",
            "s": 28,
            "ta": "center"
           },
           "h6": {
-           "c": "teal-700",
+           "c": "wp-link",
            "s": 28,
            "ta": "center"
           }
@@ -176,33 +214,36 @@
          "level": 2,
          "text": "4:00PM - 9:00PM",
          "look": {
+          "m": {
+           "mt": -35
+          },
           "h1": {
-           "c": "teal-700",
+           "c": "wp-link",
            "s": 21,
            "ta": "center"
           },
           "h2": {
-           "c": "teal-700",
+           "c": "wp-link",
            "s": 21,
            "ta": "center"
           },
           "h3": {
-           "c": "teal-700",
+           "c": "wp-link",
            "s": 21,
            "ta": "center"
           },
           "h4": {
-           "c": "teal-700",
+           "c": "wp-link",
            "s": 21,
            "ta": "center"
           },
           "h5": {
-           "c": "teal-700",
+           "c": "wp-link",
            "s": 21,
            "ta": "center"
           },
           "h6": {
-           "c": "teal-700",
+           "c": "wp-link",
            "s": 21,
            "ta": "center"
           }
@@ -220,6 +261,14 @@
            "tt": "uppercase",
            "s": 36
           },
+          "m": {
+           "pad": {
+            "t": 14,
+            "r": 14,
+            "b": 14,
+            "l": 14
+           }
+          },
           "b": {
            "f": "sans",
            "w": "400",
@@ -227,7 +276,8 @@
           }
          }
         }
-       ]
+       ],
+       "pct": 31.29
       },
       {
        "w": "1/3",
@@ -238,7 +288,7 @@
          "text": "MAY 16",
          "look": {
           "m": {
-           "bg": "teal-700"
+           "bg": "wp-link"
           },
           "h1": {
            "c": "white",
@@ -278,32 +328,32 @@
          "text": "SATURDAY",
          "look": {
           "h1": {
-           "c": "teal-700",
+           "c": "wp-link",
            "s": 28,
            "ta": "center"
           },
           "h2": {
-           "c": "teal-700",
+           "c": "wp-link",
            "s": 28,
            "ta": "center"
           },
           "h3": {
-           "c": "teal-700",
+           "c": "wp-link",
            "s": 28,
            "ta": "center"
           },
           "h4": {
-           "c": "teal-700",
+           "c": "wp-link",
            "s": 28,
            "ta": "center"
           },
           "h5": {
-           "c": "teal-700",
+           "c": "wp-link",
            "s": 28,
            "ta": "center"
           },
           "h6": {
-           "c": "teal-700",
+           "c": "wp-link",
            "s": 28,
            "ta": "center"
           }
@@ -314,33 +364,36 @@
          "level": 2,
          "text": "10:00AM - 9:00PM",
          "look": {
+          "m": {
+           "mt": -35
+          },
           "h1": {
-           "c": "teal-700",
+           "c": "wp-link",
            "s": 21,
            "ta": "center"
           },
           "h2": {
-           "c": "teal-700",
+           "c": "wp-link",
            "s": 21,
            "ta": "center"
           },
           "h3": {
-           "c": "teal-700",
+           "c": "wp-link",
            "s": 21,
            "ta": "center"
           },
           "h4": {
-           "c": "teal-700",
+           "c": "wp-link",
            "s": 21,
            "ta": "center"
           },
           "h5": {
-           "c": "teal-700",
+           "c": "wp-link",
            "s": 21,
            "ta": "center"
           },
           "h6": {
-           "c": "teal-700",
+           "c": "wp-link",
            "s": 21,
            "ta": "center"
           }
@@ -353,6 +406,14 @@
          "t": "text",
          "html": "<p style=\"text-align: center;\">Bike Parade<br/>\n<span style=\"font-size: 17px; color: teal;\">9:40AM</span></p>\n<p style=\"text-align: center;\">Hometown Days Parade<br/>\n<span style=\"font-size: 17px; color: teal;\">9:45AM</span></p>\n<p style=\"text-align: center;\">San Carlos Charter School Derby<br/>\n<span style=\"font-size: 17px; color: teal;\">Shortly After Parade</span></p>\n<p style=\"text-align: center;\">Adult Cornhole Tournament<br/>\n<span style=\"font-size: 17px; color: teal;\">3:00PM - 6:00PM</span></p>",
          "look": {
+          "m": {
+           "pad": {
+            "t": 14,
+            "r": 14,
+            "b": 14,
+            "l": 14
+           }
+          },
           "b": {
            "f": "sans",
            "w": "400",
@@ -360,7 +421,8 @@
           }
          }
         }
-       ]
+       ],
+       "pct": 31.29
       },
       {
        "w": "1/3",
@@ -371,7 +433,7 @@
          "text": "MAY 17",
          "look": {
           "m": {
-           "bg": "teal-700"
+           "bg": "wp-link"
           },
           "h1": {
            "c": "white",
@@ -411,32 +473,32 @@
          "text": "SUNDAY",
          "look": {
           "h1": {
-           "c": "teal-700",
+           "c": "wp-link",
            "s": 28,
            "ta": "center"
           },
           "h2": {
-           "c": "teal-700",
+           "c": "wp-link",
            "s": 28,
            "ta": "center"
           },
           "h3": {
-           "c": "teal-700",
+           "c": "wp-link",
            "s": 28,
            "ta": "center"
           },
           "h4": {
-           "c": "teal-700",
+           "c": "wp-link",
            "s": 28,
            "ta": "center"
           },
           "h5": {
-           "c": "teal-700",
+           "c": "wp-link",
            "s": 28,
            "ta": "center"
           },
           "h6": {
-           "c": "teal-700",
+           "c": "wp-link",
            "s": 28,
            "ta": "center"
           }
@@ -447,33 +509,36 @@
          "level": 2,
          "text": "10:00AM - 5:00PM",
          "look": {
+          "m": {
+           "mt": -35
+          },
           "h1": {
-           "c": "teal-700",
+           "c": "wp-link",
            "s": 21,
            "ta": "center"
           },
           "h2": {
-           "c": "teal-700",
+           "c": "wp-link",
            "s": 21,
            "ta": "center"
           },
           "h3": {
-           "c": "teal-700",
+           "c": "wp-link",
            "s": 21,
            "ta": "center"
           },
           "h4": {
-           "c": "teal-700",
+           "c": "wp-link",
            "s": 21,
            "ta": "center"
           },
           "h5": {
-           "c": "teal-700",
+           "c": "wp-link",
            "s": 21,
            "ta": "center"
           },
           "h6": {
-           "c": "teal-700",
+           "c": "wp-link",
            "s": 21,
            "ta": "center"
           }
@@ -486,6 +551,14 @@
          "t": "text",
          "html": "<p style=\"text-align: center;\">Rotary Pancake Breakfast<br/><span style=\"font-size: 17px; color: teal;\">8:30AM - 11:30AM</span></p>\n<p style=\"text-align: center;\">Rotary Fun Run<br/><span style=\"font-size: 17px; color: teal;\">8:30AM - 11:30AM</span></p>\n<p style=\"text-align: center;\">Rotary Fun Run Awards<br/><span style=\"font-size: 17px; color: teal;\">10:30 AM</span></p>\n<p style=\"text-align: center;\">Pet Palooza<br/><span style=\"font-size: 17px; color: teal;\">11:20AM - 11:45AM</span></p>",
          "look": {
+          "m": {
+           "pad": {
+            "t": 14,
+            "r": 14,
+            "b": 14,
+            "l": 14
+           }
+          },
           "b": {
            "f": "sans",
            "w": "400",
@@ -493,10 +566,23 @@
           }
          }
         }
-       ]
+       ],
+       "pct": 31.29
       }
+     ],
+     "rw": 80.01,
+     "mw": 1280,
+     "pad": [
+      27,
+      0,
+      27,
+      0
      ]
     }
+   ],
+   "pad": [
+    55,
+    55
    ]
   },
   {
@@ -537,8 +623,17 @@
           }
          }
         }
-       ]
+       ],
+       "pct": 100.0
       }
+     ],
+     "rw": 80.01,
+     "mw": 1280,
+     "pad": [
+      27,
+      0,
+      27,
+      0
      ]
     },
     {
@@ -550,8 +645,22 @@
          "t": "video",
          "id": "V4JMhB6JM50"
         }
-       ]
+       ],
+       "pct": 100.0
       }
+     ],
+     "look": {
+      "pad": {
+       "t": 49
+      }
+     },
+     "rw": 80.01,
+     "mw": 1280,
+     "pad": [
+      49,
+      0,
+      27,
+      0
      ]
     },
     {
@@ -599,8 +708,22 @@
          "text": "Back to Menu",
          "href": "#menu"
         }
-       ]
+       ],
+       "pct": 100.0
       }
+     ],
+     "look": {
+      "pad": {
+       "b": 0
+      }
+     },
+     "rw": 80.01,
+     "mw": 1280,
+     "pad": [
+      27,
+      0,
+      0,
+      0
      ]
     },
     {
@@ -644,8 +767,22 @@
          "text": "Back to Menu",
          "href": "#menu"
         }
-       ]
+       ],
+       "pct": 100.0
       }
+     ],
+     "look": {
+      "pad": {
+       "b": 0
+      }
+     },
+     "rw": 80.01,
+     "mw": 1280,
+     "pad": [
+      27,
+      0,
+      0,
+      0
      ]
     },
     {
@@ -658,7 +795,8 @@
          "text": "Hometown Days Parade",
          "href": "#parade"
         }
-       ]
+       ],
+       "pct": 31.381
       },
       {
        "w": "1/3",
@@ -668,7 +806,8 @@
          "text": "Pet Palooza",
          "href": "#petpalooza"
         }
-       ]
+       ],
+       "pct": 31.381
       },
       {
        "w": "1/3",
@@ -678,8 +817,23 @@
          "text": "Live Music",
          "href": "#livemusic"
         }
-       ]
+       ],
+       "pct": 31.381
       }
+     ],
+     "look": {
+      "pad": {
+       "t": 14,
+       "b": 14
+      }
+     },
+     "rw": 69.99,
+     "mw": 1280,
+     "pad": [
+      14,
+      0,
+      14,
+      0
      ]
     },
     {
@@ -692,7 +846,8 @@
          "text": "Pancake Breakfast & Fun Run",
          "href": "#pancakebreakfastfunrun"
         }
-       ]
+       ],
+       "pct": 31.381
       },
       {
        "w": "1/3",
@@ -702,7 +857,8 @@
          "text": "Cornhole Tournament",
          "href": "#cornhole"
         }
-       ]
+       ],
+       "pct": 31.381
       },
       {
        "w": "1/3",
@@ -712,15 +868,31 @@
          "text": "Art Contest for Children",
          "href": "#artcontest"
         }
-       ]
+       ],
+       "pct": 31.381
       }
+     ],
+     "look": {
+      "pad": {
+       "t": 14,
+       "b": 14
+      }
+     },
+     "rw": 69.99,
+     "mw": 1280,
+     "pad": [
+      14,
+      0,
+      14,
+      0
      ]
     },
     {
      "cols": [
       {
        "w": "1/3",
-       "items": []
+       "items": [],
+       "pct": 31.381
       },
       {
        "w": "1/3",
@@ -730,12 +902,28 @@
          "text": "DERBY RACE - NEW!!",
          "href": "#derby"
         }
-       ]
+       ],
+       "pct": 31.381
       },
       {
        "w": "1/3",
-       "items": []
+       "items": [],
+       "pct": 31.381
       }
+     ],
+     "look": {
+      "pad": {
+       "t": 14,
+       "b": 14
+      }
+     },
+     "rw": 69.99,
+     "mw": 1280,
+     "pad": [
+      14,
+      0,
+      14,
+      0
      ]
     },
     {
@@ -774,8 +962,22 @@
           }
          }
         }
-       ]
+       ],
+       "pct": 100.0
       }
+     ],
+     "look": {
+      "pad": {
+       "b": 0
+      }
+     },
+     "rw": 80.01,
+     "mw": 1280,
+     "pad": [
+      27,
+      0,
+      0,
+      0
      ]
     },
     {
@@ -788,7 +990,8 @@
          "text": "Food, Product, Game, Info Booths",
          "href": "#booths"
         }
-       ]
+       ],
+       "pct": 48.455
       },
       {
        "w": "1/2",
@@ -798,8 +1001,23 @@
          "text": "Rides & Games + Wristbands",
          "href": "#wristbands"
         }
-       ]
+       ],
+       "pct": 48.455
       }
+     ],
+     "look": {
+      "pad": {
+       "t": 14,
+       "b": 14
+      }
+     },
+     "rw": 45.02,
+     "mw": 1280,
+     "pad": [
+      14,
+      0,
+      14,
+      0
      ]
     },
     {
@@ -812,7 +1030,8 @@
          "text": "Event Map",
          "href": "#map"
         }
-       ]
+       ],
+       "pct": 48.455
       },
       {
        "w": "1/2",
@@ -822,10 +1041,29 @@
          "text": "Frequently Asked Questions",
          "href": "#faq"
         }
-       ]
+       ],
+       "pct": 48.455
       }
+     ],
+     "look": {
+      "pad": {
+       "t": 14,
+       "b": 14
+      }
+     },
+     "rw": 45.02,
+     "mw": 1280,
+     "pad": [
+      14,
+      0,
+      14,
+      0
      ]
     }
+   ],
+   "pad": [
+    55,
+    55
    ]
   },
   {
@@ -839,6 +1077,11 @@
          "t": "text",
          "html": "<h3 style=\"text-align: center;\"><span class=\"blue\">HOMETOWN DAYS PARADE</span> </h3>",
          "look": {
+          "m": {
+           "pad": {
+            "b": 0
+           }
+          },
           "h3": {
            "f": "heading"
           }
@@ -849,21 +1092,36 @@
          "html": "<h5>May 16, Saturday, 9:40 AM - Onwards | Laurel Street Pedestrian Plaza</h5>",
          "look": {
           "h5": {
-           "c": "ink-900",
+           "c": "wp-black",
            "s": 21,
            "ta": "center"
           }
          }
         }
-       ]
+       ],
+       "pct": 100.0
       }
+     ],
+     "look": {
+      "pad": {
+       "b": 3
+      }
+     },
+     "rw": 80.01,
+     "mw": 1280,
+     "pad": [
+      27,
+      0,
+      3,
+      0
      ]
     },
     {
      "cols": [
       {
        "w": "1/5",
-       "items": []
+       "items": [],
+       "pct": 17.566
       },
       {
        "w": "3/5",
@@ -951,16 +1209,35 @@
          "t": "text",
          "html": "<p style=\"text-align: center;\">More info on announcer locations and others coming soon!</p>"
         }
-       ]
+       ],
+       "pct": 58.829
       },
       {
        "w": "1/5",
-       "items": []
+       "items": [],
+       "pct": 17.566
       }
+     ],
+     "look": {
+      "pad": {
+       "t": 0
+      }
+     },
+     "rw": 80.01,
+     "mw": 1280,
+     "pad": [
+      0,
+      0,
+      27,
+      0
      ]
     }
    ],
-   "id": "parade"
+   "id": "parade",
+   "pad": [
+    55,
+    55
+   ]
   },
   {
    "rows": [
@@ -973,6 +1250,11 @@
          "t": "text",
          "html": "<h3 style=\"text-align: center;\"><span class=\"blue\">SCC DERBY RACE</span></h3>",
          "look": {
+          "m": {
+           "pad": {
+            "b": 0
+           }
+          },
           "h3": {
            "f": "heading"
           }
@@ -983,14 +1265,28 @@
          "html": "<h5>May 16, Saturday, Shortly After the Parade | Arroyo Hill to Burton Park</h5>",
          "look": {
           "h5": {
-           "c": "ink-900",
+           "c": "wp-black",
            "s": 21,
            "ta": "center"
           }
          }
         }
-       ]
+       ],
+       "pct": 100.0
       }
+     ],
+     "look": {
+      "pad": {
+       "b": 3
+      }
+     },
+     "rw": 80.01,
+     "mw": 1280,
+     "pad": [
+      27,
+      0,
+      3,
+      0
      ]
     },
     {
@@ -1009,6 +1305,7 @@
          "html": "<p>This photo is AI Generated</p>",
          "look": {
           "m": {
+           "mt": -14,
            "ta": "center"
           },
           "b": {
@@ -1016,15 +1313,25 @@
           }
          }
         }
-       ]
+       ],
+       "pct": 100.0
       }
+     ],
+     "rw": 80.01,
+     "mw": 1280,
+     "pad": [
+      27,
+      0,
+      27,
+      0
      ]
     },
     {
      "cols": [
       {
        "w": "1/5",
-       "items": []
+       "items": [],
+       "pct": 17.566
       },
       {
        "w": "3/5",
@@ -1069,16 +1376,35 @@
           }
          }
         }
-       ]
+       ],
+       "pct": 58.829
       },
       {
        "w": "1/5",
-       "items": []
+       "items": [],
+       "pct": 17.566
       }
+     ],
+     "look": {
+      "pad": {
+       "t": 0
+      }
+     },
+     "rw": 80.01,
+     "mw": 1280,
+     "pad": [
+      0,
+      0,
+      27,
+      0
      ]
     }
    ],
-   "id": "derby"
+   "id": "derby",
+   "pad": [
+    55,
+    55
+   ]
   },
   {
    "rows": [
@@ -1093,6 +1419,11 @@
          "look": {
           "h3": {
            "f": "heading"
+          },
+          "m": {
+           "pad": {
+            "b": 0
+           }
           }
          }
         },
@@ -1101,14 +1432,28 @@
          "html": "<h5>May 17, Sunday, 11:20 AM - 11:45 PM | Burton Park</h5>",
          "look": {
           "h5": {
-           "c": "ink-900",
+           "c": "wp-black",
            "s": 21,
            "ta": "center"
           }
          }
         }
-       ]
+       ],
+       "pct": 100.0
       }
+     ],
+     "look": {
+      "pad": {
+       "b": 0
+      }
+     },
+     "rw": 80.01,
+     "mw": 1280,
+     "pad": [
+      27,
+      0,
+      0,
+      0
      ]
     },
     {
@@ -1120,15 +1465,30 @@
          "t": "video",
          "id": "3pY4LOs7ZgQ"
         }
-       ]
+       ],
+       "pct": 100.0
       }
+     ],
+     "look": {
+      "pad": {
+       "t": 49
+      }
+     },
+     "rw": 80.01,
+     "mw": 1280,
+     "pad": [
+      49,
+      0,
+      27,
+      0
      ]
     },
     {
      "cols": [
       {
        "w": "1/5",
-       "items": []
+       "items": [],
+       "pct": 17.566
       },
       {
        "w": "3/5",
@@ -1182,16 +1542,30 @@
          "text": "PRE REGISTER",
          "href": "https://sancarlos.rja.revize.com/forms/10840"
         }
-       ]
+       ],
+       "pct": 58.829
       },
       {
        "w": "1/5",
-       "items": []
+       "items": [],
+       "pct": 17.566
       }
+     ],
+     "rw": 80.01,
+     "mw": 1280,
+     "pad": [
+      27,
+      0,
+      27,
+      0
      ]
     }
    ],
-   "id": "petpalooza"
+   "id": "petpalooza",
+   "pad": [
+    55,
+    55
+   ]
   },
   {
    "rows": [
@@ -1206,6 +1580,11 @@
          "look": {
           "h3": {
            "f": "heading"
+          },
+          "m": {
+           "pad": {
+            "b": 0
+           }
           }
          }
         },
@@ -1214,17 +1593,31 @@
          "html": "<h5>May 17, Sunday, 8:30 AM - 11:30 AM | Downtown San Carlos &amp; Les Mundell Grove (for Pancakes)</h5>",
          "look": {
           "h1": {
-           "c": "ink-900"
+           "c": "wp-black"
           },
           "h5": {
-           "c": "ink-900",
+           "c": "wp-black",
            "s": 21,
            "ta": "center"
           }
          }
         }
-       ]
+       ],
+       "pct": 100.0
       }
+     ],
+     "look": {
+      "pad": {
+       "b": 3
+      }
+     },
+     "rw": 80.01,
+     "mw": 1280,
+     "pad": [
+      27,
+      0,
+      3,
+      0
      ]
     },
     {
@@ -1236,17 +1629,37 @@
          "t": "image",
          "src": "https://sancarloslife.com/wp-content/uploads/2023/05/fun-run-hometown-days-2022-2-1.jpg",
          "alt": "Hometown Days Fun Run 2022 San Carlos CA",
-         "href": ""
+         "href": "",
+         "look": {
+          "m": {
+           "ta": "center"
+          }
+         }
         }
-       ]
+       ],
+       "pct": 100.0
       }
+     ],
+     "look": {
+      "pad": {
+       "t": 49
+      }
+     },
+     "rw": 80.01,
+     "mw": 1280,
+     "pad": [
+      49,
+      0,
+      27,
+      0
      ]
     },
     {
      "cols": [
       {
        "w": "1/5",
-       "items": []
+       "items": [],
+       "pct": 17.566
       },
       {
        "w": "3/5",
@@ -1289,16 +1702,30 @@
          "alt": "Hometown Days Fun Run Route",
          "href": ""
         }
-       ]
+       ],
+       "pct": 58.829
       },
       {
        "w": "1/5",
-       "items": []
+       "items": [],
+       "pct": 17.566
       }
+     ],
+     "rw": 80.01,
+     "mw": 1280,
+     "pad": [
+      27,
+      0,
+      27,
+      0
      ]
     }
    ],
-   "id": "pancakebreakfastfunrun"
+   "id": "pancakebreakfastfunrun",
+   "pad": [
+    55,
+    55
+   ]
   },
   {
    "rows": [
@@ -1313,6 +1740,11 @@
          "look": {
           "h3": {
            "f": "heading"
+          },
+          "m": {
+           "pad": {
+            "b": 0
+           }
           }
          }
         },
@@ -1321,24 +1753,40 @@
          "html": "<h5>San Carlos Youth Center</h5>",
          "look": {
           "h1": {
-           "c": "ink-900"
+           "c": "wp-black"
           },
           "h5": {
-           "c": "ink-900",
+           "c": "wp-black",
            "s": 21,
            "ta": "center"
           }
          }
         }
-       ]
+       ],
+       "pct": 100.0
       }
+     ],
+     "look": {
+      "pad": {
+       "t": 1,
+       "b": 1
+      }
+     },
+     "rw": 80.01,
+     "mw": 1280,
+     "pad": [
+      1,
+      0,
+      1,
+      0
      ]
     },
     {
      "cols": [
       {
        "w": "1/5",
-       "items": []
+       "items": [],
+       "pct": 17.566
       },
       {
        "w": "3/5",
@@ -1367,16 +1815,30 @@
          "text": "RYAN GRECO COLORING CONTEST",
          "href": "https://acrobat.adobe.com/id/urn:aaid:sc:VA6C2:5ddf6d60-280e-4145-b541-600e33ef4724"
         }
-       ]
+       ],
+       "pct": 58.829
       },
       {
        "w": "1/5",
-       "items": []
+       "items": [],
+       "pct": 17.566
       }
+     ],
+     "rw": 80.01,
+     "mw": 1280,
+     "pad": [
+      27,
+      0,
+      27,
+      0
      ]
     }
    ],
-   "id": "artcontest"
+   "id": "artcontest",
+   "pad": [
+    55,
+    55
+   ]
   },
   {
    "rows": [
@@ -1391,6 +1853,11 @@
          "look": {
           "h3": {
            "f": "heading"
+          },
+          "m": {
+           "pad": {
+            "b": 0
+           }
           }
          }
         },
@@ -1399,21 +1866,36 @@
          "html": "<h5>Saturday, May 16, 3:00 PM - 6:00 PM | Burton Park</h5>",
          "look": {
           "h5": {
-           "c": "ink-900",
+           "c": "wp-black",
            "s": 21,
            "ta": "center"
           }
          }
         }
-       ]
+       ],
+       "pct": 100.0
       }
+     ],
+     "look": {
+      "pad": {
+       "b": 0
+      }
+     },
+     "rw": 80.01,
+     "mw": 1280,
+     "pad": [
+      27,
+      0,
+      0,
+      0
      ]
     },
     {
      "cols": [
       {
        "w": "1/5",
-       "items": []
+       "items": [],
+       "pct": 17.566
       },
       {
        "w": "3/5",
@@ -1437,16 +1919,30 @@
          "text": "REGISTER FOR FAMILY CORNHOLE TOURNAMENT",
          "href": "https://anc.apm.activecommunities.com/sancarlos/activity/search/detail/18988"
         }
-       ]
+       ],
+       "pct": 58.829
       },
       {
        "w": "1/5",
-       "items": []
+       "items": [],
+       "pct": 17.566
       }
+     ],
+     "rw": 80.01,
+     "mw": 1280,
+     "pad": [
+      27,
+      0,
+      27,
+      0
      ]
     }
    ],
-   "id": "cornhole"
+   "id": "cornhole",
+   "pad": [
+    55,
+    55
+   ]
   },
   {
    "rows": [
@@ -1464,8 +1960,17 @@
           }
          }
         }
-       ]
+       ],
+       "pct": 100.0
       }
+     ],
+     "rw": 80.01,
+     "mw": 1280,
+     "pad": [
+      27,
+      0,
+      27,
+      0
      ]
     },
     {
@@ -1479,7 +1984,7 @@
          "text": "MAY 15",
          "look": {
           "m": {
-           "bg": "teal-700"
+           "bg": "wp-link"
           },
           "h1": {
            "c": "white",
@@ -1519,32 +2024,32 @@
          "text": "FRIDAY",
          "look": {
           "h1": {
-           "c": "teal-700",
+           "c": "wp-link",
            "s": 28,
            "ta": "center"
           },
           "h2": {
-           "c": "teal-700",
+           "c": "wp-link",
            "s": 28,
            "ta": "center"
           },
           "h3": {
-           "c": "teal-700",
+           "c": "wp-link",
            "s": 28,
            "ta": "center"
           },
           "h4": {
-           "c": "teal-700",
+           "c": "wp-link",
            "s": 28,
            "ta": "center"
           },
           "h5": {
-           "c": "teal-700",
+           "c": "wp-link",
            "s": 28,
            "ta": "center"
           },
           "h6": {
-           "c": "teal-700",
+           "c": "wp-link",
            "s": 28,
            "ta": "center"
           }
@@ -1555,33 +2060,36 @@
          "level": 2,
          "text": "4:00PM - 9:00PM",
          "look": {
+          "m": {
+           "mt": -35
+          },
           "h1": {
-           "c": "teal-700",
+           "c": "wp-link",
            "s": 21,
            "ta": "center"
           },
           "h2": {
-           "c": "teal-700",
+           "c": "wp-link",
            "s": 21,
            "ta": "center"
           },
           "h3": {
-           "c": "teal-700",
+           "c": "wp-link",
            "s": 21,
            "ta": "center"
           },
           "h4": {
-           "c": "teal-700",
+           "c": "wp-link",
            "s": 21,
            "ta": "center"
           },
           "h5": {
-           "c": "teal-700",
+           "c": "wp-link",
            "s": 21,
            "ta": "center"
           },
           "h6": {
-           "c": "teal-700",
+           "c": "wp-link",
            "s": 21,
            "ta": "center"
           }
@@ -1594,6 +2102,14 @@
          "t": "text",
          "html": "<p style=\"text-align: center;\">SCEF Celebrates Music<br/><span style=\"font-size: 17px; color: teal;\">4:00PM - 9:00PM<br/><span style=\"text-decoration: underline;\">Burton Park Stage</span></span></p>\n<p style=\"text-align: center;\">Madsen Field Stage<br/><span style=\"font-size: 17px; color: teal;\">4:00 PM - The Cassettes<br/>5:15 PM - Broadway Babies &amp; Kids<br/>6:00 PM - Mercy &amp; the Heartbeat<br/></span></p>",
          "look": {
+          "m": {
+           "pad": {
+            "t": 14,
+            "r": 14,
+            "b": 14,
+            "l": 14
+           }
+          },
           "b": {
            "f": "sans",
            "w": "400",
@@ -1601,7 +2117,8 @@
           }
          }
         }
-       ]
+       ],
+       "pct": 31.29
       },
       {
        "w": "1/3",
@@ -1612,7 +2129,7 @@
          "text": "MAY 16",
          "look": {
           "m": {
-           "bg": "teal-700"
+           "bg": "wp-link"
           },
           "h1": {
            "c": "white",
@@ -1652,32 +2169,32 @@
          "text": "SATURDAY",
          "look": {
           "h1": {
-           "c": "teal-700",
+           "c": "wp-link",
            "s": 28,
            "ta": "center"
           },
           "h2": {
-           "c": "teal-700",
+           "c": "wp-link",
            "s": 28,
            "ta": "center"
           },
           "h3": {
-           "c": "teal-700",
+           "c": "wp-link",
            "s": 28,
            "ta": "center"
           },
           "h4": {
-           "c": "teal-700",
+           "c": "wp-link",
            "s": 28,
            "ta": "center"
           },
           "h5": {
-           "c": "teal-700",
+           "c": "wp-link",
            "s": 28,
            "ta": "center"
           },
           "h6": {
-           "c": "teal-700",
+           "c": "wp-link",
            "s": 28,
            "ta": "center"
           }
@@ -1688,33 +2205,36 @@
          "level": 2,
          "text": "10:00AM - 9:00PM",
          "look": {
+          "m": {
+           "mt": -35
+          },
           "h1": {
-           "c": "teal-700",
+           "c": "wp-link",
            "s": 21,
            "ta": "center"
           },
           "h2": {
-           "c": "teal-700",
+           "c": "wp-link",
            "s": 21,
            "ta": "center"
           },
           "h3": {
-           "c": "teal-700",
+           "c": "wp-link",
            "s": 21,
            "ta": "center"
           },
           "h4": {
-           "c": "teal-700",
+           "c": "wp-link",
            "s": 21,
            "ta": "center"
           },
           "h5": {
-           "c": "teal-700",
+           "c": "wp-link",
            "s": 21,
            "ta": "center"
           },
           "h6": {
-           "c": "teal-700",
+           "c": "wp-link",
            "s": 21,
            "ta": "center"
           }
@@ -1727,6 +2247,14 @@
          "t": "text",
          "html": "<p style=\"text-align: center;\">Live Music Burton Park Stage<br/><span style=\"font-size: 17px; color: teal;\">10:30 AM - Chicken Fried Steak<br/>11:45 AM - Derby Awards<br/>12:00 PM - Dance Expressions<br/>1:15 PM - Art/Coloring &amp; Parade Awards<br/>1:30 PM - The Horses Mac<br/>3:00 PM - Steam Donkey<br/>5:15 PM - E-Ticket<br/></span></p>\n<p style=\"text-align: center;\">Live Music Madsen Field Stage<br/><span style=\"font-size: 17px; color: teal;\">10:00 AM - Decaf<br/>11:30 AM - Community Performances <br/><span style=\"text-decoration: underline;\"><em>Mumbai Bharatanatyam Dance</em></span><br/><span style=\"text-decoration: underline;\"><em>Attabean - Calrmont Bluegrass</em></span><br/>1:00 PM - Grrlz Talk<br/>3:00 PM - Emily Bender &amp; Sara Murphy<br/>4:45 PM - Splick Da’Groove and the Everyday People<br/>6:45 PM - Daze on the Green</span></p>",
          "look": {
+          "m": {
+           "pad": {
+            "t": 14,
+            "r": 14,
+            "b": 14,
+            "l": 14
+           }
+          },
           "b": {
            "f": "sans",
            "w": "400",
@@ -1734,7 +2262,8 @@
           }
          }
         }
-       ]
+       ],
+       "pct": 31.29
       },
       {
        "w": "1/3",
@@ -1745,7 +2274,7 @@
          "text": "MAY 17",
          "look": {
           "m": {
-           "bg": "teal-700"
+           "bg": "wp-link"
           },
           "h1": {
            "c": "white",
@@ -1785,32 +2314,32 @@
          "text": "SUNDAY",
          "look": {
           "h1": {
-           "c": "teal-700",
+           "c": "wp-link",
            "s": 28,
            "ta": "center"
           },
           "h2": {
-           "c": "teal-700",
+           "c": "wp-link",
            "s": 28,
            "ta": "center"
           },
           "h3": {
-           "c": "teal-700",
+           "c": "wp-link",
            "s": 28,
            "ta": "center"
           },
           "h4": {
-           "c": "teal-700",
+           "c": "wp-link",
            "s": 28,
            "ta": "center"
           },
           "h5": {
-           "c": "teal-700",
+           "c": "wp-link",
            "s": 28,
            "ta": "center"
           },
           "h6": {
-           "c": "teal-700",
+           "c": "wp-link",
            "s": 28,
            "ta": "center"
           }
@@ -1821,33 +2350,36 @@
          "level": 2,
          "text": "10:00AM - 5:00PM",
          "look": {
+          "m": {
+           "mt": -35
+          },
           "h1": {
-           "c": "teal-700",
+           "c": "wp-link",
            "s": 21,
            "ta": "center"
           },
           "h2": {
-           "c": "teal-700",
+           "c": "wp-link",
            "s": 21,
            "ta": "center"
           },
           "h3": {
-           "c": "teal-700",
+           "c": "wp-link",
            "s": 21,
            "ta": "center"
           },
           "h4": {
-           "c": "teal-700",
+           "c": "wp-link",
            "s": 21,
            "ta": "center"
           },
           "h5": {
-           "c": "teal-700",
+           "c": "wp-link",
            "s": 21,
            "ta": "center"
           },
           "h6": {
-           "c": "teal-700",
+           "c": "wp-link",
            "s": 21,
            "ta": "center"
           }
@@ -1860,6 +2392,14 @@
          "t": "text",
          "html": "<p style=\"text-align: center;\">Live Music Burton Park Stage<br/><span style=\"font-size: 17px; color: teal;\"><span>9:30 AM West Bay Community Band</span><br/><span>10:30 Community Performance </span><br/><span style=\"text-decoration: underline;\"><em>San Carlos Sitaras</em></span><br/><span>11:15 AM Fog City Swampers</span><br/><span>12:45 PM Wild Child</span><br/><span>2:30 PM Community Performances</span><br/><span>2:45 PM Jim Stevens &amp; Friends</span></span></p>\n<p style=\"text-align: center;\">Live Music Madsen Field Stage<br/><span style=\"font-size: 17px; color: teal;\">9:30 AM String Quintet<br/>10:30 AM Pet Palooza<br/>11:45 AM San Carlos Children’s Theater<br/>12:30 PM Pacific Soul<br/>2:15 PM Community Performance <br/><span style=\"text-decoration: underline;\"><em>Casa Círculo Cultural</em></span><br/>3:00 PM Carnaval</span></p>",
          "look": {
+          "m": {
+           "pad": {
+            "t": 14,
+            "r": 14,
+            "b": 14,
+            "l": 14
+           }
+          },
           "b": {
            "f": "sans",
            "w": "400",
@@ -1867,8 +2407,17 @@
           }
          }
         }
-       ]
+       ],
+       "pct": 31.29
       }
+     ],
+     "rw": 80.01,
+     "mw": 1280,
+     "pad": [
+      27,
+      0,
+      27,
+      0
      ]
     },
     {
@@ -1894,12 +2443,25 @@
           "iwx2f8Q7Fek"
          ]
         }
-       ]
+       ],
+       "pct": 100.0
       }
+     ],
+     "rw": 80.01,
+     "mw": 1280,
+     "pad": [
+      27,
+      0,
+      27,
+      0
      ]
     }
    ],
-   "id": "livemusic"
+   "id": "livemusic",
+   "pad": [
+    55,
+    55
+   ]
   },
   {
    "rows": [
@@ -1917,8 +2479,17 @@
           }
          }
         }
-       ]
+       ],
+       "pct": 100.0
       }
+     ],
+     "rw": 80.01,
+     "mw": 1280,
+     "pad": [
+      27,
+      0,
+      27,
+      0
      ]
     },
     {
@@ -1935,15 +2506,25 @@
          "text": "Purchase A Wristband",
          "href": "https://cityofsancarlos.org/htdwristbands"
         }
-       ]
+       ],
+       "pct": 100.0
       }
+     ],
+     "rw": 80.01,
+     "mw": 1280,
+     "pad": [
+      27,
+      0,
+      27,
+      0
      ]
     },
     {
      "cols": [
       {
        "w": "1/5",
-       "items": []
+       "items": [],
+       "pct": 17.566
       },
       {
        "w": "3/5",
@@ -1961,18 +2542,37 @@
          "t": "image",
          "src": "https://sancarloslife.com/wp-content/uploads/2025/05/giant-swing.jpg",
          "alt": "giant swing",
-         "href": ""
+         "href": "",
+         "look": {
+          "m": {
+           "ta": "center"
+          }
+         }
         }
-       ]
+       ],
+       "pct": 58.829
       },
       {
        "w": "1/5",
-       "items": []
+       "items": [],
+       "pct": 17.566
       }
+     ],
+     "rw": 80.01,
+     "mw": 1280,
+     "pad": [
+      27,
+      0,
+      27,
+      0
      ]
     }
    ],
-   "id": "wristbands"
+   "id": "wristbands",
+   "pad": [
+    55,
+    55
+   ]
   },
   {
    "rows": [
@@ -1990,8 +2590,17 @@
           }
          }
         }
-       ]
+       ],
+       "pct": 100.0
       }
+     ],
+     "rw": 80.01,
+     "mw": 1280,
+     "pad": [
+      27,
+      0,
+      27,
+      0
      ]
     },
     {
@@ -2003,14 +2612,32 @@
          "t": "image",
          "src": "https://sancarloslife.com/wp-content/uploads/2026/05/San-Carlos-Hometown-Days-Map.jpg",
          "alt": "San Carlos Hometown Days Map",
-         "href": ""
+         "href": "",
+         "look": {
+          "m": {
+           "ta": "center"
+          }
+         }
         }
-       ]
+       ],
+       "pct": 100.0
       }
+     ],
+     "rw": 80.01,
+     "mw": 1280,
+     "pad": [
+      27,
+      0,
+      27,
+      0
      ]
     }
    ],
-   "id": "map"
+   "id": "map",
+   "pad": [
+    55,
+    55
+   ]
   },
   {
    "rows": [
@@ -2028,8 +2655,22 @@
           }
          }
         }
-       ]
+       ],
+       "pct": 100.0
       }
+     ],
+     "look": {
+      "pad": {
+       "b": 0
+      }
+     },
+     "rw": 80.01,
+     "mw": 1280,
+     "pad": [
+      27,
+      0,
+      0,
+      0
      ]
     },
     {
@@ -2066,7 +2707,8 @@
          "t": "text",
          "html": "<p><a href=\"https://drinkapisol.com/\" rel=\"noopener\" target=\"_blank\">Apisol</a><br/><a href=\"https://www.beyondtheborderssf.com/\" rel=\"noopener\" target=\"_blank\">Beyond the Border</a><br/><a href=\"https://brisketprime.com/\" rel=\"noopener\" target=\"_blank\">Brisket Prime</a><br/><a href=\"https://www.cousinsmainelobster.com/locations/san-francisco-bay-area-ca/\" rel=\"noopener\" target=\"_blank\">Cousins Maine Lobster</a><br/><a href=\"https://www.instagram.com/fairybitesdelicacies\" rel=\"noopener\" target=\"_blank\">Fairy Bites</a><br/>Fusion2Go<br/><a href=\"https://gimbelly.com/\" rel=\"noopener\" target=\"_blank\">Gim Belly</a><br/><a href=\"https://madeoutofdough.com/\" rel=\"noopener\" target=\"_blank\">Made Out Of Dough</a><br/><a href=\"https://melinaskitchen.shop/\" rel=\"noopener\" target=\"_blank\">Melina's Kitchen</a><br/><a href=\"https://mistersoftee.com/\" rel=\"noopener\" target=\"_blank\">Mister Softee</a><br/><a href=\"https://www.paletaplaneta.com/\" rel=\"noopener\" target=\"_blank\">Paleta Planeta</a><br/><a href=\"https://www.sanmateogymnastics.com/\" rel=\"noopener\" target=\"_blank\">San Mateo Gymnastics, Pizza</a><br/><a href=\"https://k02907.site.kiwanis.org/\" rel=\"noopener\" target=\"_blank\">Soft Drinks by Kiwanis Club</a><br/><a href=\"https://www.e-clubhouse.org/sites/sancarlosca/\" rel=\"noopener\" target=\"_blank\">San Carlos Lions, Hot Dogs &amp; Hamburgers</a><br/>Sonoma Teriyaki<br/>Sunshine in a Cup<br/><a href=\"https://www.yummykitchenca.com/\" rel=\"noopener\" target=\"_blank\">Yummy Kitchen SJ</a><br/><a href=\"https://chinita-baker.myshopify.com/\" rel=\"noopener\" target=\"_blank\">The Chinita Baker</a><br/><a href=\"https://anc.apm.activecommunities.com/sancarlos/activity/search/detail/19224?onlineSiteId=0&amp;from_original_cui=true\" rel=\"noopener\" target=\"_blank\">The Rotary Club of San Carlos, Pancake Breakfast</a><br/><a href=\"https://www.wisebucha.com/\" rel=\"noopener\" target=\"_blank\">Wise Jun Kombucha</a><br/><a href=\"https://somethingyummyllc.com/\" rel=\"noopener\" target=\"_blank\">Something Yummy</a></p>"
         }
-       ]
+       ],
+       "pct": 31.29
       },
       {
        "w": "1/3",
@@ -2100,7 +2742,8 @@
          "t": "text",
          "html": "<p><a href=\"https://www.etsy.com/shop/ChampagneAndWaffles\" rel=\"noopener\" target=\"_blank\">Champagne &amp; Waffles</a><br/><a href=\"https://www.instagram.com/colors4love/\" rel=\"noopener\" target=\"_blank\">Colors4Love</a><br/><a href=\"https://www.cityofsancarlos.org/city_hall/boards_and_commissions/youth_advisory_council.php\" rel=\"noopener\" target=\"_blank\">Youth Advisory Council Thrift Store</a><br/><a href=\"https://www.instagram.com/elliamaymakes?utm_source=ig_web_button_share_sheet&amp;igsh=ZDNlZDc0MzIxNw==\" rel=\"noopener\" target=\"_blank\">Ellia May Makes</a><br/><a href=\"https://www.instagram.com/fascinatingfaceandbodypainting/\" rel=\"noopener\" target=\"_blank\">Fascinating Face &amp; Body Painting</a><br/><a href=\"https://fluttereyewear.com/\" rel=\"noopener\" target=\"_blank\">Flutter Eyewear</a><br/>Jerald's Lights<br/><a href=\"https://www.instagram.com/kahana.collective?utm_source=ig_web_button_share_sheet&amp;igsh=ZDNlZDc0MzIxNw==\" rel=\"noopener\" target=\"_blank\">Kahana Collective</a><br/><a href=\"https://www.laurelelainejewelry.com/\" rel=\"noopener\" target=\"_blank\">Laurel Elaine Jewelry</a><br/><a href=\"https://photos.app.goo.gl/6iMPyuMtc9QrMapd8\" rel=\"noopener\" target=\"_blank\">Li's International Trading</a><br/><a href=\"https://osbi.org/\" rel=\"noopener\" target=\"_blank\">One Step Beyond, Inc.</a><br/><a href=\"https://www.instagram.com/peaceful_clay/\" rel=\"noopener\" target=\"_blank\">Peaceful Clay</a><br/><a href=\"https://www.instagram.com/transformativeglass/?hl=en\" rel=\"noopener\" target=\"_blank\">Transformative Glass</a></p>"
         }
-       ]
+       ],
+       "pct": 31.29
       },
       {
        "w": "1/3",
@@ -2134,12 +2777,25 @@
          "t": "text",
          "html": "<p><a href=\"https://www.smcsheriff.com/\" rel=\"noopener\" target=\"_blank\">San Mateo County Sheriffs</a><br/><a href=\"https://www.redwoodcity.org/departments/fire-department\" rel=\"noopener\" target=\"_blank\">San Carlos Fire Department</a><br/><a href=\"https://www.redwoodcity.org/departments/fire-department/cert\" rel=\"noopener\" target=\"_blank\">CERT</a><br/><a href=\"https://cfsancarlos.org/\" rel=\"noopener\" target=\"_blank\">Community Foundation of San Carlos</a><br/><a href=\"https://californiaclubhouse.org/\" rel=\"noopener\" target=\"_blank\">California Clubhouse</a><br/><a href=\"https://friendsofedgewood.org/\" rel=\"noopener\" target=\"_blank\">Friends of Edgewood</a><br/><a href=\"https://www.gsnorcal.org/\" rel=\"noopener\" target=\"_blank\">Girl Scouts of Northern California</a><br/><a href=\"https://healthycities.site/\" rel=\"noopener\" target=\"_blank\">Healthy Cities Tutoring</a><br/><a href=\"https://healthykidshappyplanet.org/\" rel=\"noopener\" target=\"_blank\">Healthy Kids, Happy Planet</a><br/><a href=\"https://hiphousing.org/\" rel=\"noopener\" target=\"_blank\">HIP Housing</a><br/><a href=\"https://sancarloshistorymuseum.org/\" rel=\"noopener\" target=\"_blank\">San Carlos History Museum</a><br/><a href=\"https://www.smcgov.org/district-3/location/district-3-office\" rel=\"noopener\" target=\"_blank\">Office of Ray Mueller</a><br/><a href=\"https://rebuildingtogetherpeninsula.org/\" rel=\"noopener\" target=\"_blank\">Rebuilding Together Peninsula</a><br/><a href=\"https://smcl.org/\" rel=\"noopener\" target=\"_blank\">San Carlos Library</a><br/><a href=\"https://www.scsdk8.org/\" rel=\"noopener\" target=\"_blank\">San Carlos School District</a><br/><a href=\"https://www.seqhd.org/\" rel=\"noopener\" target=\"_blank\">Sequoia Healthcare District</a><br/><a href=\"https://www.sequoiavillage.org/content.aspx?page_id=22&amp;club_id=696361&amp;module_id=195374\" rel=\"noopener\" target=\"_blank\">Sequoia Village</a><br/><a href=\"https://star-vista.org/\" rel=\"noopener\" target=\"_blank\">Star Vista</a><br/><a href=\"https://summitps.org/our-schools/summit-prep-redwood-city/?utm_source=google&amp;utm_medium=ctr&amp;utm_term=summit%20prep&amp;utm_campaign=Prep+Brand&amp;gad_source=1\" rel=\"noopener\" target=\"_blank\">Summit Prep Charter High School</a><br/><a href=\"https://www.sancarlosgardenclub.org/\" rel=\"noopener\" target=\"_blank\">Civic Garden Club of San Carlos</a><br/><a href=\"https://www.sancarloscharter.org/\" rel=\"noopener\" target=\"_blank\">San Carlos Charter School</a><br/><a href=\"https://smcl.org/news/san-mateo-county-libraries-rolls-out-zero-emission-makermobile/\" rel=\"noopener\" target=\"_blank\">San Carlos Maker Mobile</a><br/><a href=\"https://unifiedclimateaction.mydurable.com/\" rel=\"noopener\" target=\"_blank\">Unified Climate Action</a><br/><a href=\"https://central.scsdk8.org/\" rel=\"noopener\" target=\"_blank\">Central Middle School Environmental Club</a><br/><a href=\"https://www.artbias.org/\" rel=\"noopener\" target=\"_blank\">Art Bias</a></p>"
         }
-       ]
+       ],
+       "pct": 31.29
       }
+     ],
+     "rw": 80.01,
+     "mw": 1280,
+     "pad": [
+      27,
+      0,
+      27,
+      0
      ]
     }
    ],
-   "id": "booths"
+   "id": "booths",
+   "pad": [
+    55,
+    55
+   ]
   },
   {
    "rows": [
@@ -2463,12 +3119,25 @@
           }
          ]
         }
-       ]
+       ],
+       "pct": 100.0
       }
+     ],
+     "rw": 50.0,
+     "mw": 1280,
+     "pad": [
+      27,
+      0,
+      27,
+      0
      ]
     }
    ],
-   "id": "faq"
+   "id": "faq",
+   "pad": [
+    55,
+    55
+   ]
   },
   {
    "rows": [
@@ -2490,7 +3159,12 @@
          "t": "image",
          "src": "https://sancarloslife.com/wp-content/uploads/2022/10/city-of-san-carlos-ca-logo.png",
          "alt": "",
-         "href": ""
+         "href": "",
+         "look": {
+          "m": {
+           "ta": "center"
+          }
+         }
         },
         {
          "t": "heading",
@@ -2528,12 +3202,27 @@
          "text": "Hometown Days Official Website",
          "href": "https://www.cityofsancarlos.org/community/hometown_days_2024/index.php"
         }
-       ]
+       ],
+       "pct": 100.0
       }
+     ],
+     "rw": 50.0,
+     "mw": 1280,
+     "pad": [
+      27,
+      0,
+      27,
+      0
      ]
     }
    ],
-   "id": "faq"
+   "id": "faq",
+   "pad": [
+    55,
+    55
+   ]
   }
- ]
+ ],
+ "bare": true,
+ "banner": "https://sancarloslife.com/wp-content/uploads/san-carlos-ca-bay-area.png"
 }

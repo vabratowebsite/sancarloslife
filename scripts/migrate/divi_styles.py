@@ -15,7 +15,7 @@ GCID = {
     "link-col": "#217a86", "primary-": "#66b2b2", "heading-": "#666666", "body-col": "#666666",
 }
 
-TARGET = re.compile(r"^\.et_pb_(text|blurb|heading|number_counter|button|toggle|accordion)_(\d+)(?:\.et_pb_[a-z_]+)*(?:\s+(.*))?$")
+TARGET = re.compile(r"^\.et_pb_(text|blurb|heading|number_counter|button|toggle|accordion|column|row|section|cta|testimonial|blog|image)_(\d+)(?:\.et_pb_[a-z_]+)*(?:\s+(.*))?$")
 
 
 def _rgb(v):
@@ -40,41 +40,51 @@ def _rgb(v):
     return None
 
 
+# The WordPress site's palette (tokens --color-wp-* in globals.css). Colors snap to the nearest one.
+PALETTE = {
+    "white": (255, 255, 255), "wp-sand": (247, 247, 239), "wp-pale": (231, 246, 252), "wp-sky": (215, 233, 233),
+    "wp-blue": (165, 207, 227), "wp-mint": (102, 178, 178), "wp-sea": (48, 175, 192), "wp-aqua": (0, 174, 174),
+    "wp-cyan": (26, 147, 163), "wp-teal": (33, 122, 134), "wp-link": (0, 128, 128), "wp-ink": (51, 51, 51),
+    "wp-gray": (102, 102, 102), "wp-black": (17, 17, 17),
+}
+# Text colors that fail WCAG AA on white become the nearest one that passes.
+DARKER = {"wp-mint": "wp-link", "wp-sea": "wp-link", "wp-aqua": "wp-link", "wp-cyan": "wp-link", "wp-blue": "wp-teal",
+          "wp-sky": "wp-gray", "wp-pale": "wp-gray", "wp-sand": "wp-gray"}
+
+
+def _lum(rgb):
+    c = [x / 255 for x in rgb]
+    c = [x / 12.92 if x <= 0.03928 else ((x + 0.055) / 1.055) ** 2.4 for x in c]
+    return 0.2126 * c[0] + 0.7152 * c[1] + 0.0722 * c[2]
+
+
 def color_token(v, bg=False):
-    """Nearest token for a text (or background) color; None when it can't be read."""
+    """Nearest WordPress palette color for a text (or background) color; None when it can't be read."""
     rgb = _rgb(v)
     if not rgb or rgb[3] < 0.15:
         return None
-    r, g, b = (x / 255 for x in rgb[:3])
-    h, l, s = colorsys.rgb_to_hls(r, g, b)
-    hue = h * 360
-    if bg:
-        if l > 0.95 and s < 0.3:
-            return "white"
-        if l > 0.82:
-            return "sand-100" if 40 <= hue <= 80 and s < 0.5 else "teal-50"
-        if s > 0.25 and 150 <= hue <= 215:
-            return "teal-700"
-        if l < 0.3:
-            return "ink-900"
-        return "teal-50"
-    if l > 0.88:
-        return "white"
-    if s > 0.3 and (hue < 20 or hue > 330):
-        return "coral-700"
-    if s > 0.2 and 70 <= hue <= 215:
-        return "teal-700"
-    if l < 0.3:
-        return "ink-900"
-    return "ink-500"
+    r, g, b, a = rgb
+    if a < 1:  # blend over white
+        r, g, b = (x * a + 255 * (1 - a) for x in (r, g, b))
+    name = min(PALETTE, key=lambda k: sum((p - q) ** 2 for p, q in zip(PALETTE[k], (r, g, b))))
+    if bg or name == "white":
+        return name
+    if 1.05 / (_lum(PALETTE[name]) + 0.05) < 4.5:
+        name = DARKER.get(name, name)
+    return name
 
 
 def family(v):
+    """Font token for a CSS font-family (DiviPage turns it into var(--font-<token>))."""
     v = v.lower()
-    if "antiqua" in v or "playfair" in v or "georgia" in v:
+    if "antiqua" in v or "playfair" in v or "georgia" in v or "baskerville" in v:
         return "heading"
-    if "bebas" in v or "oswald" in v:
+    if "bebas" in v:
         return "label"
+    if "oswald" in v:
+        return "oswald-real"
+    if "raleway" in v:
+        return "raleway-real"
     return "sans"
 
 
@@ -114,7 +124,9 @@ def part(rest):
         return "t" if "module_header" in rest else m.group(1)
     if "module_header" in rest:
         return "t"
-    if rest.endswith(" p") or rest == "p" or "blurb_description" in rest:
+    if rest.endswith(" p") or rest == "p":
+        return "p"
+    if "blurb_description" in rest:
         return "b"
     return None
 
@@ -160,6 +172,32 @@ def looks(css):
                 d["blc"] = color_token(v)
             elif k in ("background-color",) and color_token(v, bg=True):
                 d["bg"] = color_token(v, bg=True)
+            elif k == "background" and v.strip().startswith(("#", "rgb", "var(")) and color_token(v.split()[0], bg=True):
+                d["bg"] = color_token(v.split()[0], bg=True)
+            elif k == "background-image" and "linear-gradient" in v and "bg" not in d:
+                stop = re.search(r"(#[0-9a-fA-F]{3,8}|rgba?\([^)]*\)|var\(--gcid-[a-z0-9-]+\))", v)
+                if stop and color_token(stop.group(1), bg=True):
+                    d["bg"] = color_token(stop.group(1), bg=True)
+            elif k in ("padding-top", "padding-bottom", "padding-left", "padding-right") and p == "m" and px(v) is not None:
+                d.setdefault("pad", {})[k[8]] = px(v)
+            elif k == "margin-top" and p == "m" and re.match(r"\s*-\d", v):
+                d["mt"] = -round(float(re.match(r"\s*-([\d.]+)", v).group(1)))
+            elif k == "width" and p == "m" and px(v) and key.startswith("et_pb_image_"):
+                d["wpx"] = px(v)
+            elif k == "border-radius" and px(v):
+                d["r"] = px(v)
+            elif k == "box-shadow" and "none" not in v:
+                d["sh"] = 1
+    # Paragraph rules: their color becomes "pc" (the theme colors <p> itself); the rest joins "b".
+    for parts in out.values():
+        pp = parts.pop("p", None)
+        if pp:
+            b = parts.setdefault("b", {})
+            for k, v in pp.items():
+                if k == "c":
+                    b["pc"] = v
+                else:
+                    b.setdefault(k, v)
     for key, p, props in rules(phone):
         if "font-size" in props and px(props["font-size"]) and key in out and p in out[key]:
             out[key][p]["ps"] = px(props["font-size"])
