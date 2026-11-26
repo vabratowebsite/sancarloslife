@@ -113,7 +113,11 @@ def bases(html):
 
 def hidden(el):
     out = [d for d in ("phone", "tablet", "desktop") if f"et_pb_hidden_{d}" in cls(el)]
+    if has(el, "popup"):
+        return out  # a Divi popup: shown when its link is followed (see "popup" in convert)
     k = live_key(el)
+    if k in CUR.get("dupkeys", ()):
+        return out  # two elements share this class (a popup reuses section_0): the harvest can't tell them apart
     for dev, keys in CUR["hidden"].items():
         if k and k in keys and dev not in out:
             out.append(dev)
@@ -203,6 +207,9 @@ def special(m):
         # Two Gravity Forms side by side: the buyer's guide on the left, the seller's on the right.
         CUR["gforms"] = CUR.get("gforms", 0) + 1
         return {"t": "guideform", "guide": "buyer" if CUR["gforms"] == 1 else "seller"}
+    if m.find(class_="gform_wrapper"):
+        # Any other Gravity Form (contact, memories, milestones) becomes the site's contact form.
+        return {"t": "contactform"}
     if m.find(class_="wpmtst-testimonial"):
         items = []
         for t in m.find_all(class_="wpmtst-testimonial"):
@@ -267,7 +274,7 @@ def module(m):
     if out and bg_of(m):
         out["bg"] = bg_of(m)
     look = CUR.get("looks", {}).get(live_key(m))
-    if out and look and out["t"] in ("text", "blurb", "heading", "counter", "toggle", "button", "cta", "testimonial", "image"):
+    if out and look and out["t"] in ("text", "blurb", "heading", "counter", "toggle", "button", "cta", "testimonial", "image", "divider"):
         out["look"] = look
     if out and out["t"] == "cta" and not out.get("bg"):
         name = re.sub(r"\s+", " ", BeautifulSoup(out.get("html") or "", "html.parser").get_text(" ", strip=True)).lower()
@@ -397,6 +404,8 @@ def column(col):
             if mod:
                 items.append(mod)
     out = {"w": w, "items": items}
+    if has(col, "de-inline-buttons") or has(col, "leftside-inline-buttons"):
+        out["inline"] = True
     if look:
         out["look"] = look
     mc = metric(col)
@@ -442,11 +451,69 @@ def section(sec):
                 c.pop("px", None)
             rows.append(r)
     # specialty sections hold columns directly under one row
-    return {"rows": rows} if rows else None
+    if rows:
+        return {"rows": rows}
+    ms = metric(sec)
+    if ms and ms["w"] and ms["h"] and not hidden(sec):
+        return {"rows": [], "gap": ms["h"]}  # an empty section the live page keeps as spacing
+    return None
+
+def items_in_order(doc):
+    def walk(items):
+        for it in items:
+            if it.get("t") == "row":
+                for c in it["cols"]:
+                    yield from walk(c["items"])
+            else:
+                yield it
+    for sec in doc["sections"]:
+        for r in sec["rows"]:
+            for c in r["cols"]:
+                yield from walk(c["items"])
+
+def one_h1(doc):
+    """Every page gets exactly one h1, as the live pages' SEO intends: the banner or hero title when
+    there is one, else the first level-1 heading. Later h1s become h2 with the h1 look (as-h1); a page
+    with none gets its first heading promoted, keeping its look (as-h2...as-h4)."""
+    items = list(items_in_order(doc))
+    has = bool(doc.get("banner")) or any(it.get("t") == "hero" and (it.get("title") or it.get("lead")) for it in items)
+    def fix_html(h):
+        nonlocal has
+        def rep(m):
+            nonlocal has
+            if not has:
+                has = True
+                return m.group(0)
+            return m.group(0).replace("<h1", '<h2 class="as-h1"', 1).replace("</h1>", "</h2>")
+        return re.sub(r"<h1\b[^>]*>[\s\S]*?</h1>", rep, h)
+    for it in items:
+        if it.get("t") == "heading" and it.get("level") == 1:
+            if has:
+                it["level"], it["as"] = 2, 1
+            has = True
+        elif isinstance(it.get("html"), str) and "<h1" in it["html"]:
+            it["html"] = fix_html(it["html"])
+    if has:
+        return
+    for it in items:
+        if it.get("t") == "heading":
+            it["as"], it["level"] = it.get("level", 2), 1
+            return
+        h = it.get("html")
+        if isinstance(h, str):
+            m = re.search(r"<(h[2-4])\b([^>]*)>([\s\S]*?)</\1>", h)
+            if m:
+                it["html"] = h[: m.start()] + f'<h1 class="as-{m.group(1)}"{m.group(2)}>{m.group(3)}</h1>' + h[m.end():]
+                return
 
 def convert(html):
     soup = BeautifulSoup(html, "html.parser")
     secs = [s for s in soup.find_all(class_="et_pb_section") if not s.find_parent(class_="et_pb_section")]
+    seen, dup = set(), set()
+    for el in soup.find_all(class_=re.compile(r"^et_pb_(section|row|column)_\d+$")):
+        k = live_key(el)
+        (dup if k in seen else seen).add(k)
+    CUR["dupkeys"] = dup
     out = []
     for s in secs:
         sec = section(s)
@@ -456,12 +523,16 @@ def convert(html):
                 sec["id"] = anchor
             if hidden(s):
                 sec["hide"] = hidden(s)
+            if has(s, "popup"):
+                sec["popup"] = True
             sl = CUR.get("looks", {}).get(live_key(s), {}).get("m")
             if sl:
                 sec["look"] = sl
             ms = metric(s)
             if ms and ms["w"]:
                 sec["pad"] = [ms["p"][0], ms["p"][2]]
+                if sec.get("full") and ms["h"]:
+                    sec["h"] = ms["h"]  # fullwidth headers keep the live height
                 if ms["bs"] not in ("auto", "cover", "cover, cover") or ms["bp"] not in ("50% 50%", "50% 50%, 50% 50%"):
                     sec["bgfit"] = [ms["bs"].split(",")[-1].strip(), ms["bp"].split(",")[-1].strip()]
             if bg_of(s):
@@ -521,8 +592,9 @@ def main():
             CUR["grad"] = h.get("grad", {})
             CUR["box"] = h.get("box", {})
             CUR["restbase"] = CUR["livebase"] = {}
-            banner = "et_pb_post_title_0_tb_header" in full
-            bare = "page-template-page-template-blank" in full
+            banner = bool(re.search(r"class=\"[^\"]*\bet_pb_post_title_0_tb_header\b", full))
+            body = re.search(r"<body[^>]*>", full)
+            bare = bool(body and "page-template-page-template-blank" in body.group(0))
         else:
             html = p["content"]["rendered"]
             CUR["grad"] = CUR["box"] = None
@@ -539,6 +611,7 @@ def main():
             doc["bare"] = True  # WordPress "blank page" template: no site header or footer
         if banner:
             doc["banner"] = "https://sancarloslife.com/wp-content/uploads/san-carlos-ca-bay-area.png"
+        one_h1(doc)
         (OUT / f"{slug}.json").write_text(json.dumps(doc, ensure_ascii=False, indent=1))
         kinds = {}
         def walk(items):

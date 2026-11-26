@@ -12,10 +12,13 @@ GCID = {
     "00616bee": "#666666", "7bd3d264": "#008080", "39f79205": "#1a93a3", "a4bc79a9": "#d7e9e9",
     "9e34f3a0": "#f7f7ef", "4e9ddfa3": "#f7f7ef", "7ead45bc": "#a5cfe3", "76bb4047": "#ffffff",
     "3a8627e5": "#30afc0", "45d45c1f": "#217a86", "52bc4490": "#e7f6fc", "48c6d303": "#00aeae",
+    "85d64280": "#edfaf6", "fc67404b": "rgba(165,207,227,0.38)", "1a39571b": "#0b604f", "46c66f97": "#f7f7ef",
+    "384b2ae5": "#f7f7ef", "1353bd34": "rgba(50,141,252,0.21)", "1a71b434": "#45b08c", "42c7d67c": "#ddffe7",
+    "7dfa9a04": "#fcfcfc", "edc76cb8": "#282828", "d6c6cac6": "#0198c6",
     "link-col": "#217a86", "primary-": "#66b2b2", "heading-": "#666666", "body-col": "#666666",
 }
 
-TARGET = re.compile(r"^\.et_pb_(text|blurb|heading|number_counter|button|toggle|accordion|column|row|section|cta|testimonial|blog|image)_(\d+)(?:\.et_pb_[a-z_]+)*(?:\s+(.*))?$")
+TARGET = re.compile(r"^\.et_pb_(text|blurb|heading|number_counter|button|toggle|accordion|column|row|section|cta|testimonial|blog|image|divider)_(\d+)(?:\.et_pb_[a-z_]+)*(?:\s+(.*))?$")
 
 
 def _rgb(v):
@@ -46,10 +49,14 @@ PALETTE = {
     "wp-blue": (165, 207, 227), "wp-mint": (102, 178, 178), "wp-sea": (48, 175, 192), "wp-aqua": (0, 174, 174),
     "wp-cyan": (26, 147, 163), "wp-teal": (33, 122, 134), "wp-link": (0, 128, 128), "wp-ink": (51, 51, 51),
     "wp-gray": (102, 102, 102), "wp-black": (17, 17, 17),
+    "wp-foam": (237, 250, 246), "wp-ice": (212, 231, 254), "wp-haze": (221, 237, 244), "wp-mintpale": (221, 255, 231),
+    "wp-jade": (69, 176, 140), "wp-ocean": (1, 152, 198), "wp-charcoal": (40, 40, 40), "wp-snow": (252, 252, 252),
+    "wp-forest": (11, 96, 79),
 }
 # Text colors that fail WCAG AA on white become the nearest one that passes.
 DARKER = {"wp-mint": "wp-link", "wp-sea": "wp-link", "wp-aqua": "wp-link", "wp-cyan": "wp-link", "wp-blue": "wp-teal",
-          "wp-sky": "wp-gray", "wp-pale": "wp-gray", "wp-sand": "wp-gray"}
+          "wp-sky": "wp-gray", "wp-pale": "wp-gray", "wp-sand": "wp-gray", "wp-jade": "wp-forest", "wp-ocean": "wp-teal",
+          "wp-foam": "wp-gray", "wp-ice": "wp-gray", "wp-haze": "wp-gray", "wp-mintpale": "wp-gray"}
 
 
 def _lum(rgb):
@@ -139,6 +146,10 @@ def rules(css):
                 k, v = decl.split(":", 1)
                 props[k.strip().lower()] = v.strip()
         for s in sel.split(","):
+            # Divi prefixes some rules with the layout scope (".et-l--post>.et_builder_inner_content
+            # .et_pb_section.et_pb_section_7"); reduce those to the module's own class.
+            s = re.sub(r"^\.et-l--post\s*>\s*\.et_builder_inner_content\s+", "", s.strip())
+            s = re.sub(r"^\.et_pb_(section|row|column)\.(et_pb_\1_\d+)", r".\2", s)
             m = TARGET.match(s.strip())
             if m:
                 p = part(m.group(3))
@@ -160,6 +171,8 @@ def looks(css):
                 d["w"] = v.replace("!important", "")
             elif k == "color" and color_token(v):
                 d["c"] = color_token(v)
+            elif k == "line-height" and re.match(r"\s*[\d.]+(em|px)?\s*(!important)?\s*$", v):
+                d["lh"] = v.replace("!important", "").strip()
             elif k == "text-transform":
                 d["tt"] = v.replace("!important", "")
             elif k == "text-align" and v.replace("!important", "") in ("center", "right", "left"):
@@ -182,12 +195,21 @@ def looks(css):
                 d.setdefault("pad", {})[k[8]] = px(v)
             elif k == "margin-top" and p == "m" and re.match(r"\s*-\d", v):
                 d["mt"] = -round(float(re.match(r"\s*-([\d.]+)", v).group(1)))
-            elif k == "width" and p == "m" and px(v) and key.startswith("et_pb_image_"):
+            elif k in ("width", "max-width") and p == "m" and px(v) and key.startswith("et_pb_image_"):
                 d["wpx"] = px(v)
+            elif k == "width" and p == "m" and key.startswith("et_pb_divider_") and re.match(r"\s*[\d.]+%", v):
+                d["dw"] = float(re.match(r"\s*([\d.]+)%", v).group(1))
+            elif k in ("height", "min-height") and p == "m" and px(v) and key.startswith("et_pb_row_"):
+                d["minh"] = max(d.get("minh", 0), px(v))  # fixed-height rows (photo bands)
+            elif k == "background-blend-mode" and p == "m" and v.replace("!important", "").strip() != "normal":
+                d["blend"] = v.replace("!important", "").strip()
             elif k == "border-radius" and px(v):
                 d["r"] = px(v)
             elif k == "box-shadow" and "none" not in v:
                 d["sh"] = 1
+    # Section shape masks (Divi "background mask"): an SVG drawn over the section's photo.
+    for key, q, url in re.findall(r"\.(et_pb_section_\d+)\s*>\s*\.et_pb_background_mask\{background-image:url\((\"|')(data:image/svg\+xml;utf8,.*?)\2\)", desk):
+        out.setdefault(key, {}).setdefault("m", {})["mask"] = url
     # Paragraph rules: their color becomes "pc" (the theme colors <p> itself); the rest joins "b".
     for parts in out.values():
         pp = parts.pop("p", None)

@@ -13,18 +13,20 @@
        "items": [
         {
          "t": "text",
-         "html": "<h1 style=\"text-align: center;\"><span style=\"color: #0c0c0c;\">Parks &amp; Trails</span></h1>",
+         "html": "<h2 class=\"as-h1\" style=\"text-align: center;\"><span style=\"color: #0c0c0c;\">Parks &amp; Trails</span></h2>",
          "look": {
           "h2": {
            "f": "label",
            "tt": "uppercase",
-           "s": 36
+           "s": 36,
+           "lh": "1.5em"
           },
           "b": {
            "f": "raleway-real",
            "w": "400",
            "c": "white",
            "s": 77,
+           "lh": "1em",
            "ps": 80
           },
           "h1": {
@@ -44,6 +46,7 @@
     "desktop"
    ],
    "look": {
+    "bg": "wp-sky",
     "pad": {
      "t": 28,
      "b": 14
@@ -86,7 +89,8 @@
    "pad": [
     0,
     0
-   ]
+   ],
+   "h": 296
   },
   {
    "rows": [
@@ -132,6 +136,7 @@
                "w": "400",
                "c": "wp-gray",
                "s": 35,
+               "lh": "1em",
                "ps": 35
               },
               "h2": {
@@ -155,7 +160,8 @@
              "html": "<p>If you're an athletic person and you love the outdoors, or if you're simply looking for a nearby place to have your daily exercise routines, San Carlos has dozens of recreational facilities and fun hiking trails to explore.   </p>",
              "look": {
               "b": {
-               "s": 17
+               "s": 17,
+               "lh": "1.8em"
               }
              }
             }
@@ -207,7 +213,8 @@
                "f": "label",
                "w": "400",
                "c": "wp-black",
-               "s": 35
+               "s": 35,
+               "lh": "1em"
               }
              }
             },
@@ -237,7 +244,8 @@
                "f": "label",
                "w": "400",
                "c": "wp-gray",
-               "s": 35
+               "s": 35,
+               "lh": "1em"
               }
              }
             },
@@ -265,6 +273,7 @@
    ],
    "id": "start",
    "look": {
+    "bg": "white",
     "mt": -90
    },
    "pad": [
@@ -365,6 +374,20 @@
    ]
   },
   {
+   "rows": [],
+   "gap": 32,
+   "look": {
+    "pad": {
+     "t": 8,
+     "b": 3
+    }
+   },
+   "pad": [
+    8,
+    3
+   ]
+  },
+  {
    "rows": [
     {
      "cols": [
@@ -379,7 +402,8 @@
            "f": "label",
            "w": "400",
            "c": "wp-black",
-           "s": 35
+           "s": 35,
+           "lh": "1em"
           }
          }
         },
@@ -471,7 +495,12 @@
        "w": "4/4",
        "items": [
         {
-         "t": "divider"
+         "t": "divider",
+         "look": {
+          "m": {
+           "dw": 77.0
+          }
+         }
         }
        ],
        "pct": 100.0
@@ -518,7 +547,8 @@
            "f": "label",
            "w": "400",
            "c": "wp-black",
-           "s": 35
+           "s": 35,
+           "lh": "1em"
           }
          }
         },
@@ -630,7 +660,12 @@
        "w": "4/4",
        "items": [
         {
-         "t": "divider"
+         "t": "divider",
+         "look": {
+          "m": {
+           "dw": 77.0
+          }
+         }
         }
        ],
        "pct": 100.0
@@ -677,7 +712,8 @@
            "f": "label",
            "w": "400",
            "c": "wp-black",
-           "s": 35
+           "s": 35,
+           "lh": "1em"
           }
          }
         },
@@ -801,7 +837,12 @@
        "w": "4/4",
        "items": [
         {
-         "t": "divider"
+         "t": "divider",
+         "look": {
+          "m": {
+           "dw": 77.0
+          }
+         }
         }
        ],
        "pct": 100.0
@@ -848,7 +889,8 @@
            "f": "label",
            "w": "400",
            "c": "wp-black",
-           "s": 35
+           "s": 35,
+           "lh": "1em"
           }
          }
         },
@@ -948,7 +990,12 @@
        "w": "4/4",
        "items": [
         {
-         "t": "divider"
+         "t": "divider",
+         "look": {
+          "m": {
+           "dw": 77.0
+          }
+         }
         }
        ],
        "pct": 100.0
@@ -995,7 +1042,8 @@
            "f": "label",
            "w": "400",
            "c": "wp-black",
-           "s": 35
+           "s": 35,
+           "lh": "1em"
           }
          }
         },
@@ -1083,7 +1131,12 @@
        "w": "4/4",
        "items": [
         {
-         "t": "divider"
+         "t": "divider",
+         "look": {
+          "m": {
+           "dw": 77.0
+          }
+         }
         }
        ],
        "pct": 100.0
@@ -1130,7 +1183,8 @@
            "f": "label",
            "w": "400",
            "c": "wp-black",
-           "s": 35
+           "s": 35,
+           "lh": "1em"
           }
          }
         },
@@ -1226,7 +1280,12 @@
        "w": "4/4",
        "items": [
         {
-         "t": "divider"
+         "t": "divider",
+         "look": {
+          "m": {
+           "dw": 77.0
+          }
+         }
         }
        ],
        "pct": 100.0
@@ -1273,7 +1332,8 @@
            "f": "label",
            "w": "400",
            "c": "wp-black",
-           "s": 35
+           "s": 35,
+           "lh": "1em"
           }
          }
         },
@@ -1361,7 +1421,12 @@
        "w": "4/4",
        "items": [
         {
-         "t": "divider"
+         "t": "divider",
+         "look": {
+          "m": {
+           "dw": 77.0
+          }
+         }
         }
        ],
        "look": {
@@ -1420,7 +1485,8 @@
            "f": "label",
            "w": "400",
            "c": "wp-black",
-           "s": 35
+           "s": 35,
+           "lh": "1em"
           }
          }
         },
@@ -1508,7 +1574,12 @@
        "w": "4/4",
        "items": [
         {
-         "t": "divider"
+         "t": "divider",
+         "look": {
+          "m": {
+           "dw": 77.0
+          }
+         }
         }
        ],
        "pct": 100.0
@@ -1555,7 +1626,8 @@
            "f": "label",
            "w": "400",
            "c": "wp-black",
-           "s": 35
+           "s": 35,
+           "lh": "1em"
           }
          }
         },
@@ -1643,7 +1715,12 @@
        "w": "4/4",
        "items": [
         {
-         "t": "divider"
+         "t": "divider",
+         "look": {
+          "m": {
+           "dw": 77.0
+          }
+         }
         }
        ],
        "pct": 100.0
@@ -1690,7 +1767,8 @@
            "f": "label",
            "w": "400",
            "c": "wp-black",
-           "s": 35
+           "s": 35,
+           "lh": "1em"
           }
          }
         },
@@ -1794,7 +1872,12 @@
        "w": "4/4",
        "items": [
         {
-         "t": "divider"
+         "t": "divider",
+         "look": {
+          "m": {
+           "dw": 77.0
+          }
+         }
         }
        ],
        "look": {
@@ -1853,7 +1936,8 @@
            "f": "label",
            "w": "400",
            "c": "wp-black",
-           "s": 35
+           "s": 35,
+           "lh": "1em"
           }
          }
         },
@@ -1949,7 +2033,12 @@
        "w": "4/4",
        "items": [
         {
-         "t": "divider"
+         "t": "divider",
+         "look": {
+          "m": {
+           "dw": 77.0
+          }
+         }
         }
        ],
        "pct": 100.0
@@ -1996,7 +2085,8 @@
            "f": "label",
            "w": "400",
            "c": "wp-black",
-           "s": 35
+           "s": 35,
+           "lh": "1em"
           }
          }
         },
@@ -2104,7 +2194,12 @@
        "w": "4/4",
        "items": [
         {
-         "t": "divider"
+         "t": "divider",
+         "look": {
+          "m": {
+           "dw": 77.0
+          }
+         }
         }
        ],
        "pct": 100.0
@@ -2151,7 +2246,8 @@
            "f": "label",
            "w": "400",
            "c": "wp-black",
-           "s": 35
+           "s": 35,
+           "lh": "1em"
           }
          }
         },
@@ -2235,7 +2331,12 @@
        "w": "4/4",
        "items": [
         {
-         "t": "divider"
+         "t": "divider",
+         "look": {
+          "m": {
+           "dw": 77.0
+          }
+         }
         }
        ],
        "pct": 100.0
@@ -2282,7 +2383,8 @@
            "f": "label",
            "w": "400",
            "c": "wp-black",
-           "s": 35
+           "s": 35,
+           "lh": "1em"
           }
          }
         },
@@ -2394,7 +2496,12 @@
        "w": "4/4",
        "items": [
         {
-         "t": "divider"
+         "t": "divider",
+         "look": {
+          "m": {
+           "dw": 77.0
+          }
+         }
         }
        ],
        "pct": 100.0
@@ -2441,7 +2548,8 @@
            "f": "label",
            "w": "400",
            "c": "wp-black",
-           "s": 35
+           "s": 35,
+           "lh": "1em"
           }
          }
         },
@@ -2537,7 +2645,12 @@
        "w": "4/4",
        "items": [
         {
-         "t": "divider"
+         "t": "divider",
+         "look": {
+          "m": {
+           "dw": 77.0
+          }
+         }
         }
        ],
        "pct": 100.0
@@ -2584,7 +2697,8 @@
            "f": "label",
            "w": "400",
            "c": "wp-black",
-           "s": 35
+           "s": 35,
+           "lh": "1em"
           }
          }
         },
@@ -2701,14 +2815,20 @@
          }
         },
         {
-         "t": "divider"
+         "t": "divider",
+         "look": {
+          "m": {
+           "dw": 50.0
+          }
+         }
         },
         {
          "t": "text",
          "html": "<p><span>Seek people who will put their full effort into representing your interests, treat you like a person and not a transaction, and experts who are well-respected in their profession. </span></p>\n<p><span>With over 30 years of combined experience and 95% of their clients coming from referrals, Mark and Viv take great pride and joy in exceeding your expectations.</span></p>",
          "look": {
           "b": {
-           "s": 17
+           "s": 17,
+           "lh": "1.9em"
           }
          }
         },
@@ -2731,6 +2851,9 @@
      ]
     }
    ],
+   "look": {
+    "bg": "wp-foam"
+   },
    "pad": [
     55,
     55
@@ -2791,6 +2914,9 @@
      ]
     }
    ],
+   "look": {
+    "bg": "wp-sand"
+   },
    "pad": [
     55,
     55
@@ -2822,7 +2948,8 @@
            "f": "label",
            "w": "400",
            "c": "wp-black",
-           "s": 35
+           "s": 35,
+           "lh": "1em"
           },
           "m": {
            "ta": "center"
@@ -2868,7 +2995,7 @@
                "s": 26
               },
               "h1": {
-               "c": "wp-gray"
+               "c": "wp-forest"
               }
              }
             },
@@ -2911,7 +3038,7 @@
                "s": 26
               },
               "h1": {
-               "c": "wp-gray"
+               "c": "wp-forest"
               }
              }
             },
@@ -2954,6 +3081,10 @@
     }
    ],
    "id": "scprd",
+   "look": {
+    "bg": "wp-sand",
+    "blend": "overlay"
+   },
    "pad": [
     55,
     55
@@ -2965,6 +3096,5 @@
    "bg": "https://sancarloslife.com/wp-content/uploads/2022/06/filoli-gardens-6.jpg",
    "veil": "none"
   }
- ],
- "bare": true
+ ]
 }

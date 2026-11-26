@@ -13,18 +13,20 @@
        "items": [
         {
          "t": "text",
-         "html": "<h1 style=\"text-align: center;\"><span style=\"color: #0c0c0c;\">Viv &amp; Mark</span></h1>",
+         "html": "<h2 class=\"as-h1\" style=\"text-align: center;\"><span style=\"color: #0c0c0c;\">Viv &amp; Mark</span></h2>",
          "look": {
           "h2": {
            "f": "label",
            "tt": "uppercase",
-           "s": 36
+           "s": 36,
+           "lh": "1.5em"
           },
           "b": {
            "f": "raleway-real",
            "w": "400",
            "c": "white",
            "s": 77,
+           "lh": "1em",
            "ps": 80
           },
           "h1": {
@@ -44,6 +46,7 @@
     "desktop"
    ],
    "look": {
+    "bg": "wp-sky",
     "pad": {
      "t": 28,
      "b": 14
@@ -88,7 +91,8 @@
    "pad": [
     0,
     0
-   ]
+   ],
+   "h": 344
   },
   {
    "rows": [
@@ -136,11 +140,21 @@
              }
             },
             {
-             "t": "divider"
+             "t": "divider",
+             "look": {
+              "m": {
+               "dw": 40.0
+              }
+             }
             },
             {
              "t": "text",
-             "html": "<h4>Mark Martinho and Vivienne Kelvin are <span>among the best Realtor teams in San Carlos CA and </span>the co-owners of Vabrato, a top real estate brokerage serving San Carlos CA in Silicon Valley.</h4>\n<p>With over 30 years of combined experience and 95% of their clients coming from referrals, Mark and Viv take great pride and joy in exceeding your expectations. They achieve this by carefully listening to your unique needs and creating custom solutions to achieve your goals.</p>\n<p>Mark and Viv provide clients in San Mateo and Santa Clara Counties with quality and flexible professional real estate assistance.</p>"
+             "html": "<h4>Mark Martinho and Vivienne Kelvin are <span>among the best Realtor teams in San Carlos CA and </span>the co-owners of Vabrato, a top real estate brokerage serving San Carlos CA in Silicon Valley.</h4>\n<p>With over 30 years of combined experience and 95% of their clients coming from referrals, Mark and Viv take great pride and joy in exceeding your expectations. They achieve this by carefully listening to your unique needs and creating custom solutions to achieve your goals.</p>\n<p>Mark and Viv provide clients in San Mateo and Santa Clara Counties with quality and flexible professional real estate assistance.</p>",
+             "look": {
+              "b": {
+               "lh": "1.5em"
+              }
+             }
             },
             {
              "t": "button",
@@ -158,6 +172,7 @@
    ],
    "id": "meetvabrato",
    "look": {
+    "bg": "wp-sand",
     "mt": -277,
     "pad": {
      "t": 61
@@ -177,11 +192,12 @@
        "items": [
         {
          "t": "text",
-         "html": "<h1 style=\"text-align: center;\"><span class=\"blue\">YOUR LOCAL SAN CARLOS</span> REAL ESTATE EXPERTS</h1>",
+         "html": "<h2 class=\"as-h1\" style=\"text-align: center;\"><span class=\"blue\">YOUR LOCAL SAN CARLOS</span> REAL ESTATE EXPERTS</h2>",
          "look": {
           "h1": {
            "f": "heading",
-           "s": 39
+           "s": 39,
+           "lh": "1.25em"
           },
           "h3": {
            "s": 39,
@@ -263,7 +279,8 @@
            "f": "oswald-real",
            "w": "400",
            "tt": "uppercase",
-           "s": 25
+           "s": 25,
+           "lh": "1.25em"
           }
          }
         },
@@ -302,7 +319,8 @@
            "f": "oswald-real",
            "w": "400",
            "tt": "uppercase",
-           "s": 25
+           "s": 25,
+           "lh": "1.25em"
           }
          }
         },
@@ -341,7 +359,8 @@
            "f": "oswald-real",
            "w": "400",
            "tt": "uppercase",
-           "s": 25
+           "s": 25,
+           "lh": "1.25em"
           }
          }
         },
@@ -372,7 +391,8 @@
            "f": "oswald-real",
            "w": "400",
            "tt": "uppercase",
-           "s": 25
+           "s": 25,
+           "lh": "1.25em"
           },
           "m": {
            "pad": {
@@ -432,7 +452,8 @@
            "f": "oswald-real",
            "w": "400",
            "tt": "uppercase",
-           "s": 25
+           "s": 25,
+           "lh": "1.25em"
           }
          }
         },
@@ -471,7 +492,8 @@
            "f": "oswald-real",
            "w": "400",
            "tt": "uppercase",
-           "s": 25
+           "s": 25,
+           "lh": "1.25em"
           }
          }
         },
@@ -510,7 +532,8 @@
            "f": "oswald-real",
            "w": "400",
            "tt": "uppercase",
-           "s": 25
+           "s": 25,
+           "lh": "1.25em"
           }
          }
         },
@@ -541,7 +564,8 @@
            "f": "oswald-real",
            "w": "400",
            "tt": "uppercase",
-           "s": 25
+           "s": 25,
+           "lh": "1.25em"
           },
           "m": {
            "pad": {
@@ -613,12 +637,18 @@
          "html": "<p>Broker Associate / Partner/ SRES/ Interior Designer</p>",
          "look": {
           "b": {
-           "s": 21
+           "s": 21,
+           "lh": "1.5em"
           }
          }
         },
         {
-         "t": "divider"
+         "t": "divider",
+         "look": {
+          "m": {
+           "dw": 40.0
+          }
+         }
         },
         {
          "t": "text",
@@ -728,12 +758,18 @@
          "html": "<p>Broker / Partner/ J.D./ General Contractor</p>",
          "look": {
           "b": {
-           "s": 21
+           "s": 21,
+           "lh": "1.5em"
           }
          }
         },
         {
-         "t": "divider"
+         "t": "divider",
+         "look": {
+          "m": {
+           "dw": 40.0
+          }
+         }
         },
         {
          "t": "text",
@@ -790,6 +826,14 @@
      ]
     }
    ],
+   "pad": [
+    55,
+    55
+   ]
+  },
+  {
+   "rows": [],
+   "gap": 165,
    "pad": [
     55,
     55
@@ -989,7 +1033,8 @@
                "f": "oswald-real",
                "w": "400",
                "tt": "uppercase",
-               "s": 25
+               "s": 25,
+               "lh": "1.25em"
               }
              }
             }
@@ -1074,7 +1119,8 @@
                "f": "oswald-real",
                "w": "400",
                "tt": "uppercase",
-               "s": 25
+               "s": 25,
+               "lh": "1.25em"
               },
               "m": {
                "pad": {
@@ -1088,9 +1134,7 @@
              }
             },
             {
-             "t": "embed",
-             "src": "about:blank",
-             "title": "This iframe contains the logic required to handle Ajax powered Gravity Forms."
+             "t": "contactform"
             }
            ]
           }
@@ -1111,6 +1155,5 @@
     55
    ]
   }
- ],
- "bare": true
+ ]
 }

@@ -18,7 +18,8 @@
           "h2": {
            "f": "label",
            "tt": "uppercase",
-           "s": 36
+           "s": 36,
+           "lh": "1.5em"
           }
          }
         },
@@ -381,7 +382,7 @@
            "s": 26
           },
           "h1": {
-           "c": "wp-gray"
+           "c": "wp-forest"
           }
          }
         }
@@ -411,7 +412,7 @@
            }
           },
           "h1": {
-           "c": "wp-gray"
+           "c": "wp-forest"
           },
           "b": {
            "f": "label",
@@ -447,7 +448,7 @@
            }
           },
           "h1": {
-           "c": "wp-gray"
+           "c": "wp-forest"
           },
           "b": {
            "f": "label",
@@ -483,7 +484,7 @@
            }
           },
           "h1": {
-           "c": "wp-gray"
+           "c": "wp-forest"
           },
           "b": {
            "f": "label",
@@ -534,7 +535,7 @@
                }
               },
               "h1": {
-               "c": "wp-gray"
+               "c": "wp-forest"
               },
               "b": {
                "f": "label",
@@ -553,6 +554,7 @@
                "w": "400",
                "c": "wp-gray",
                "s": 50,
+               "lh": "1em",
                "ps": 35
               },
               "h2": {
@@ -643,7 +645,7 @@
                }
               },
               "h1": {
-               "c": "wp-gray"
+               "c": "wp-forest"
               },
               "b": {
                "f": "label",
@@ -662,6 +664,7 @@
                "w": "400",
                "c": "wp-gray",
                "s": 50,
+               "lh": "1em",
                "ps": 35
               }
              }
@@ -908,7 +911,7 @@
            }
           },
           "h1": {
-           "c": "wp-gray"
+           "c": "wp-forest"
           },
           "b": {
            "f": "label",
@@ -927,6 +930,7 @@
            "w": "400",
            "c": "wp-gray",
            "s": 50,
+           "lh": "1em",
            "ps": 35
           }
          }
@@ -992,7 +996,8 @@
            "ta": "left",
            "f": "heading",
            "c": "white",
-           "s": 35
+           "s": 35,
+           "lh": "1.2em"
           },
           "m": {
            "pad": {
@@ -1005,6 +1010,7 @@
            "f": "heading",
            "c": "white",
            "s": 35,
+           "lh": "1.2em",
            "ta": "left"
           }
          }
@@ -1029,7 +1035,8 @@
            "ta": "left",
            "f": "heading",
            "c": "white",
-           "s": 35
+           "s": 35,
+           "lh": "1.2em"
           },
           "m": {
            "sh": 1,
@@ -1042,6 +1049,7 @@
            "f": "heading",
            "c": "white",
            "s": 35,
+           "lh": "1.2em",
            "ta": "left"
           }
          }
@@ -1066,12 +1074,14 @@
            "ta": "left",
            "f": "heading",
            "c": "white",
-           "s": 35
+           "s": 35,
+           "lh": "1.2em"
           },
           "h2": {
            "f": "heading",
            "c": "white",
            "s": 35,
+           "lh": "1.2em",
            "ta": "left"
           },
           "m": {
@@ -1103,7 +1113,8 @@
            "ta": "left",
            "f": "heading",
            "c": "white",
-           "s": 35
+           "s": 35,
+           "lh": "1.2em"
           },
           "m": {
            "sh": 1,
@@ -1116,6 +1127,7 @@
            "f": "heading",
            "c": "white",
            "s": 35,
+           "lh": "1.2em",
            "ta": "left"
           }
          }
@@ -1156,7 +1168,7 @@
          "html": "<h2><span style=\"color: #217a86;\">MAP OF SAN CARLOS CA</span></h2>",
          "look": {
           "h1": {
-           "c": "wp-gray"
+           "c": "wp-forest"
           },
           "b": {
            "f": "label",
@@ -1181,6 +1193,7 @@
            "w": "400",
            "c": "wp-gray",
            "s": 50,
+           "lh": "1em",
            "ps": 35
           }
          }
@@ -1274,12 +1287,14 @@
      ]
     }
    ],
+   "look": {
+    "bg": "wp-sand"
+   },
    "pad": [
     55,
     55
    ]
   }
  ],
- "bare": true,
  "banner": "https://sancarloslife.com/wp-content/uploads/san-carlos-ca-bay-area.png"
 }

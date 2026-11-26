@@ -21,6 +21,8 @@
   --scl-wp-teal: #217a86;
   --scl-wp-cyan: #1a93a3;
   --scl-wp-link: #008080;
+  /* Links inside text: a shade darker than #008080 so they pass AA on the sand and pale sections too. */
+  --scl-wp-link-text: #007373;
   --scl-wp-mint: #66b2b2;
   --scl-wp-sky: #d7e9e9;
   --scl-wp-ink: #333333;
@@ -40,6 +42,14 @@
   --scl-wp-hair: #eeeeee;
   --scl-wp-dark: #444444;
   --scl-wp-forest: #0b604f;
+  --scl-wp-foam: #edfaf6;
+  --scl-wp-ice: #d4e7fe;
+  --scl-wp-haze: #ddedf4;
+  --scl-wp-mintpale: #ddffe7;
+  --scl-wp-jade: #45b08c;
+  --scl-wp-ocean: #0198c6;
+  --scl-wp-charcoal: #282828;
+  --scl-wp-snow: #fcfcfc;
   --scl-wp-field: #f0f4f7;
   --scl-wp-placeholder: #555555;
   --scl-wp-double: rgb(0 174 174 / 84%);
@@ -76,6 +86,14 @@
   --color-wp-hair: var(--scl-wp-hair);
   --color-wp-dark: var(--scl-wp-dark);
   --color-wp-forest: var(--scl-wp-forest);
+  --color-wp-foam: var(--scl-wp-foam);
+  --color-wp-ice: var(--scl-wp-ice);
+  --color-wp-haze: var(--scl-wp-haze);
+  --color-wp-mintpale: var(--scl-wp-mintpale);
+  --color-wp-jade: var(--scl-wp-jade);
+  --color-wp-ocean: var(--scl-wp-ocean);
+  --color-wp-charcoal: var(--scl-wp-charcoal);
+  --color-wp-snow: var(--scl-wp-snow);
   --color-wp-field: var(--scl-wp-field);
   --color-wp-placeholder: var(--scl-wp-placeholder);
   --color-wp-double: var(--scl-wp-double);
@@ -257,16 +275,37 @@
    which the old theme sets in Book Antiqua 39px capitals. Module looks (the --h*- variables) win. */
 .wp-look .divi-text { color: var(--b-c, var(--scl-wp-black)); }
 .wp-look .divi-look { color: var(--b-c, var(--scl-wp-black)); }
-.wp-look .divi-text a { color: var(--scl-wp-link); }
+.wp-look .divi-text a { color: var(--scl-wp-link-text); }
+/* Links stacked one per line (separated by <br>) get a 24px target (WCAG 2.5.8). */
+.wp-look .divi-text a:has(+ br), .wp-look .divi-text br + a { display: inline-block; min-height: 24px; }
 /* The old theme colors every paragraph #111 directly, so a module's own text color only reaches
    paragraphs when its stylesheet targets them (--pc). */
-.wp-look .divi-text p { color: var(--pc, var(--scl-wp-black)); }
-.wp-look .divi-text h1, .wp-look .divi-text h2, .wp-look .divi-text h4, .wp-look .divi-text h5, .wp-look .divi-text h6 { line-height: 1.5; padding-bottom: 10px; }
-.wp-look .divi-text h1 { font-family: var(--h1-f, var(--font-oswald-real)); font-size: var(--h1-s, 30px); font-weight: var(--h1-w, 500); color: var(--h1-c, var(--scl-wp-ink)); }
-.wp-look .divi-text h2 { font-family: var(--h2-f, var(--font-oswald-real)); font-size: var(--h2-s, 26px); font-weight: var(--h2-w, 500); color: var(--h2-c, var(--scl-wp-ink)); }
-.wp-look .divi-text h3 { font-family: var(--h3-f, var(--font-heading)); font-size: var(--h3-s, clamp(26px, 2.86vw, 39px)); font-weight: var(--h3-w, 400); color: var(--h3-c, var(--scl-wp-ink)); text-transform: var(--h3-tt, uppercase); letter-spacing: var(--h3-ls, normal); line-height: 1.2; padding-bottom: 10px; }
-.wp-look .divi-text h4 { font-family: var(--h4-f, var(--font-oswald-real)); font-size: var(--h4-s, 18px); font-weight: var(--h4-w, 500); color: var(--h4-c, var(--scl-wp-ink)); }
+.wp-look .divi-text p { color: var(--pc, var(--scl-wp-black)); padding-bottom: 1em; }
+.wp-look .divi-text p:last-of-type { padding-bottom: 0; }
+.wp-look .divi-text > * + * { margin-top: 0; }
+.wp-look .divi-text ul, .wp-look .divi-text ol { padding-bottom: 1em; }
+/* Divi's text line height (1.7em) unless the module sets its own. */
+.wp-look .divi-look, .wp-look .divi-look[style*="--b-s"] { line-height: var(--b-lh, 1.7em); }
+.wp-look .divi-text :is(h1, h2, h4, h5, h6) { line-height: 1.5; padding-bottom: 10px; }
+.wp-look .divi-text :is(h1:not([class*="as-h"]), .as-h1) { font-family: var(--h1-f, var(--font-oswald-real)); font-size: var(--h1-s, 30px); font-weight: var(--h1-w, 500); color: var(--h1-c, var(--scl-wp-ink)); }
+.wp-look .divi-text :is(h2:not(.as-h1), h1.as-h2) { font-family: var(--h2-f, var(--font-oswald-real)); font-size: var(--h2-s, 26px); font-weight: var(--h2-w, 500); color: var(--h2-c, var(--scl-wp-ink)); }
+.wp-look .divi-text :is(h3, h1.as-h3) { font-family: var(--h3-f, var(--font-heading)); font-size: var(--h3-s, clamp(26px, 2.86vw, 39px)); font-weight: var(--h3-w, 400); color: var(--h3-c, var(--scl-wp-ink)); text-transform: var(--h3-tt, uppercase); letter-spacing: var(--h3-ls, normal); line-height: 1.2; padding-bottom: 10px; }
+.wp-look .divi-text :is(h4, h1.as-h4) { font-family: var(--h4-f, var(--font-oswald-real)); font-size: var(--h4-s, 18px); font-weight: var(--h4-w, 500); color: var(--h4-c, var(--scl-wp-ink)); }
 .wp-look .divi-text h5, .wp-look .divi-text h6 { font-family: var(--h5-f, var(--font-oswald-real)); font-size: var(--h5-s, 16px); font-weight: 500; color: var(--h5-c, var(--scl-wp-ink)); }
+/* One h1 per page: extra level-1 headings from the WordPress layouts become h2 with the h1 look
+   (class as-h1); a page without one gets its first heading as h1 keeping its own look (as-h2…as-h4). */
+.wp-look .divi-text h1.as-h3 { line-height: 1.2; padding-bottom: 10px; }
+
+/* Text colored for a white page inside the teal sidebars (the live #999 notes) turns white so it can be read. */
+.wp-look .on-dark .divi-text [style*="color"] { color: var(--scl-white) !important; }
+
+/* Divi columns marked "inline buttons": the buttons sit side by side, centered. */
+.wp-look .inline-btns { text-align: center; }
+.wp-look .inline-btns > .btn-item { display: inline-block; margin: 14px !important; }
+
+/* Divi popups (History's "Add to history" form) open when their link (#id) is followed. */
+.wp-popup:not(:target) { display: none; }
+
 /* Landing pages built on WordPress's blank template show no site header or footer. */
 body:has(.wp-bare) #site-header, body:has(.wp-bare) #site-footer { display: none; }
 

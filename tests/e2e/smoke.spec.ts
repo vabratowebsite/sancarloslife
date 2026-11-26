@@ -71,7 +71,7 @@ test("pages get a trailing slash; unknown pages are 404 with search", async ({ p
   expect(res.headers().location).toMatch(/\/events\/$/);
   const nf = await page.goto("/this-page-does-not-exist/");
   expect(nf?.status()).toBe(404);
-  await expect(page.getByRole("search")).toBeVisible();
+  await expect(page.getByRole("main").getByRole("search")).toBeVisible();
 });
 
 test("public pages send security headers", async ({ request }) => {

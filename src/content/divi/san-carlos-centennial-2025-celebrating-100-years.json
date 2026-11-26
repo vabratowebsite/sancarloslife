@@ -31,6 +31,7 @@
            "f": "raleway-real",
            "c": "wp-black",
            "s": 77,
+           "lh": "1.1em",
            "ta": "center",
            "ps": 42
           },
@@ -38,6 +39,7 @@
            "f": "raleway-real",
            "c": "wp-black",
            "s": 77,
+           "lh": "1.1em",
            "ta": "center",
            "ps": 42
           },
@@ -45,6 +47,7 @@
            "f": "raleway-real",
            "c": "wp-black",
            "s": 77,
+           "lh": "1.1em",
            "ta": "center",
            "ps": 42
           },
@@ -52,6 +55,7 @@
            "f": "raleway-real",
            "c": "wp-black",
            "s": 77,
+           "lh": "1.1em",
            "ta": "center",
            "ps": 42
           },
@@ -59,6 +63,7 @@
            "f": "raleway-real",
            "c": "wp-black",
            "s": 77,
+           "lh": "1.1em",
            "ta": "center",
            "ps": 42
           },
@@ -66,6 +71,7 @@
            "f": "raleway-real",
            "c": "wp-black",
            "s": 77,
+           "lh": "1.1em",
            "ta": "center",
            "ps": 42
           }
@@ -129,6 +135,8 @@
     }
    ],
    "look": {
+    "bg": "wp-sand",
+    "blend": "screen",
     "pad": {
      "t": 0,
      "b": 4
@@ -358,7 +366,12 @@
          }
         },
         {
-         "t": "divider"
+         "t": "divider",
+         "look": {
+          "m": {
+           "dw": 40.0
+          }
+         }
         },
         {
          "t": "text",
@@ -410,7 +423,12 @@
          }
         },
         {
-         "t": "divider"
+         "t": "divider",
+         "look": {
+          "m": {
+           "dw": 40.0
+          }
+         }
         },
         {
          "t": "text",
@@ -432,6 +450,7 @@
          "href": "#shareaphoto"
         }
        ],
+       "inline": true,
        "pct": 100.0
       }
      ],
@@ -496,6 +515,9 @@
            "ta": "center"
           }
          }
+        },
+        {
+         "t": "contactform"
         }
        ],
        "look": {
@@ -595,7 +617,12 @@
          }
         },
         {
-         "t": "divider"
+         "t": "divider",
+         "look": {
+          "m": {
+           "dw": 40.0
+          }
+         }
         }
        ],
        "pct": 100.0
@@ -798,7 +825,12 @@
          }
         },
         {
-         "t": "divider"
+         "t": "divider",
+         "look": {
+          "m": {
+           "dw": 40.0
+          }
+         }
         }
        ],
        "pct": 100.0
@@ -911,7 +943,12 @@
          }
         },
         {
-         "t": "divider"
+         "t": "divider",
+         "look": {
+          "m": {
+           "dw": 40.0
+          }
+         }
         }
        ],
        "pct": 100.0
@@ -1031,7 +1068,12 @@
          }
         },
         {
-         "t": "divider"
+         "t": "divider",
+         "look": {
+          "m": {
+           "dw": 40.0
+          }
+         }
         }
        ],
        "pct": 100.0
@@ -1151,7 +1193,12 @@
          }
         },
         {
-         "t": "divider"
+         "t": "divider",
+         "look": {
+          "m": {
+           "dw": 40.0
+          }
+         }
         }
        ],
        "pct": 100.0
@@ -1237,7 +1284,12 @@
          }
         },
         {
-         "t": "divider"
+         "t": "divider",
+         "look": {
+          "m": {
+           "dw": 40.0
+          }
+         }
         }
        ],
        "pct": 100.0
@@ -1336,7 +1388,12 @@
          }
         },
         {
-         "t": "divider"
+         "t": "divider",
+         "look": {
+          "m": {
+           "dw": 40.0
+          }
+         }
         }
        ],
        "pct": 100.0
@@ -1490,7 +1547,12 @@
          }
         },
         {
-         "t": "divider"
+         "t": "divider",
+         "look": {
+          "m": {
+           "dw": 40.0
+          }
+         }
         }
        ],
        "pct": 100.0
@@ -1711,7 +1773,5 @@
     55
    ]
   }
- ],
- "bare": true,
- "banner": "https://sancarloslife.com/wp-content/uploads/san-carlos-ca-bay-area.png"
+ ]
 }

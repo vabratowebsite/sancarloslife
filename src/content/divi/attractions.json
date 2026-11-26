@@ -13,18 +13,20 @@
        "items": [
         {
          "t": "text",
-         "html": "<h1 style=\"text-align: center;\"><span style=\"color: #0c0c0c;\">Attractions</span></h1>",
+         "html": "<h2 class=\"as-h1\" style=\"text-align: center;\"><span style=\"color: #0c0c0c;\">Attractions</span></h2>",
          "look": {
           "h2": {
            "f": "label",
            "tt": "uppercase",
-           "s": 36
+           "s": 36,
+           "lh": "1.5em"
           },
           "b": {
            "f": "raleway-real",
            "w": "400",
            "c": "white",
            "s": 77,
+           "lh": "1em",
            "ps": 80
           },
           "h1": {
@@ -44,6 +46,7 @@
     "desktop"
    ],
    "look": {
+    "bg": "wp-sky",
     "pad": {
      "t": 28,
      "b": 14
@@ -86,7 +89,8 @@
    "pad": [
     0,
     0
-   ]
+   ],
+   "h": 249
   },
   {
    "rows": [
@@ -111,7 +115,12 @@
              }
             },
             {
-             "t": "divider"
+             "t": "divider",
+             "look": {
+              "m": {
+               "dw": 40.0
+              }
+             }
             },
             {
              "t": "text",
@@ -127,6 +136,7 @@
                "w": "400",
                "c": "wp-gray",
                "s": 35,
+               "lh": "1em",
                "ps": 35
               },
               "h2": {
@@ -141,11 +151,13 @@
              "look": {
               "b": {
                "c": "wp-link",
-               "s": 16
+               "s": 16,
+               "lh": "1.9em"
               },
               "h4": {
                "w": "700",
-               "s": 16
+               "s": 16,
+               "lh": "1.9em"
               }
              }
             }
@@ -289,6 +301,7 @@
     }
    ],
    "look": {
+    "bg": "wp-sand",
     "pad": {
      "b": 4
     }
@@ -814,7 +827,8 @@
            "f": "label",
            "w": "400",
            "c": "wp-link",
-           "s": 35
+           "s": 35,
+           "lh": "1em"
           }
          }
         },
@@ -874,7 +888,8 @@
            "f": "label",
            "w": "400",
            "c": "wp-link",
-           "s": 35
+           "s": 35,
+           "lh": "1em"
           }
          }
         },
@@ -905,6 +920,7 @@
          "href": "https://www.paraglidingsanfrancisco.com/"
         }
        ],
+       "inline": true,
        "look": {
         "pad": {
          "r": 14,
@@ -939,7 +955,8 @@
            "f": "label",
            "w": "400",
            "c": "wp-link",
-           "s": 35
+           "s": 35,
+           "lh": "1em"
           }
          }
         },
@@ -1011,7 +1028,8 @@
            "f": "label",
            "w": "400",
            "c": "wp-link",
-           "s": 35
+           "s": 35,
+           "lh": "1em"
           }
          }
         },
@@ -1071,7 +1089,8 @@
            "f": "label",
            "w": "400",
            "c": "wp-link",
-           "s": 35
+           "s": 35,
+           "lh": "1em"
           }
          }
         },
@@ -1131,7 +1150,8 @@
            "f": "label",
            "w": "400",
            "c": "wp-link",
-           "s": 35
+           "s": 35,
+           "lh": "1em"
           }
          }
         },
@@ -1203,7 +1223,8 @@
            "f": "label",
            "w": "400",
            "c": "wp-link",
-           "s": 35
+           "s": 35,
+           "lh": "1em"
           }
          }
         },
@@ -1263,7 +1284,8 @@
            "f": "label",
            "w": "400",
            "c": "wp-link",
-           "s": 35
+           "s": 35,
+           "lh": "1em"
           }
          }
         },
@@ -1323,7 +1345,8 @@
            "f": "label",
            "w": "400",
            "c": "wp-link",
-           "s": 35
+           "s": 35,
+           "lh": "1em"
           }
          }
         },
@@ -1395,7 +1418,8 @@
            "f": "label",
            "w": "400",
            "c": "wp-link",
-           "s": 35
+           "s": 35,
+           "lh": "1em"
           }
          }
         },
@@ -1455,7 +1479,8 @@
            "f": "label",
            "w": "400",
            "c": "wp-link",
-           "s": 35
+           "s": 35,
+           "lh": "1em"
           }
          }
         },
@@ -1515,7 +1540,8 @@
            "f": "label",
            "w": "400",
            "c": "wp-link",
-           "s": 35
+           "s": 35,
+           "lh": "1em"
           }
          }
         },
@@ -1622,6 +1648,9 @@
      ]
     }
    ],
+   "look": {
+    "bg": "wp-sand"
+   },
    "pad": [
     55,
     55
@@ -1659,14 +1688,20 @@
          }
         },
         {
-         "t": "divider"
+         "t": "divider",
+         "look": {
+          "m": {
+           "dw": 50.0
+          }
+         }
         },
         {
          "t": "text",
          "html": "<p><span>Seek people who will put their full effort into representing your interests, treat you like a person and not a transaction, and experts who are well-respected in their profession. </span></p>\n<p><span>With over 30 years of combined experience and 95% of their clients coming from referrals, Mark and Viv take great pride and joy in exceeding your expectations.</span></p>",
          "look": {
           "b": {
-           "s": 17
+           "s": 17,
+           "lh": "1.9em"
           }
          }
         },
@@ -1689,11 +1724,13 @@
      ]
     }
    ],
+   "look": {
+    "bg": "wp-foam"
+   },
    "pad": [
     55,
     55
    ]
   }
- ],
- "bare": true
+ ]
 }

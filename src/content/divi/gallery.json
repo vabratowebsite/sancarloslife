@@ -17,11 +17,13 @@
          "look": {
           "b": {
            "f": "raleway-real",
-           "w": "400"
+           "w": "400",
+           "lh": "1em"
           },
           "h1": {
            "f": "raleway-real",
            "s": 68,
+           "lh": "0.99em",
            "ps": 44
           }
          }
@@ -61,6 +63,7 @@
          "href": "#gallery"
         }
        ],
+       "inline": true,
        "pct": 48.49
       },
       {
@@ -82,7 +85,8 @@
    "look": {
     "pad": {
      "t": 4
-    }
+    },
+    "mask": "data:image/svg+xml;utf8,%3Csvg fill='%23d7e9e9' preserveAspectRatio='none' viewBox='0 0 1920 1440' xmlns='http://www.w3.org/2000/svg'%3E%3Cpolygon points='0 0 0 1440 1431.18 1440 955.79 0 0 0'/%3E%3Cpolygon points='1291.92 0 1767.32 1440 1816.13 1440 1340.73 0 1291.92 0'/%3E%3Cpolygon points='1725.68 0 1676.87 0 1920 736.45 1920 588.61 1725.68 0'/%3E%3C/svg%3E"
    },
    "pad": [
     4,
@@ -119,7 +123,12 @@
          }
         },
         {
-         "t": "divider"
+         "t": "divider",
+         "look": {
+          "m": {
+           "dw": 40.0
+          }
+         }
         }
        ],
        "pct": 100.0
@@ -143,7 +152,12 @@
          "t": "image",
          "src": "https://sancarloslife.com/wp-content/uploads/2025/05/Children-at-Laurel-Street-by-Linda-Townsend.jpeg",
          "alt": "Children at Laurel Street by Linda Townsend",
-         "href": ""
+         "href": "",
+         "look": {
+          "m": {
+           "wpx": 700
+          }
+         }
         },
         {
          "t": "text",
@@ -189,7 +203,12 @@
          }
         },
         {
-         "t": "divider"
+         "t": "divider",
+         "look": {
+          "m": {
+           "dw": 40.0
+          }
+         }
         }
        ],
        "pct": 100.0
@@ -283,6 +302,7 @@
          }
         }
        ],
+       "inline": true,
        "pct": 100.0
       }
      ],
@@ -310,7 +330,14 @@
     77,
     55
    ]
+  },
+  {
+   "rows": [],
+   "gap": 109,
+   "pad": [
+    55,
+    55
+   ]
   }
- ],
- "bare": true
+ ]
 }

@@ -43,7 +43,8 @@
    "pad": [
     0,
     0
-   ]
+   ],
+   "h": 834
   },
   {
    "rows": [
@@ -54,7 +55,7 @@
        "items": [
         {
          "t": "heading",
-         "level": 1,
+         "level": 2,
          "text": "San Carlos Life for San Carlos CA, 94070",
          "hide": [
           "desktop"
@@ -90,7 +91,8 @@
            "s": 14,
            "ta": "center"
           }
-         }
+         },
+         "as": 1
         },
         {
          "t": "button",
@@ -156,7 +158,8 @@
           "h2": {
            "f": "label",
            "tt": "uppercase",
-           "s": 36
+           "s": 36,
+           "lh": "1.5em"
           }
          }
         }
@@ -191,6 +194,7 @@
            "f": "heading",
            "w": "400",
            "s": 35,
+           "lh": "1em",
            "ps": 35
           }
          }
@@ -200,7 +204,8 @@
          "html": "<p>San Carlos CA is home to over 30,000 people comprised mostly of professionals working in the management, technology, finance, and media arts sector. Its residents enjoy easy access to employment hubs like San Francisco and Silicon Valley.</p>\n<p>The schools in San Carlos are among the highest-ranking in the state, and its quiet neighborhoods are perfect for peaceful living, long walks and bicycle rides. This is a town with a blend of both modern and classic charm and varying topography. Residents have the choice of living in the flats of San Carlos close to downtown or in rolling green hills with breathtaking views of the Bay and the surrounding cities.</p>\n<p>On the weekends, residents can enjoy going to parks, recreational facilities, spend some leisure time shopping or eating in its quaint downtown. It’s also just a short trip to the beach, many hiking trails or a wide array of entertainment found in surrounding communities.</p>",
          "look": {
           "b": {
-           "s": 16
+           "s": 16,
+           "lh": "1.9em"
           }
          }
         }
@@ -250,6 +255,14 @@
    "pad": [
     55,
     3
+   ]
+  },
+  {
+   "rows": [],
+   "gap": 110,
+   "pad": [
+    55,
+    55
    ]
   },
   {
@@ -306,6 +319,7 @@
            "f": "heading",
            "w": "400",
            "s": 35,
+           "lh": "1.25em",
            "ps": 35
           }
          }
@@ -315,7 +329,8 @@
          "html": "<p>As part of the San Carlos community for over 20 years and owners of one of the top real estate agencies in San Mateo County, Mark and Viv have introduced countless families to the \"City of Good Living\".</p>\n<p>So what makes San Carlos the City of Good Living? We invite you to take a closer look at the neighborhoods with their charming homes and explore its downtown with boutique shops, cafes, restaurants, and city events. But don’t forget to also take a scenic tour of the nature trails, gardens, and aerial landscapes all part of San Carlos Life.</p>\n<p> </p>",
          "look": {
           "b": {
-           "s": 16
+           "s": 16,
+           "lh": "1.9em"
           },
           "m": {
            "pad": {
@@ -373,7 +388,8 @@
      "h": 400,
      "vw": 93.7,
      "look": {
-      "bg": "wp-sky"
+      "bg": "wp-sky",
+      "minh": 400
      },
      "rw": 93.7,
      "mw": 1280,
@@ -408,7 +424,12 @@
          }
         },
         {
-         "t": "divider"
+         "t": "divider",
+         "look": {
+          "m": {
+           "dw": 40.0
+          }
+         }
         },
         {
          "t": "text",
@@ -418,7 +439,8 @@
          ],
          "look": {
           "b": {
-           "s": 16
+           "s": 16,
+           "lh": "1.9em"
           }
          }
         },
@@ -462,7 +484,8 @@
                "ta": "left",
                "f": "heading",
                "c": "white",
-               "s": 35
+               "s": 35,
+               "lh": "1.2em"
               },
               "m": {
                "pad": {
@@ -475,6 +498,7 @@
                "f": "heading",
                "c": "white",
                "s": 35,
+               "lh": "1.2em",
                "ta": "left"
               }
              }
@@ -498,7 +522,8 @@
                "ta": "left",
                "f": "heading",
                "c": "white",
-               "s": 35
+               "s": 35,
+               "lh": "1.2em"
               },
               "m": {
                "sh": 1,
@@ -511,6 +536,7 @@
                "f": "heading",
                "c": "white",
                "s": 35,
+               "lh": "1.2em",
                "ta": "left"
               }
              }
@@ -539,12 +565,14 @@
                "ta": "left",
                "f": "heading",
                "c": "white",
-               "s": 35
+               "s": 35,
+               "lh": "1.2em"
               },
               "h2": {
                "f": "heading",
                "c": "white",
                "s": 35,
+               "lh": "1.2em",
                "ta": "left"
               },
               "m": {
@@ -575,7 +603,8 @@
                "ta": "left",
                "f": "heading",
                "c": "white",
-               "s": 35
+               "s": 35,
+               "lh": "1.2em"
               },
               "m": {
                "sh": 1,
@@ -588,6 +617,7 @@
                "f": "heading",
                "c": "white",
                "s": 35,
+               "lh": "1.2em",
                "ta": "left"
               }
              }
@@ -638,18 +668,25 @@
          "html": "<h3 style=\"text-align: left;\"><span class=\"blue\">SAN CARLOS </span>REAL ESTATE</h3>"
         },
         {
-         "t": "divider"
+         "t": "divider",
+         "look": {
+          "m": {
+           "dw": 40.0
+          }
+         }
         },
         {
          "t": "text",
          "html": "<p>Homes in San Carlos are in the mid-price range for the Peninsula. It’s been a long sought after community to live in due to its overall well performing school system, but still not as expensive as areas like Palo Alto or Menlo Park.</p>\n<p>Home sizes and craftsmanship can vary greatly by neighborhood as well as price. As of 2022, home values ranged from $850,000 for a small condo to $5,650,000 for a large detached home. The medium and average sale price are both around $2,500,000 with the average home size of approximately 1,850 SqFt.</p>",
          "look": {
           "b": {
-           "s": 16
+           "s": 16,
+           "lh": "1.9em"
           }
          }
         }
        ],
+       "inline": true,
        "look": {
         "bg": "wp-sand",
         "pad": {
@@ -669,6 +706,7 @@
       }
      ],
      "look": {
+      "minh": 700,
       "pad": {
        "t": 0,
        "b": 0
@@ -684,6 +722,9 @@
      ]
     }
    ],
+   "look": {
+    "bg": "wp-sand"
+   },
    "pad": [
     0,
     0
@@ -738,7 +779,8 @@
            "ta": "left",
            "f": "heading",
            "c": "white",
-           "s": 35
+           "s": 35,
+           "lh": "1.2em"
           },
           "m": {
            "sh": 1,
@@ -751,6 +793,7 @@
            "f": "heading",
            "c": "white",
            "s": 35,
+           "lh": "1.2em",
            "ta": "left"
           }
          }
@@ -775,7 +818,8 @@
            "ta": "left",
            "f": "heading",
            "c": "white",
-           "s": 35
+           "s": 35,
+           "lh": "1.2em"
           },
           "m": {
            "sh": 1,
@@ -788,6 +832,7 @@
            "f": "heading",
            "c": "white",
            "s": 35,
+           "lh": "1.2em",
            "ta": "left"
           }
          }
@@ -812,7 +857,8 @@
            "ta": "left",
            "f": "heading",
            "c": "white",
-           "s": 35
+           "s": 35,
+           "lh": "1.2em"
           },
           "m": {
            "sh": 1,
@@ -825,6 +871,7 @@
            "f": "heading",
            "c": "white",
            "s": 35,
+           "lh": "1.2em",
            "ta": "left"
           }
          }
@@ -867,7 +914,8 @@
            "ta": "left",
            "f": "heading",
            "c": "white",
-           "s": 35
+           "s": 35,
+           "lh": "1.2em"
           },
           "m": {
            "sh": 1,
@@ -880,6 +928,7 @@
            "f": "heading",
            "c": "white",
            "s": 35,
+           "lh": "1.2em",
            "ta": "left"
           }
          }
@@ -904,7 +953,8 @@
            "ta": "left",
            "f": "heading",
            "c": "white",
-           "s": 35
+           "s": 35,
+           "lh": "1.2em"
           },
           "m": {
            "sh": 1,
@@ -917,6 +967,7 @@
            "f": "heading",
            "c": "white",
            "s": 35,
+           "lh": "1.2em",
            "ta": "left"
           }
          }
@@ -941,7 +992,8 @@
            "ta": "left",
            "f": "heading",
            "c": "white",
-           "s": 35
+           "s": 35,
+           "lh": "1.2em"
           },
           "m": {
            "sh": 1,
@@ -954,6 +1006,7 @@
            "f": "heading",
            "c": "white",
            "s": 35,
+           "lh": "1.2em",
            "ta": "left"
           }
          }
@@ -1007,7 +1060,8 @@
          ],
          "look": {
           "b": {
-           "s": 16
+           "s": 16,
+           "lh": "1.9em"
           }
          }
         },
@@ -1039,6 +1093,9 @@
          "href": "https://sancarloslife.com/san-carlos-life-blog/"
         }
        ],
+       "look": {
+        "bg": "wp-sand"
+       },
        "pct": 60.029
       }
      ],
@@ -1120,11 +1177,13 @@
      ]
     }
    ],
+   "look": {
+    "bg": "wp-sand"
+   },
    "pad": [
     55,
     55
    ]
   }
- ],
- "bare": true
+ ]
 }

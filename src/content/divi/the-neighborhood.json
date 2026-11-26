@@ -25,7 +25,8 @@
            "ta": "left",
            "f": "heading",
            "c": "white",
-           "s": 35
+           "s": 35,
+           "lh": "1.2em"
           },
           "m": {
            "pad": {
@@ -38,6 +39,7 @@
            "f": "heading",
            "c": "white",
            "s": 35,
+           "lh": "1.2em",
            "ta": "left"
           }
          }
@@ -62,7 +64,8 @@
            "ta": "left",
            "f": "heading",
            "c": "white",
-           "s": 35
+           "s": 35,
+           "lh": "1.2em"
           },
           "m": {
            "sh": 1,
@@ -75,6 +78,7 @@
            "f": "heading",
            "c": "white",
            "s": 35,
+           "lh": "1.2em",
            "ta": "left"
           }
          }
@@ -99,7 +103,8 @@
            "ta": "left",
            "f": "heading",
            "c": "white",
-           "s": 35
+           "s": 35,
+           "lh": "1.2em"
           },
           "m": {
            "sh": 1,
@@ -112,6 +117,7 @@
            "f": "heading",
            "c": "white",
            "s": 35,
+           "lh": "1.2em",
            "ta": "left"
           }
          }
@@ -148,7 +154,8 @@
            "ta": "left",
            "f": "heading",
            "c": "white",
-           "s": 35
+           "s": 35,
+           "lh": "1.2em"
           },
           "m": {
            "sh": 1,
@@ -161,6 +168,7 @@
            "f": "heading",
            "c": "white",
            "s": 35,
+           "lh": "1.2em",
            "ta": "left"
           }
          }
@@ -185,7 +193,8 @@
            "ta": "left",
            "f": "heading",
            "c": "white",
-           "s": 35
+           "s": 35,
+           "lh": "1.2em"
           },
           "m": {
            "sh": 1,
@@ -198,6 +207,7 @@
            "f": "heading",
            "c": "white",
            "s": 35,
+           "lh": "1.2em",
            "ta": "left"
           }
          }
@@ -222,7 +232,8 @@
            "ta": "left",
            "f": "heading",
            "c": "white",
-           "s": 35
+           "s": 35,
+           "lh": "1.2em"
           },
           "m": {
            "sh": 1,
@@ -235,6 +246,7 @@
            "f": "heading",
            "c": "white",
            "s": 35,
+           "lh": "1.2em",
            "ta": "left"
           }
          }
@@ -259,6 +271,5 @@
    ]
   }
  ],
- "bare": true,
  "banner": "https://sancarloslife.com/wp-content/uploads/san-carlos-ca-bay-area.png"
 }

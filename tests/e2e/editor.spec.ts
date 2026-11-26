@@ -55,12 +55,13 @@ test("tool pages: words are editable, the form is not", async ({ page, browser }
   const bar = page.getByRole("region", { name: "Page editor" });
   await bar.getByRole("button", { name: "Edit text" }).click();
 
-  // Every marked piece of text is on the page; nothing inside the form is editable.
-  await expect(page.locator('[data-edit-key="title"]')).toHaveCount(1);
-  await expect(page.locator('[data-edit-key^="steps."]')).toHaveCount(7);
+  // Sell My House now follows the live WordPress layout: its words are marked by module
+  // (banner title, s<section>-… keys); nothing inside the valuation form is editable.
+  await expect(page.locator('[data-edit-key="banner.title"]')).toHaveCount(1);
+  await expect(page.locator('[data-edit-key^="s"]')).not.toHaveCount(0);
   await expect(page.locator("form [data-edit-key]")).toHaveCount(0);
 
-  const heading = page.locator('[data-edit-key="steps.heading"]');
+  const heading = page.locator('.divi-text [data-edit-key*=".h"]').first();
   const marker = `E2E steps ${Date.now()}`;
   await heading.evaluate((el, text) => {
     el.textContent = text;

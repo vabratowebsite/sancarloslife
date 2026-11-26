@@ -1,6 +1,7 @@
+import Link from "next/link";
 import type { CSSProperties, ReactNode } from "react";
 
-import { GuideRequestForm, HeroSignupForm, PhotoSubmitForm, SellMyHouseForm, SubscribeForm } from "@/components/forms/SiteForms";
+import { ContactForm, GuideRequestForm, HeroSignupForm, PhotoSubmitForm, SellMyHouseForm } from "@/components/forms/SiteForms";
 import { HeroVideo } from "@/components/home/HeroVideo";
 import { IdxEmbed, type IdxWidget } from "@/components/realestate/IdxEmbed";
 import { MortgageCalculator } from "@/components/realestate/MortgageCalculator";
@@ -36,14 +37,14 @@ import { YouTubeLite } from "./YouTubeLite";
 type Btn = { text: string; href: string };
 type Item = { t: string; hide?: string[]; [k: string]: unknown };
 type Pad = { t?: number; r?: number; b?: number; l?: number };
-type BoxLook = { bg?: string; pad?: Pad; r?: number; sh?: number };
+type BoxLook = { bg?: string; pad?: Pad; r?: number; sh?: number; minh?: number; mask?: string; blend?: string };
 type Veil = { c: "black" | "white" | "sand"; a: number } | "white" | "sand" | "none";
 // Layout metrics read from the live page at 1366px (scripts/migrate/data/divi-metrics.json):
 // paddings in px, row width as vw (`rw`) with its max width (`mw`), column width as % of its row (`pct`).
 type Quad = [number, number, number, number];
-type Col = { w: string; items: Item[]; look?: BoxLook; bg?: string; pct?: number; pad?: Quad };
+type Col = { w: string; inline?: boolean; items: Item[]; look?: BoxLook; bg?: string; pct?: number; pad?: Quad };
 type Row = { cols: Col[]; hide?: string[]; look?: BoxLook; bg?: string; veil?: Veil; ratio?: number; h?: number; vw?: number; rw?: number; mw?: number; pad?: Quad };
-type Section = { rows: Row[]; full?: boolean; id?: string; hide?: string[]; bg?: string; veil?: Veil; look?: BoxLook; pad?: [number, number]; bgfit?: [string, string] };
+type Section = { rows: Row[]; gap?: number; h?: number; popup?: boolean; full?: boolean; id?: string; hide?: string[]; bg?: string; veil?: Veil; look?: BoxLook; pad?: [number, number]; bgfit?: [string, string] };
 export type DiviLayout = { slug: string; title: string; sections: Section[]; banner?: string; bare?: boolean };
 
 const NEIGHBORHOODS: Record<string, string> = {
@@ -100,7 +101,7 @@ const plain = (html: unknown) =>
 const color = (token?: string) => (token ? (token === "white" ? "white" : `var(--scl-${token})`) : undefined);
 
 /** A module's look from the live stylesheet (scripts/migrate/divi_styles.py), mapped to the WordPress palette. */
-type Part = { f?: string; s?: number; ps?: number; w?: string; c?: string; pc?: string; tt?: string; ta?: string; ls?: number; bl?: number; blc?: string; bg?: string; pad?: Pad; r?: number; mt?: number; wpx?: number };
+type Part = { f?: string; lh?: string; dw?: number; mask?: string; s?: number; ps?: number; w?: string; c?: string; pc?: string; tt?: string; ta?: string; ls?: number; bl?: number; blc?: string; bg?: string; pad?: Pad; r?: number; mt?: number; wpx?: number };
 type Look = Record<string, Part>;
 
 const size = (s: number, ps?: number) => (s <= 18 ? `${s}px` : `clamp(${ps ?? Math.max(16, Math.round(s * 0.68))}px, ${(s / 13.66).toFixed(2)}vw, ${s}px)`);
@@ -110,6 +111,7 @@ function partVars(prefix: string, p: Part | undefined, out: Record<string, strin
   if (p.f) out[`--${prefix}-f`] = `var(--font-${p.f})`;
   if (p.s) out[`--${prefix}-s`] = size(p.s, p.ps);
   if (p.w) out[`--${prefix}-w`] = p.w;
+  if (p.lh) out[`--${prefix}-lh`] = p.lh;
   if (p.c) out[`--${prefix}-c`] = color(p.c) as string;
   if (p.tt) out[`--${prefix}-tt`] = p.tt;
   if (p.ls) out[`--${prefix}-ls`] = `${p.ls}px`;
@@ -131,6 +133,7 @@ function lookStyle(look?: Look): { style?: Record<string, string>; className: st
   if (m.c) v["--b-c"] = color(m.c) as string;
   if (m.s) v["--b-s"] = size(m.s, m.ps);
   if (m.f) v["--b-f"] = `var(--font-${m.f})`;
+  if (m.lh) v["--b-lh"] = m.lh;
   let className = "divi-look";
   if (m.bl) {
     className += " border-l-2 pl-4";
@@ -258,50 +261,87 @@ function PostCards({ posts, layout, meta, excerpt }: { posts: Post[]; layout: st
   );
 }
 
+/** A readable name for a link from its address: "Vabrato.com", or the page name from its path. */
+function linkLabel(href: string): string {
+  try {
+    const u = new URL(href, "https://sancarloslife.com");
+    if (!/(^|\.)sancarloslife\.com$/.test(u.hostname)) return `Visit ${u.hostname.replace(/^www\./, "")}`;
+    const last = u.pathname.split("/").filter(Boolean).pop();
+    return last ? last.replace(/-/g, " ").replace(/^./, (c) => c.toUpperCase()) : "San Carlos Life home page";
+  } catch {
+    return "Open link";
+  }
+}
+
+/** The Grid's date line on the live blog page: "Saturday 31st of October 2026 01:00:00 AM" (San Carlos time). */
+function gridDate(iso: string): string {
+  const d = new Date(iso);
+  const part = (o: Intl.DateTimeFormatOptions) => new Intl.DateTimeFormat("en-US", { timeZone: "America/Los_Angeles", ...o }).format(d);
+  const day = Number(part({ day: "numeric" }));
+  const th = day % 10 === 1 && day !== 11 ? "st" : day % 10 === 2 && day !== 12 ? "nd" : day % 10 === 3 && day !== 13 ? "rd" : "th";
+  const time = part({ hour: "2-digit", minute: "2-digit", second: "2-digit", hour12: true });
+  return `${part({ weekday: "long" })} ${day}${th} of ${part({ month: "long" })} ${part({ year: "numeric" })} ${time}`;
+}
+
+/** The Grid cuts excerpts to about 240 characters. */
+const gridExcerpt = (t: string) => (t.length <= 240 ? t : `${t.slice(0, 240).replace(/\s+\S*$/, "")}…`);
+
 function PostGrid({ posts, categories, filters, active }: { posts: Post[]; categories: Category[]; filters: string[]; active?: string }) {
-  // The live blog page's The Grid: category buttons, then every post as a card in four masonry columns.
-  const byName = new Map(categories.map((c) => [c.name.toLowerCase(), c]));
-  const tabs = filters.map((n) => byName.get(n.toLowerCase())).filter((c): c is Category => Boolean(c));
-  const current = tabs.find((c) => c.slug === active);
+  // The live blog page's The Grid: a search box, then every post as a card in four masonry columns,
+  // each card going into the shortest column (heights estimated here, as The Grid measures them).
+  // The live page shows no category buttons; ?cat=<slug> still narrows the list.
+  const current = categories.find((c) => c.slug === active && filters.some((n) => n.toLowerCase() === c.name.toLowerCase()));
   const shown = current ? posts.filter((p) => (p.categories ?? []).some((c) => (typeof c === "object" ? c.id : c) === current.id)) : posts;
-  const tab = (label: string, href: string, on: boolean) => (
-    <li key={href}>
-      <a href={href} aria-current={on ? "page" : undefined} className={`inline-block border border-wp-sea px-3.5 py-[7px] font-semibold leading-[30px] ${on ? "bg-wp-teal text-white" : "bg-wp-sea text-white hover:bg-wp-teal"}`}>
-        {label}
-      </a>
-    </li>
-  );
+  const W = 273;
+  const stacks: { h: number; items: { p: Post; i: number }[] }[] = Array.from({ length: 4 }, () => ({ h: 0, items: [] }));
+  shown.forEach((p, i) => {
+    const img = mediaSrc(p.cover, "card");
+    const est =
+      (img?.width && img?.height ? (W * img.height) / img.width : 0) +
+      44 + 10 + Math.ceil(p.title.length / 21) * 25 + 32 + (p.excerpt ? 18 + Math.ceil(gridExcerpt(p.excerpt).length / 38) * 22 : 0);
+    const col = stacks.reduce((m, st, j) => (st.h < stacks[m].h ? j : m), 0);
+    stacks[col].h += est;
+    stacks[col].items.push({ p, i });
+  });
   return (
     <div>
-      <ul className="mb-6 flex flex-wrap justify-center gap-[14px]" aria-label="Filter posts by category">
-        {tab("All", "/san-carlos-life-blog/", !current)}
-        {tabs.map((c) => tab(c.name, `/san-carlos-life-blog/?cat=${c.slug}`, current?.id === c.id))}
-      </ul>
-      <ul className="gap-[22px] [column-fill:_balance] min-[600px]:columns-2 min-[981px]:columns-4">
-        {shown.map((p) => {
-          const img = mediaSrc(p.cover, "card");
-          return (
-            <li key={p.id} className="mb-[22px] break-inside-avoid bg-white shadow-[0_1px_4px_rgb(0_0_0/12%)]">
-              <a href={`/${p.slug}/`} tabIndex={-1} aria-hidden="true" className="block">
-                {/* eslint-disable-next-line @next/next/no-img-element */}
-                {img ? <img src={img.src} alt="" loading="lazy" width={img.width} height={img.height} className="h-auto w-full" /> : null}
-              </a>
-              <div className="px-6 py-[22px]">
-                <h3 className="font-heading text-[21px] leading-[25px] text-wp-dark">
-                  <a href={`/${p.slug}/`} className="text-wp-dark hover:text-wp-link">
-                    {p.title}
-                  </a>
-                </h3>
-                {p.publishedAt ? (
-                  <p className="mt-2 text-center text-[12px] tracking-[0.7px] text-wp-gray">
-                    <time dateTime={p.publishedAt}>{formatDate(p.publishedAt)}</time>
-                  </p>
-                ) : null}
-                {p.excerpt ? <p className="pt-[18px] text-[13px] leading-[22px] text-wp-gray">{p.excerpt}</p> : null}
-              </div>
-            </li>
-          );
-        })}
+      <form action="/search/" role="search" className="mb-6 flex justify-center">
+        <label className="sr-only" htmlFor="blog-search">
+          Search the blog
+        </label>
+        <input id="blog-search" name="q" type="search" placeholder="Search..." className="h-[34px] w-[180px] border border-wp-line bg-white px-3 text-[13px] text-wp-dark placeholder:text-wp-placeholder" />
+      </form>
+      <ul className="grid grid-cols-1 min-[600px]:grid-cols-2 min-[981px]:flex min-[981px]:items-start">
+        {stacks.map((st, j) => (
+          <li key={j} className="contents min-[981px]:block min-[981px]:w-1/4">
+            <ul className="contents min-[981px]:block">
+              {st.items.map(({ p, i }) => {
+                const img = mediaSrc(p.cover, "card");
+                return (
+                  <li key={p.id} className="bg-white" style={{ order: i }}>
+                    <a href={`/${p.slug}/`} tabIndex={-1} aria-hidden="true" className="block">
+                      {/* eslint-disable-next-line @next/next/no-img-element */}
+                      {img ? <img src={img.src} alt="" loading="lazy" width={img.width} height={img.height} className="h-auto w-full" /> : null}
+                    </a>
+                    <div className="px-6 py-[22px]">
+                      <h3 className="pt-2.5 font-heading text-[21px] leading-[25px] text-wp-dark">
+                        <a href={`/${p.slug}/`} className="text-wp-dark hover:text-wp-link">
+                          {p.title}
+                        </a>
+                      </h3>
+                      {p.publishedAt ? (
+                        <p className="mt-2 text-center text-[12px] leading-4 tracking-[0.7px] text-wp-gray">
+                          <time dateTime={p.publishedAt}>{gridDate(p.publishedAt)}</time>
+                        </p>
+                      ) : null}
+                      {p.excerpt ? <p className="pt-[18px] text-[13px] leading-[22px] text-wp-gray">{gridExcerpt(p.excerpt)}</p> : null}
+                    </div>
+                  </li>
+                );
+              })}
+            </ul>
+          </li>
+        ))}
       </ul>
     </div>
   );
@@ -351,7 +391,7 @@ function Module({ it, ctx, k }: { it: Item; ctx: Ctx; k: string }): ReactNode {
       const l = lookStyle(it.look as Look | undefined);
       return (
         <div className={`divi-text ${l.className}`} style={l.style}>
-          <L>
+          <L className={it.as ? `as-h${it.as}` : undefined}>
             <Tx k={`${k}.text`}>{it.text}</Tx>
           </L>
         </div>
@@ -363,9 +403,16 @@ function Module({ it, ctx, k }: { it: Item; ctx: Ctx; k: string }): ReactNode {
       if (!it.src) return null;
       // Some live images are pulled up over the one before (a logo on a photo) or set to a fixed width.
       const m = (it.look as Look | undefined)?.m ?? {};
-      const box: CSSProperties = { ...(m.mt ? { marginTop: m.mt } : {}), ...(m.wpx ? { width: m.wpx, marginInline: "auto", position: "relative" } : {}) };
+      const box: CSSProperties = { ...(m.mt ? { marginTop: m.mt } : {}), ...(m.wpx ? { width: m.wpx, maxWidth: "100%", marginInline: "auto", position: "relative" } : {}) };
       const img = <Photo ctx={ctx} k={`${k}.p0`} src={String(it.src)} alt={String(it.alt ?? "")} className="h-auto w-full" style={box} />;
-      return it.href ? <a href={localHref(String(it.href))}>{img}</a> : img;
+      // A linked photo without alt text still needs a name for its link.
+      return it.href ? (
+        <a href={localHref(String(it.href))} aria-label={it.alt ? undefined : linkLabel(String(it.href))}>
+          {img}
+        </a>
+      ) : (
+        img
+      );
     }
     case "button":
       return (
@@ -391,9 +438,10 @@ function Module({ it, ctx, k }: { it: Item; ctx: Ctx; k: string }): ReactNode {
       const imgs = (it.images as { src: string; alt: string }[]) ?? [];
       if (!imgs.length) return null;
       return it.slider ? (
-        <div role="region" className="flex snap-x snap-mandatory gap-3 overflow-x-auto pb-2" tabIndex={0} aria-label="Photo gallery, scroll sideways">
+        // Divi's fullwidth gallery slider: one photo at a time across the column.
+        <div role="region" className="flex snap-x snap-mandatory overflow-x-auto" tabIndex={0} aria-label="Photo gallery, scroll sideways">
           {imgs.map((g, i) => (
-            <Photo key={i} ctx={ctx} k={`${k}.p${i}`} src={g.src} alt={g.alt} className="h-72 w-auto max-w-none snap-start object-cover md:h-96" />
+            <Photo key={i} ctx={ctx} k={`${k}.p${i}`} src={g.src} alt={g.alt} className="aspect-[3/2] w-full shrink-0 snap-center object-cover" />
           ))}
         </div>
       ) : (
@@ -583,8 +631,10 @@ function Module({ it, ctx, k }: { it: Item; ctx: Ctx; k: string }): ReactNode {
         box
       );
     }
-    case "divider":
-      return <hr className="mx-auto my-2 w-full border-t border-black/10" />;
+    case "divider": {
+      const dw = (it.look as Look | undefined)?.m?.dw;
+      return <hr className="mx-auto my-2 w-full border-t border-black/10" style={dw ? { width: `${dw}%` } : undefined} />;
+    }
     case "counter":
       return (
         <div className="text-center">
@@ -625,13 +675,15 @@ function Module({ it, ctx, k }: { it: Item; ctx: Ctx; k: string }): ReactNode {
       return <MortgageCalculator />;
     case "photoform":
       return <PhotoSubmitForm />;
+    case "contactform":
+      return <ContactForm />;
     case "guideform":
       return <GuideRequestForm guide={it.guide === "seller" ? "seller" : "buyer"} />;
     case "testimonials": {
       // Strong Testimonials grid: title, round photo, the opening lines with "Read more", the client.
       const list = (it.items as { title: string; img: string; short: string; full: string; author: string; where: string }[]) ?? [];
       return (
-        <ul className="grid gap-[30px] min-[981px]:grid-cols-3">
+        <ul className="mx-auto grid max-w-[340px] gap-5">
           {list.map((t, i) => (
             <li key={i} className="border border-wp-hair bg-white p-5 text-left">
               <h3 className="font-label text-[28px] leading-tight text-wp-black">
@@ -661,8 +713,19 @@ function Module({ it, ctx, k }: { it: Item; ctx: Ctx; k: string }): ReactNode {
     }
     case "signup":
       return (
-        <div className="bg-wp-sky p-5 text-left text-wp-ink">
-          <SubscribeForm compact />
+        // The live MailOptin box: a heading, the email field, "Next", the privacy line.
+        <div className="bg-wp-sky p-5 text-center text-wp-black">
+          <p className="mb-4 text-[14px] font-bold">Don’t miss out on the latest news in town!</p>
+          <div className="text-left">
+            <HeroSignupForm />
+          </div>
+          <p className="mt-3 text-[11px] font-semibold">
+            Your information is protected by our{" "}
+            <Link href="/privacy-policy/" className="text-wp-black underline">
+              Privacy Policy
+            </Link>
+            .
+          </p>
         </div>
       );
     case "posts": {
@@ -745,9 +808,11 @@ function Columns({ cols, ctx, k, parent = "1/1" }: { cols: Col[]; ctx: Ctx; k: s
     <div className="flex flex-col gap-[30px] min-[981px]:flex-row min-[981px]:gap-x-[var(--gap)]" style={{ ["--gap" as string]: `${gap.toFixed(3)}%` }}>
       {cols.map((c, i) => {
         const look = c.look ?? {};
+        // The live sidebars are #30afc0 with white text (2.6:1); they use the site's darker teal for AA.
+        const bg = look.bg && ["wp-sea", "wp-aqua", "wp-cyan", "wp-mint"].includes(look.bg) ? "wp-teal" : look.bg;
         const style: CSSProperties = {
           ["--w" as string]: `${widths[i]}%`,
-          backgroundColor: color(look.bg),
+          backgroundColor: color(bg),
           ...(c.pad ? { paddingTop: c.pad[0], paddingRight: vw(c.pad[1]), paddingBottom: c.pad[2], paddingLeft: vw(c.pad[3]) } : padStyle(look.pad)),
           ...(c.bg ? { backgroundImage: `url(${wpImage(c.bg)})`, backgroundSize: "cover", backgroundPosition: "center" } : {}),
         };
@@ -755,7 +820,7 @@ function Columns({ cols, ctx, k, parent = "1/1" }: { cols: Col[]; ctx: Ctx; k: s
           <div
             key={i}
             // The real estate pages' teal 1/4 sidebar stays in view while the page scrolls, as on the live site.
-            className={`w-full space-y-[30px] min-[981px]:w-[var(--w)] min-[981px]:shrink-0 ${c.items.length ? "" : "max-[980px]:hidden"} ${look.bg && c.w === "1/4" ? "min-[981px]:sticky min-[981px]:top-[20px] min-[981px]:self-start" : ""}`}
+            className={`w-full space-y-[30px] ${c.inline ? "inline-btns" : ""} ${bg === "wp-teal" ? "on-dark" : ""} min-[981px]:w-[var(--w)] min-[981px]:shrink-0 ${c.items.length ? "" : "max-[980px]:hidden"} ${look.bg && c.w === "1/4" ? "min-[981px]:sticky min-[981px]:top-[20px] min-[981px]:self-start" : ""}`}
             style={style}
           >
             {c.items.map((it, j) =>
@@ -764,7 +829,7 @@ function Columns({ cols, ctx, k, parent = "1/1" }: { cols: Col[]; ctx: Ctx; k: s
                   <Columns cols={(it as unknown as Row).cols} ctx={ctx} k={`${k}-c${i}-i${j}`} parent={c.w} />
                 </div>
               ) : (
-                <div key={j} className={vis(it.hide)}>
+                <div key={j} className={`${it.t === "button" ? "btn-item" : ""} ${vis(it.hide)}`}>
                   <Module it={it} ctx={ctx} k={`${k}-c${i}-i${j}`} />
                 </div>
               ),
@@ -808,13 +873,13 @@ function Banner({ title, image }: { title: ReactNode; image: string }) {
   );
 }
 
-function Hero({ hero, title, vimeo, poster }: { hero: Item; title: ReactNode; vimeo?: string; poster?: string }) {
+function Hero({ hero, title, vimeo, poster, h }: { hero: Item; title: ReactNode; vimeo?: string; poster?: string; h?: number }) {
   if (hero.signup) {
     // Home page: the Vimeo loop with the welcome line, the newsletter box and "Scroll down" at its foot.
     const btn = ((hero.buttons as Btn[]) ?? [])[0];
     return (
       <section
-        className="relative isolate flex min-h-[61vw] flex-col items-center justify-end overflow-hidden bg-wp-ink bg-cover bg-center pb-[50px] text-center text-white max-[980px]:hidden"
+        className="relative isolate flex min-h-[1149px] flex-col items-center justify-end overflow-hidden bg-wp-ink bg-cover bg-center pb-[315px] text-center text-white max-[980px]:hidden"
         style={poster ? { backgroundImage: `url(${wpImage(poster)})` } : undefined}
       >
         {vimeo ? (
@@ -833,9 +898,9 @@ function Hero({ hero, title, vimeo, poster }: { hero: Item; title: ReactNode; vi
           </div>
           <p className="mt-2 text-[12px] [text-shadow:0_1px_4px_rgb(0_0_0/60%)]">
             Your information is protected by our{" "}
-            <a href="/privacy-policy/" className="text-white underline">
+            <Link href="/privacy-policy/" className="text-white underline">
               Privacy Policy
-            </a>
+            </Link>
             .
           </p>
         </div>
@@ -849,8 +914,8 @@ function Hero({ hero, title, vimeo, poster }: { hero: Item; title: ReactNode; vi
   }
   return (
     <section
-      className="relative isolate flex min-h-[260px] items-center justify-center overflow-hidden bg-wp-ink bg-cover bg-center md:min-h-[460px]"
-      style={poster ? { backgroundImage: `url(${wpImage(poster)})` } : undefined}
+      className="relative isolate flex min-h-[260px] items-center justify-center overflow-hidden bg-wp-ink bg-cover bg-center md:min-h-[var(--hh)]"
+      style={{ ["--hh" as string]: `${h ?? 460}px`, ...(poster ? { backgroundImage: `url(${wpImage(poster)})` } : {}) }}
     >
       {vimeo ? (
         <div className="absolute inset-0 -z-10 opacity-90">
@@ -903,7 +968,7 @@ export async function DiviPage({ layout, filterId = null, query }: { layout: Div
     edits: s0.edits,
     editing: s0.editing,
     // The home page's welcome line is its desktop h1; phones get the phone-only heading as their h1.
-    hasH1: Boolean(heroItem?.title || layout.banner),
+    hasH1: Boolean(heroItem?.title || heroItem?.lead || layout.banner),
     query,
     ...data,
   };
@@ -923,6 +988,7 @@ export async function DiviPage({ layout, filterId = null, query }: { layout: Div
           return (
             <Hero
               key={i}
+              h={s.h}
               hero={hero}
               title={<T k="hero.title">{String(hero.title || hero.lead || layout.title)}</T>}
               vimeo={vimeo}
@@ -939,6 +1005,10 @@ export async function DiviPage({ layout, filterId = null, query }: { layout: Div
             </section>
           );
         }
+        // An empty section the live page keeps only for its spacing.
+        if (!s.rows.length && s.gap) {
+          return <div key={i} aria-hidden className={`h-[50px] min-[981px]:h-[var(--gap)] ${vis(s.hide)}`} style={{ ["--gap" as string]: vw(s.gap) }} />;
+        }
         const look = s.look ?? {};
         const collage = s.rows.some((r) => r.cols.some((c) => c.items.some((x) => x.t === "collage")));
         // Section padding from the live page (default: Divi's 4% of the width); phones get 50px.
@@ -948,9 +1018,13 @@ export async function DiviPage({ layout, filterId = null, query }: { layout: Div
           <section
             key={i}
             id={s.id}
-            className={`relative isolate ${s.pad && !s.pad[0] ? "" : "pt-[50px]"} ${s.pad && !s.pad[1] ? "" : "pb-[50px]"} min-[981px]:pt-[var(--spt)] min-[981px]:pb-[var(--spb)] ${vis(s.hide)}`}
-            style={{ ["--spt" as string]: spt, ["--spb" as string]: spb, backgroundColor: color(look.bg), ...bgStyle(s.bg, s.veil, s.bgfit) }}
+            className={`relative isolate ${s.popup ? "wp-popup" : ""} ${s.bgfit ? "max-[980px]:!bg-cover max-[980px]:!bg-center" : ""} ${s.pad && !s.pad[0] ? "" : "pt-[50px]"} ${s.pad && !s.pad[1] ? "" : "pb-[50px]"} min-[981px]:pt-[var(--spt)] min-[981px]:pb-[var(--spb)] ${vis(s.hide)}`}
+            style={{ ["--spt" as string]: spt, ["--spb" as string]: spb, backgroundColor: color(look.bg), ...bgStyle(s.bg, s.veil, s.bgfit), ...(look.blend ? { backgroundBlendMode: look.blend } : {}) }}
           >
+            {look.mask ? (
+              // Divi's background mask: a shape drawn over the section photo (the diagonal bands on Gallery).
+              <div aria-hidden className="pointer-events-none absolute inset-0 -z-10 bg-no-repeat [background-size:100%_100%] max-[980px]:hidden" style={{ backgroundImage: `url("${look.mask}")` }} />
+            ) : null}
             {s.rows.map((r, j) => {
               const rl = r.look ?? {};
               const empty = !r.cols.some((c) => c.items.length);
@@ -968,11 +1042,12 @@ export async function DiviPage({ layout, filterId = null, query }: { layout: Div
                 ...bgStyle(r.bg, r.veil ?? (r.bg ? "none" : undefined)),
                 ...(photoRow ? { minHeight: `min(${r.h}px, ${((r.h ?? 0) / 13.66).toFixed(1)}vw + 120px)` } : {}),
                 ...(empty && r.ratio && !photoRow ? { aspectRatio: String(r.ratio) } : {}),
+                ...(rl.minh ? { ["--rmh" as string]: `${rl.minh}px` } : {}),
               };
               return (
                 <div
                   key={j}
-                  className={`mx-auto ${collage ? "w-full px-4" : s.full ? "w-full" : "w-[80%] max-w-[var(--rmw)] min-[981px]:w-[var(--rw)]"} ${empty ? "" : "py-[30px] min-[981px]:pt-[var(--rpt)] min-[981px]:pb-[var(--rpb)]"} ${photoRow ? "flex flex-col justify-center" : ""} ${vis(r.hide)}`}
+                  className={`mx-auto ${collage ? "w-full px-4" : s.full ? "w-full" : "w-[80%] max-w-[var(--rmw)] min-[981px]:w-[var(--rw)]"} ${empty ? "" : "py-[30px] min-[981px]:pt-[var(--rpt)] min-[981px]:pb-[var(--rpb)]"} ${photoRow ? "flex flex-col justify-center" : ""} ${rl.minh ? "min-[981px]:flex min-[981px]:min-h-[var(--rmh)] [&>*]:flex-1" : ""} ${vis(r.hide)}`}
                   style={rowStyle}
                 >
                   {empty ? null : <Columns cols={r.cols} ctx={ctx} k={`s${i}-r${j}`} />}

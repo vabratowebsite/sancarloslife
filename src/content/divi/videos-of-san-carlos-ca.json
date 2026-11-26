@@ -18,12 +18,18 @@
           "h2": {
            "f": "label",
            "tt": "uppercase",
-           "s": 36
+           "s": 36,
+           "lh": "1.5em"
           }
          }
         },
         {
-         "t": "divider"
+         "t": "divider",
+         "look": {
+          "m": {
+           "dw": 40.0
+          }
+         }
         }
        ],
        "pct": 100.0
@@ -48,7 +54,8 @@
          "html": "<p style=\"text-align: center;\">Many thanks to all the lovely people and the beautiful restaurants for being part of these videos of San Carlos. Here, you will see Video Shorts from different restaurants and shops, videos of event highlights in San Carlos, such as the Hometown Days, Art and Wine Faire, and more. You can also watch videos about each of the six neighborhoods in San Carlos, and the pros and cons for each, to help you find the perfect home in your ideal neighborhood. </p>",
          "look": {
           "b": {
-           "s": 16
+           "s": 16,
+           "lh": "1.9em"
           }
          }
         }
@@ -88,7 +95,12 @@
          "html": "<h3 style=\"text-align: center;\"><span style=\"color: #12aa9b;\">Restaurant</span> Videos</h3>"
         },
         {
-         "t": "divider"
+         "t": "divider",
+         "look": {
+          "m": {
+           "dw": 40.0
+          }
+         }
         },
         {
          "t": "videos",
@@ -164,7 +176,12 @@
          "html": "<h3 style=\"text-align: center;\"><span style=\"color: #12aa9b;\">Attraction</span> Videos</h3>"
         },
         {
-         "t": "divider"
+         "t": "divider",
+         "look": {
+          "m": {
+           "dw": 40.0
+          }
+         }
         }
        ],
        "pct": 100.0
@@ -194,7 +211,12 @@
          "html": "<h3 style=\"text-align: center;\"><span style=\"color: #12aa9b;\">Event</span> Videos</h3>"
         },
         {
-         "t": "divider"
+         "t": "divider",
+         "look": {
+          "m": {
+           "dw": 40.0
+          }
+         }
         }
        ],
        "pct": 100.0
@@ -250,7 +272,12 @@
          "html": "<h3 style=\"text-align: center;\"><span style=\"color: #12aa9b;\">Neighborhood </span>Videos</h3>"
         },
         {
-         "t": "divider"
+         "t": "divider",
+         "look": {
+          "m": {
+           "dw": 40.0
+          }
+         }
         }
        ],
        "pct": 100.0
@@ -295,6 +322,5 @@
    ]
   }
  ],
- "bare": true,
  "banner": "https://sancarloslife.com/wp-content/uploads/san-carlos-ca-bay-area.png"
 }

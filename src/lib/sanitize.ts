@@ -123,7 +123,7 @@ const layoutOptions: sanitizeHtml.IOptions = {
       color: [/^#[0-9a-f]{3,8}$/i, /^rgba?\([\d\s.,%]+\)$/i],
     },
   },
-  allowedClasses: { "*": [...((options.allowedClasses as Record<string, string[]>)["*"] ?? []), "blue", "navy", "teal"] },
+  allowedClasses: { "*": [...((options.allowedClasses as Record<string, string[]>)["*"] ?? []), "blue", "navy", "teal", "as-h1", "as-h2", "as-h3", "as-h4"] },
 };
 
 export function sanitizeLayout(html: string): string {

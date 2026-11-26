@@ -18,7 +18,8 @@
           "h2": {
            "f": "label",
            "tt": "uppercase",
-           "s": 36
+           "s": 36,
+           "lh": "1.5em"
           },
           "m": {
            "ta": "center"
@@ -58,7 +59,8 @@
           "b": {
            "w": "700",
            "c": "white",
-           "s": 17
+           "s": 17,
+           "lh": "1.2em"
           }
          }
         },
@@ -76,7 +78,8 @@
           },
           "b": {
            "c": "white",
-           "s": 13
+           "s": 13,
+           "lh": "1.5em"
           }
          }
         },
@@ -99,7 +102,8 @@
           },
           "b": {
            "c": "white",
-           "s": 10
+           "s": 10,
+           "lh": "1.5em"
           }
          }
         }
@@ -204,6 +208,5 @@
    ]
   }
  ],
- "bare": true,
  "banner": "https://sancarloslife.com/wp-content/uploads/san-carlos-ca-bay-area.png"
 }

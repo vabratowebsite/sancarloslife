@@ -13,18 +13,20 @@
        "items": [
         {
          "t": "text",
-         "html": "<h1 style=\"text-align: center;\"><span style=\"color: #0c0c0c;\">El Sereno &amp; White Oaks</span></h1>",
+         "html": "<h2 class=\"as-h1\" style=\"text-align: center;\"><span style=\"color: #0c0c0c;\">El Sereno &amp; White Oaks</span></h2>",
          "look": {
           "h2": {
            "f": "label",
            "tt": "uppercase",
-           "s": 36
+           "s": 36,
+           "lh": "1.5em"
           },
           "b": {
            "f": "raleway-real",
            "w": "400",
            "c": "white",
            "s": 77,
+           "lh": "1em",
            "ps": 80
           },
           "h1": {
@@ -53,6 +55,7 @@
     "desktop"
    ],
    "look": {
+    "bg": "wp-sky",
     "pad": {
      "t": 28,
      "b": 14
@@ -103,7 +106,8 @@
    "pad": [
     0,
     0
-   ]
+   ],
+   "h": 210
   },
   {
    "rows": [
@@ -124,11 +128,13 @@
           "b": {
            "f": "heading",
            "w": "400",
-           "s": 49
+           "s": 49,
+           "lh": "1.25em"
           },
           "h2": {
            "f": "heading",
            "s": 50,
+           "lh": "1.1em",
            "ps": 35
           }
          }
@@ -228,6 +234,7 @@
           },
           "b": {
            "s": 21,
+           "lh": "1.5em",
            "ps": 17
           }
          }
@@ -649,7 +656,8 @@
            "ta": "left",
            "f": "heading",
            "c": "white",
-           "s": 35
+           "s": 35,
+           "lh": "1.2em"
           },
           "m": {
            "pad": {
@@ -662,6 +670,7 @@
            "f": "heading",
            "c": "white",
            "s": 35,
+           "lh": "1.2em",
            "ta": "left"
           }
          }
@@ -686,7 +695,8 @@
            "ta": "left",
            "f": "heading",
            "c": "white",
-           "s": 35
+           "s": 35,
+           "lh": "1.2em"
           },
           "m": {
            "sh": 1,
@@ -699,6 +709,7 @@
            "f": "heading",
            "c": "white",
            "s": 35,
+           "lh": "1.2em",
            "ta": "left"
           }
          }
@@ -723,7 +734,8 @@
            "ta": "left",
            "f": "heading",
            "c": "white",
-           "s": 35
+           "s": 35,
+           "lh": "1.2em"
           },
           "m": {
            "sh": 1,
@@ -736,6 +748,7 @@
            "f": "heading",
            "c": "white",
            "s": 35,
+           "lh": "1.2em",
            "ta": "left"
           }
          }
@@ -760,7 +773,8 @@
            "ta": "left",
            "f": "heading",
            "c": "white",
-           "s": 35
+           "s": 35,
+           "lh": "1.2em"
           },
           "m": {
            "sh": 1,
@@ -773,6 +787,7 @@
            "f": "heading",
            "c": "white",
            "s": 35,
+           "lh": "1.2em",
            "ta": "left"
           }
          }
@@ -797,7 +812,8 @@
            "ta": "left",
            "f": "heading",
            "c": "white",
-           "s": 35
+           "s": 35,
+           "lh": "1.2em"
           },
           "m": {
            "sh": 1,
@@ -810,6 +826,7 @@
            "f": "heading",
            "c": "white",
            "s": 35,
+           "lh": "1.2em",
            "ta": "left"
           }
          }
@@ -833,6 +850,5 @@
     55
    ]
   }
- ],
- "bare": true
+ ]
 }

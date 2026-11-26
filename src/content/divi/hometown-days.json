@@ -31,6 +31,7 @@
            "f": "raleway-real",
            "c": "wp-black",
            "s": 77,
+           "lh": "1.1em",
            "ta": "center",
            "ps": 42
           },
@@ -38,6 +39,7 @@
            "f": "raleway-real",
            "c": "wp-black",
            "s": 77,
+           "lh": "1.1em",
            "ta": "center",
            "ps": 42
           },
@@ -45,6 +47,7 @@
            "f": "raleway-real",
            "c": "wp-black",
            "s": 77,
+           "lh": "1.1em",
            "ta": "center",
            "ps": 42
           },
@@ -52,6 +55,7 @@
            "f": "raleway-real",
            "c": "wp-black",
            "s": 77,
+           "lh": "1.1em",
            "ta": "center",
            "ps": 42
           },
@@ -59,6 +63,7 @@
            "f": "raleway-real",
            "c": "wp-black",
            "s": 77,
+           "lh": "1.1em",
            "ta": "center",
            "ps": 42
           },
@@ -66,6 +71,7 @@
            "f": "raleway-real",
            "c": "wp-black",
            "s": 77,
+           "lh": "1.1em",
            "ta": "center",
            "ps": 42
           }
@@ -259,7 +265,8 @@
           "h2": {
            "f": "label",
            "tt": "uppercase",
-           "s": 36
+           "s": 36,
+           "lh": "1.5em"
           },
           "m": {
            "pad": {
@@ -1091,6 +1098,9 @@
          "t": "text",
          "html": "<h5>May 16, Saturday, 9:40 AM - Onwards | Laurel Street Pedestrian Plaza</h5>",
          "look": {
+          "h1": {
+           "c": "wp-teal"
+          },
           "h5": {
            "c": "wp-black",
            "s": 21,
@@ -1264,6 +1274,9 @@
          "t": "text",
          "html": "<h5>May 16, Saturday, Shortly After the Parade | Arroyo Hill to Burton Park</h5>",
          "look": {
+          "h1": {
+           "c": "wp-teal"
+          },
           "h5": {
            "c": "wp-black",
            "s": 21,
@@ -1431,6 +1444,9 @@
          "t": "text",
          "html": "<h5>May 17, Sunday, 11:20 AM - 11:45 PM | Burton Park</h5>",
          "look": {
+          "h1": {
+           "c": "wp-teal"
+          },
           "h5": {
            "c": "wp-black",
            "s": 21,
@@ -1865,6 +1881,9 @@
          "t": "text",
          "html": "<h5>Saturday, May 16, 3:00 PM - 6:00 PM | Burton Park</h5>",
          "look": {
+          "h1": {
+           "c": "wp-teal"
+          },
           "h5": {
            "c": "wp-black",
            "s": 21,
@@ -3222,7 +3241,5 @@
     55
    ]
   }
- ],
- "bare": true,
- "banner": "https://sancarloslife.com/wp-content/uploads/san-carlos-ca-bay-area.png"
+ ]
 }
