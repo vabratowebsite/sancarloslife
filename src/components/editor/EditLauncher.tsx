@@ -10,7 +10,7 @@ import { useSyncExternalStore } from "react";
 const noop = () => () => {};
 const readHref = () => {
   if (!document.cookie.split("; ").includes("scl-editor=1")) return null;
-  const m = document.querySelector<HTMLElement>("[data-edit-page]");
+  const m = document.querySelector<HTMLElement>("[data-edit-page], [data-edit-launch]");
   return m ? `/edit/?path=${encodeURIComponent(m.dataset.editPath || location.pathname)}` : null;
 };
 

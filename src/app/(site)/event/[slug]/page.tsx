@@ -6,12 +6,13 @@ import { notFound } from "next/navigation";
 import { Breadcrumbs } from "@/components/content/Breadcrumbs";
 import { RichText } from "@/components/content/RichText";
 import { JsonLd } from "@/components/seo/JsonLd";
+import { DocMarker, docImgAttrs, editableDoc, F, getDraftBySlug } from "@/lib/docEdits/render";
 import { occurrences } from "@/lib/events/recurrence";
 import { formatDate, formatTime, plainText } from "@/lib/format";
 import { mediaSrc } from "@/lib/media";
 import { getEventBySlug } from "@/lib/queries/events";
 import { absolute, buildMetadata } from "@/lib/seo";
-import type { EventCategory, Organizer, Venue } from "@/payload-types";
+import type { Event, EventCategory, Organizer, Venue } from "@/payload-types";
 
 type Props = { params: Promise<{ slug: string }> };
 
@@ -33,8 +34,17 @@ const mapsLink = (v: Venue) =>
 
 export default async function EventPage({ params }: Props) {
   const { slug } = await params;
-  const event = await getEventBySlug(slug);
+  // Staff in edit mode also see events that aren't on the calendar yet (drafts, pending submissions).
+  const event = (await getDraftBySlug<Event>("events", slug)) ?? (await getEventBySlug(slug));
   if (!event) notFound();
+  await editableDoc({
+    collection: "events",
+    id: event.id,
+    path: `/event/${slug}/`,
+    title: event.title,
+    // Events have no drafts: a published event is changed in the admin, never on the page.
+    locked: event.status === "published" || event.status === "archived" ? "This event is already on the calendar, so it's changed in the admin (Open in the admin). Events waiting for approval can be edited here." : undefined,
+  });
   const venue = typeof event.venue === "object" ? (event.venue as Venue) : undefined;
   const organizer = typeof event.organizer === "object" ? (event.organizer as Organizer) : undefined;
   const categories = (event.categories ?? []).filter((c): c is EventCategory => typeof c === "object");
@@ -76,6 +86,7 @@ export default async function EventPage({ params }: Props) {
   return (
     <div className="container-site grid grid-cols-[minmax(0,1fr)] gap-10 py-10 lg:grid-cols-[minmax(0,8fr)_minmax(0,4fr)]">
       <article className="min-w-0">
+        <DocMarker />
         <Breadcrumbs
           items={[
             { name: "Events", path: "/events/" },
@@ -88,13 +99,16 @@ export default async function EventPage({ params }: Props) {
             This event has passed. See <Link href="/events/">what&rsquo;s coming up</Link> in San Carlos.
           </p>
         )}
-        <h1 className="mt-3 text-h2 md:text-h1">{event.title}</h1>
+        <h1 className="mt-3 text-h2 md:text-h1">
+          <F k="title">{event.title}</F>
+        </h1>
         <p className="eyebrow mt-3 text-coral-700">
           <time dateTime={start}>{when}</time>
           {event.rrule && " · Repeats"}
         </p>
         {cover && (
           <Image
+            {...docImgAttrs("cover", cover)}
             src={cover.src}
             alt={cover.alt}
             width={cover.width}
@@ -104,7 +118,7 @@ export default async function EventPage({ params }: Props) {
             className="mt-6 w-full rounded-card object-cover"
           />
         )}
-        <RichText data={event.body} className="mt-8" />
+        <RichText data={event.body} className="mt-8" editPath="body" />
         {categories.length > 0 && (
           <ul className="mt-8 flex flex-wrap gap-2" aria-label="Categories">
             {categories.map((c) => (

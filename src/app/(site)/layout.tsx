@@ -11,6 +11,7 @@ import { indexingAllowed } from "@/lib/indexing";
 import { getSettings } from "@/lib/queries/settings";
 
 import "./globals.css";
+import "./desk-content.css";
 
 export const metadata: Metadata = {
   metadataBase: new URL(process.env.NEXT_PUBLIC_SITE_URL || "https://sancarloslife.com"),

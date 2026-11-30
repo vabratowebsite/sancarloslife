@@ -6,6 +6,7 @@ import { PostCard } from "@/components/content/PostCard";
 import { RichText } from "@/components/content/RichText";
 import { SidebarCta } from "@/components/layout/SidebarCta";
 import { JsonLd } from "@/components/seo/JsonLd";
+import { DocMarker, docImgAttrs, editableDoc, F } from "@/lib/docEdits/render";
 import { formatDate, plainText } from "@/lib/format";
 import { mediaSrc } from "@/lib/media";
 import { getRelatedPosts } from "@/lib/queries/posts";
@@ -20,6 +21,7 @@ export async function PostView({ post }: { post: Post }) {
   const cover = mediaSrc(post.cover, "hero");
   const category = (post.categories ?? []).find((c): c is Category => typeof c === "object");
   const path = `/${post.slug}/`;
+  await editableDoc({ collection: "posts", id: post.id, path, title: post.title });
   const isRealEstate = (post.categories ?? []).some((c) => typeof c === "object" && /real-estate/.test(c.slug ?? ""));
 
   const article = {
@@ -38,6 +40,7 @@ export async function PostView({ post }: { post: Post }) {
   return (
     <div className="container-site grid grid-cols-[minmax(0,1fr)] gap-10 py-10 lg:grid-cols-[minmax(0,8fr)_minmax(0,4fr)]">
       <article className="min-w-0">
+        <DocMarker />
         <Breadcrumbs
           items={[
             { name: "Blog", path: "/san-carlos-life-blog/" },
@@ -45,7 +48,9 @@ export async function PostView({ post }: { post: Post }) {
             { name: post.title, path },
           ]}
         />
-        <h1 className="mt-3 text-h2 md:text-h1">{post.title}</h1>
+        <h1 className="mt-3 text-h2 md:text-h1">
+          <F k="title">{post.title}</F>
+        </h1>
         <p className="mt-4 flex flex-wrap items-center gap-x-3 gap-y-1 text-small text-ink-500">
           <span>By San Carlos Life</span>
           {post.publishedAt && (
@@ -65,6 +70,7 @@ export async function PostView({ post }: { post: Post }) {
         {cover && (
           <figure className="mt-6">
             <Image
+              {...docImgAttrs("cover", cover)}
               src={cover.src}
               alt={cover.alt}
               width={cover.width}
@@ -75,7 +81,7 @@ export async function PostView({ post }: { post: Post }) {
             />
           </figure>
         )}
-        <RichText data={post.body} className="mt-8" />
+        <RichText data={post.body} className="mt-8" editPath="body" />
 
         {isRealEstate && (
           <div className="mt-10 flex flex-col items-start justify-between gap-4 rounded-card bg-teal-700 p-6 text-white sm:flex-row sm:items-center">

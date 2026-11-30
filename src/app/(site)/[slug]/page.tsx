@@ -17,6 +17,8 @@ import { getDeskPage } from "@/lib/queries/desk";
 import { getPostBySlug } from "@/lib/queries/posts";
 import { buildMetadata } from "@/lib/seo";
 import { JsonLd } from "@/components/seo/JsonLd";
+import { getDraftBySlug } from "@/lib/docEdits/render";
+import type { DeskPage, Post } from "@/payload-types";
 
 /**
  * Root-level URLs, exactly as on WordPress: blog posts (/<post-slug>/), code
@@ -30,11 +32,12 @@ async function resolve(slug: string) {
   // Pages kept exactly as laid out on WordPress (sections, order, photos).
   const layout = slug === "home" ? null : diviLayout(slug); // "home" is the front page
   if (layout) return { kind: "divi" as const, layout };
-  const post = await getPostBySlug(slug);
+  // Staff in edit mode see the latest draft (review-queue items wait there).
+  const post = (await getDraftBySlug<Post>("posts", slug)) ?? (await getPostBySlug(slug));
   if (post) return { kind: "post" as const, post };
   const page = staticPage(slug);
   if (page) return { kind: "page" as const, page };
-  const desk = await getDeskPage(slug);
+  const desk = (await getDraftBySlug<DeskPage>("desk-pages", slug)) ?? (await getDeskPage(slug));
   if (desk) return { kind: "desk" as const, desk };
   const hood = await getNeighborhoodBySlug(slug);
   if (hood) return { kind: "neighborhood" as const, hood };

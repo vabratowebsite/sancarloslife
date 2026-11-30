@@ -4,6 +4,7 @@ import type { ReactNode } from "react";
 
 import { Breadcrumbs } from "@/components/content/Breadcrumbs";
 import { RichText } from "@/components/content/RichText";
+import { DocMarker, docImgAttrs, editableDoc, F, FP } from "@/lib/docEdits/render";
 import { SiteMap } from "@/components/divi/SiteMap";
 import { YouTubeLite } from "@/components/divi/YouTubeLite";
 import { JsonLd } from "@/components/seo/JsonLd";
@@ -75,6 +76,7 @@ export async function PlaceView({ place }: { place: Place }) {
   const isFood = place.type === "restaurant" || place.type === "bar";
   const g = place.guide ?? {};
   const path = placePath(place);
+  await editableDoc({ collection: "places", id: place.id, path, title: place.name });
   const links = place.links ?? [];
   const address = place.address || "";
   const street = address.split(",")[0];
@@ -237,7 +239,12 @@ export async function PlaceView({ place }: { place: Place }) {
                   i >= 3 ? "hidden md:block" : ""
                 } ${mosaic.length < 4 && i > 0 ? "md:col-span-2" : ""}`}
               >
-                <Image src={src.src} alt={p.alt} fill priority={i === 0} sizes={i === 0 ? "(min-width: 768px) 50vw, 100vw" : "(min-width: 768px) 25vw, 50vw"} className="object-cover" />
+                <Image
+                  {...(i === 0 && media(place.cover)?.id === p.m.id ? docImgAttrs("cover", { ...src, alt: p.alt }) : {})}
+                  src={src.src}
+                  alt={p.alt}
+                  fill
+                  priority={i === 0} sizes={i === 0 ? "(min-width: 768px) 50vw, 100vw" : "(min-width: 768px) 25vw, 50vw"} className="object-cover" />
               </figure>
             );
           })}
@@ -258,7 +265,10 @@ export async function PlaceView({ place }: { place: Place }) {
           {isFood ? (place.type === "bar" ? "Bar" : "Restaurant") : place.type === "service" ? "Service" : "Shop"}
           {g.area || (place.street && STREETS[place.street]) ? <span className="text-ink-500"> · {(g.area || STREETS[place.street!]).split(",")[0]}</span> : null}
         </p>
-        <h1 className="mt-1 font-heading text-h2 text-ink-900 md:text-h1">{place.name}</h1>
+        <DocMarker />
+        <h1 className="mt-1 font-heading text-h2 text-ink-900 md:text-h1">
+          <F k="name">{place.name}</F>
+        </h1>
         <p className="mt-2 flex flex-wrap items-center gap-x-3 gap-y-1 text-ink-500">
           {[categories.slice(0, 3).join(" · "), place.priceRange, street].filter(Boolean).map((t, i) => (
             <span key={i} className="flex items-center gap-3">
@@ -267,7 +277,11 @@ export async function PlaceView({ place }: { place: Place }) {
             </span>
           ))}
         </p>
-        {g.tagline ? <p className="mt-2 max-w-3xl text-lg text-ink-900">{g.tagline}</p> : null}
+        {g.tagline ? (
+          <p className="mt-2 max-w-3xl text-lg text-ink-900">
+            <F k="guide.tagline">{g.tagline}</F>
+          </p>
+        ) : null}
       </header>
 
       <nav aria-label="On this page" className="sticky top-0 z-20 -mx-4 mt-6 flex gap-1 overflow-x-auto border-b border-ink-500/20 bg-white px-4 [scrollbar-width:none]">
@@ -302,7 +316,9 @@ export async function PlaceView({ place }: { place: Place }) {
               {g.summary ? (
                 <div className="rounded-card border-l-4 border-teal-500 bg-sand-100 p-5">
                   <p className="eyebrow text-xs text-teal-700">In short</p>
-                  <p className="mt-1 text-ink-900">{g.summary}</p>
+                  <p className="mt-1 text-ink-900">
+                    <F k="guide.summary">{g.summary}</F>
+                  </p>
                 </div>
               ) : null}
               {g.goodFor?.length ? (
@@ -316,23 +332,30 @@ export async function PlaceView({ place }: { place: Place }) {
               ) : null}
               {story.length ? (
                 <div className="mt-6 space-y-3">
-                  {story.map((s) => (
+                  {story.map((s) => {
+                    const si = (g.story ?? []).indexOf(s);
+                    return (
                     <div key={s.heading}>
-                      <h3 className="font-heading text-h4 text-ink-900">{s.heading}</h3>
+                      <h3 className="font-heading text-h4 text-ink-900">
+                        <F k={`guide.story.${si}.heading`}>{s.heading}</F>
+                      </h3>
                       {s.text
                         .split(/\n\s*\n/)
-                        .filter(Boolean)
+                        .filter((t) => t.trim())
                         .map((para, i) => (
                           <p key={i} className="mt-2 text-ink-900">
-                            {para}
+                            <FP k={`guide.story.${si}.text`} i={i}>
+                              {para}
+                            </FP>
                           </p>
                         ))}
                     </div>
-                  ))}
+                    );
+                  })}
                 </div>
               ) : place.body ? (
                 <div className="mt-6">
-                  <RichText data={place.body} />
+                  <RichText data={place.body} editPath="body" />
                 </div>
               ) : null}
             </Section>
@@ -349,8 +372,14 @@ export async function PlaceView({ place }: { place: Place }) {
                         <Image src={img.src} alt={media(x.image)?.alt || x.name} width={img.width} height={img.height} sizes="132px" className="aspect-[3/2] w-24 flex-none rounded-button object-cover md:w-[132px]" />
                       ) : null}
                       <div>
-                        <h3 className="font-sans text-lg font-bold text-ink-900">{x.name}</h3>
-                        {x.description ? <p className="mt-1 text-ink-900">{x.description}</p> : null}
+                        <h3 className="font-sans text-lg font-bold text-ink-900">
+                          <F k={`guide.items.${(g.items ?? []).indexOf(x)}.name`}>{x.name}</F>
+                        </h3>
+                        {x.description ? (
+                          <p className="mt-1 text-ink-900">
+                            <F k={`guide.items.${(g.items ?? []).indexOf(x)}.description`}>{x.description}</F>
+                          </p>
+                        ) : null}
                       </div>
                     </li>
                   );
@@ -425,7 +454,11 @@ export async function PlaceView({ place }: { place: Place }) {
                 ) : (
                   <p className="text-small text-ink-500">Call ahead for current hours.</p>
                 )}
-                {g.hoursNote ? <p className="mt-2 text-small text-ink-900">{g.hoursNote}</p> : null}
+                {g.hoursNote ? (
+                  <p className="mt-2 text-small text-ink-900">
+                    <F k="guide.hoursNote">{g.hoursNote}</F>
+                  </p>
+                ) : null}
                 {g.hoursSource ? <p className="mt-1 text-xs text-ink-500">{g.hoursSource}</p> : null}
                 {address ? (
                   <p className="mt-4 text-small text-ink-900">
@@ -438,14 +471,18 @@ export async function PlaceView({ place }: { place: Place }) {
             </div>
             {g.know?.length ? (
               <ul className="mt-6 grid gap-3 sm:grid-cols-2">
-                {g.know.map((k) => (
+                {g.know.map((k, ki) => (
                   <li key={k.label} className="flex gap-3 rounded-card bg-sand-100 p-4">
                     <span className="text-teal-700">
                       <Icon d={ICONS.info} />
                     </span>
                     <div>
-                      <b className="block text-ink-900">{k.label}</b>
-                      <span className="text-small text-ink-900">{k.value}</span>
+                      <b className="block text-ink-900">
+                        <F k={`guide.know.${ki}.label`}>{k.label}</F>
+                      </b>
+                      <span className="text-small text-ink-900">
+                        <F k={`guide.know.${ki}.value`}>{k.value}</F>
+                      </span>
                     </div>
                   </li>
                 ))}
@@ -496,8 +533,12 @@ export async function PlaceView({ place }: { place: Place }) {
               <div className="space-y-2">
                 {faq.map((f) => (
                   <details key={f.question} className="divi-toggle">
-                    <summary>{f.question}</summary>
-                    <p className="text-ink-900">{f.answer}</p>
+                    <summary>
+                      <F k={`guide.faq.${(g.faq ?? []).indexOf(f)}.question`}>{f.question}</F>
+                    </summary>
+                    <p className="text-ink-900">
+                      <F k={`guide.faq.${(g.faq ?? []).indexOf(f)}.answer`}>{f.answer}</F>
+                    </p>
                   </details>
                 ))}
               </div>

@@ -11,11 +11,18 @@ import {
 import { createPortal } from "react-dom";
 
 import {
+  listDocVersions,
+  restoreDocVersion,
+  saveDocEdits,
+  type DocVersionRow,
+} from "@/app/(site)/_actions/docEdits";
+import {
   listPageVersions,
   restorePageVersion,
   savePageEdits,
   type VersionRow,
 } from "@/app/(site)/_actions/pageEdits";
+import type { DocCollection } from "@/lib/docEdits/render";
 import type { ImageEdit, TextEdit } from "@/lib/pageEdits";
 
 /**
@@ -43,16 +50,34 @@ const BAR =
   "eyebrow rounded-button border-2 px-3 py-2 text-xs disabled:opacity-40";
 
 const noop = () => () => {};
-let pageCache: { key: string; path: string } | null | undefined;
+/** What this page edits: the site's own page (page-edits) or a document in the review queue (a new draft). */
+type Target = {
+  key: string;
+  path: string;
+  doc?: { collection: DocCollection; id: string; title: string; locked: string };
+};
+let pageCache: Target | null | undefined;
 const readPage = () => {
   if (pageCache === undefined) {
+    const d = document.querySelector<HTMLElement>("[data-edit-doc]");
     const m = document.querySelector<HTMLElement>("[data-edit-page]");
-    pageCache = m?.dataset.editPage
+    pageCache = d?.dataset.editDoc
       ? {
-          key: m.dataset.editPage,
-          path: m.dataset.editPath || location.pathname,
+          key: `${d.dataset.editDoc}:${d.dataset.editId}`,
+          path: d.dataset.editPath || location.pathname,
+          doc: {
+            collection: d.dataset.editDoc as DocCollection,
+            id: d.dataset.editId || "",
+            title: d.dataset.editTitle || "",
+            locked: d.dataset.editLocked || "",
+          },
         }
-      : null;
+      : m?.dataset.editPage
+        ? {
+            key: m.dataset.editPage,
+            path: m.dataset.editPath || location.pathname,
+          }
+        : null;
   }
   return pageCache;
 };
@@ -75,6 +100,9 @@ export function PageEditor() {
     current?: VersionRow;
     history: VersionRow[];
   } | null>(null);
+  const [docVersions, setDocVersions] = useState<DocVersionRow[] | null>(null);
+  const doc = page?.doc;
+  const canEdit = Boolean(page && !doc?.locked);
   const [showVersions, setShowVersions] = useState(false);
   const [photo, setPhoto] = useState<HTMLImageElement | null>(null);
   // A "Change photo" button over each editable photo (some sit under text or links).
@@ -191,6 +219,7 @@ export function PageEditor() {
           width: Number(d.w) || 1200,
           height: Number(d.h) || 800,
           alt: d.editAlt ?? "",
+          orig: d.editOrig,
         };
     });
     return { texts, images };
@@ -199,6 +228,19 @@ export function PageEditor() {
   const save = async () => {
     if (!page) return;
     setState("Saving…");
+    if (doc) {
+      const r = await saveDocEdits(doc.collection, doc.id, page.path, collect() as Parameters<typeof saveDocEdits>[3]);
+      if (r.ok) {
+        setDirty(false);
+        const n = r.data?.changes ?? 0;
+        const left = r.data?.skipped ?? 0;
+        setState(
+          `Saved as a new draft · ${n} change${n === 1 ? "" : "s"} · waiting for approval in the queue${left ? ` · ${left} change${left === 1 ? "" : "s"} couldn't be applied (the draft had changed): press Discard and redo them` : ""} · ${new Date().toLocaleTimeString([], { hour: "numeric", minute: "2-digit" })}`,
+        );
+        if (showVersions) loadVersions();
+      } else setState(r.message);
+      return;
+    }
     const res = await savePageEdits(page.key, page.path, collect());
     if (res.ok) {
       setDirty(false);
@@ -217,6 +259,11 @@ export function PageEditor() {
 
   const loadVersions = async () => {
     if (!page) return;
+    if (doc) {
+      const r = await listDocVersions(doc.collection, doc.id);
+      setDocVersions(r.ok ? (r.data?.history ?? []) : []);
+      return;
+    }
     const r = await listPageVersions(page.key);
     setVersions(r.ok ? (r.data ?? { history: [] }) : { history: [] });
   };
@@ -229,7 +276,7 @@ export function PageEditor() {
     )
       return;
     setState("Restoring…");
-    const r = await restorePageVersion(page.key, page.path, id);
+    const r = doc ? await restoreDocVersion(doc.collection, doc.id, page.path, id) : await restorePageVersion(page.key, page.path, id);
     if (r.ok) {
       setDirty(false);
       location.reload();
@@ -260,23 +307,37 @@ export function PageEditor() {
       <div className="container-site flex flex-wrap items-center gap-x-4 gap-y-2 py-2">
         <div className="min-w-0 flex-1">
           <p className="eyebrow text-xs text-teal-700">
-            {page ? "Editing page" : "This page can't be edited here"}
+            {doc ? `Editing the draft: ${doc.title}` : page ? "Editing page" : "This page can't be edited here"}
           </p>
           <p
             className="truncate text-small text-ink-500"
             role="status"
             aria-live="polite"
           >
-            {page
-              ? state ||
-                (editing
-                  ? "Click any text to change it. Click a photo to swap it. Only words and photos change: formatting, links and layout stay as they are. Press Save when you're done."
-                  : "Press Edit text to start.")
-              : "Posts, events, places and neighborhoods are edited in the admin."}
+            {doc?.locked
+              ? doc.locked
+              : page
+                ? state ||
+                  (editing
+                    ? doc
+                      ? "Click any text to change it. Click a photo to swap it. Save keeps your changes as a new draft in the approval queue; the live page changes only when it's approved."
+                      : "Click any text to change it. Click a photo to swap it. Only words and photos change: formatting, links and layout stay as they are. Press Save when you're done."
+                    : doc
+                      ? "You're looking at the latest draft. Press Edit text to change it."
+                      : "Press Edit text to start.")
+                : "Neighborhoods and site settings are edited in the admin."}
           </p>
         </div>
         <div className="flex flex-wrap gap-2">
-          {page && (
+          {doc && (
+            <a
+              href={`/admin/collections/${doc.collection}/${doc.id}`}
+              className={`${BAR} border-teal-700 text-teal-700 no-underline`}
+            >
+              Open in the admin
+            </a>
+          )}
+          {canEdit && (
             <>
               <button
                 type="button"
@@ -333,7 +394,35 @@ export function PageEditor() {
         </div>
       </div>
 
-      {showVersions && page && (
+      {showVersions && doc && (
+        <div className="container-site border-t border-teal-50 py-3 text-small">
+          {!docVersions ? (
+            <p>Loading versions…</p>
+          ) : (
+            <>
+              <p className="font-bold">Earlier versions of this draft (newest first)</p>
+              {docVersions.length === 0 ? <p className="mt-2">No earlier versions yet.</p> : null}
+              <ol className="mt-2 grid gap-1">
+                {docVersions.map((h) => (
+                  <li key={h.id} className="flex flex-wrap items-center gap-2">
+                    {when(h.updatedAt)}
+                    {h.status === "published" ? " (published)" : h.status === "draft" ? " (draft)" : ""}
+                    <button
+                      type="button"
+                      onClick={() => restore(h.id)}
+                      className="rounded-button border border-teal-700 px-2 py-0.5 text-xs text-teal-700"
+                    >
+                      Restore as the newest draft
+                    </button>
+                  </li>
+                ))}
+              </ol>
+            </>
+          )}
+        </div>
+      )}
+
+      {showVersions && page && !doc && (
         <div className="container-site border-t border-teal-50 py-3 text-small">
           {!versions ? (
             <p>Loading versions…</p>

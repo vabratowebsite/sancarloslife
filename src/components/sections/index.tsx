@@ -12,6 +12,7 @@ import { mediaSrc } from "@/lib/media";
 import { listParks, listTestimonials } from "@/lib/queries/community";
 import { listOccurrences } from "@/lib/queries/events";
 import { listPlaces } from "@/lib/queries/places";
+import { docImgAttrs, F } from "@/lib/docEdits/render";
 import { editImgAttrs, ei, T, tx } from "@/lib/pageEdits";
 import { listPosts } from "@/lib/queries/posts";
 import { telHref } from "@/lib/queries/settings";
@@ -31,8 +32,9 @@ import type { Post } from "@/payload-types";
 const tt = (
   ek: string | undefined,
   k: string,
-  s: string | undefined,
-): ReactNode => (s ? ek ? <T k={`${ek}.${k}`}>{s}</T> : s : null);
+  s: ReactNode,
+): ReactNode =>
+  typeof s === "string" ? (s ? ek ? <T k={`${ek}.${k}`}>{s}</T> : s : null) : (s ?? null);
 /** A photo, swapped if the editor saved a replacement. */
 const im = (ek: string | undefined, k: string, img: Img) =>
   ek ? ei(`${ek}.${k}`, img) : img;
@@ -69,7 +71,8 @@ export function SmartLink({
 type SectionProps = {
   id: string;
   eyebrow?: string;
-  heading?: string;
+  /** A string, or editable words from a document (<F>). */
+  heading?: ReactNode;
   band?: boolean;
   more?: LinkItem;
   ek?: string;
@@ -367,9 +370,9 @@ export function Cta({
   ek,
 }: {
   id?: string;
-  heading: string;
-  text?: string;
-  buttons: LinkItem[];
+  heading: ReactNode;
+  text?: ReactNode;
+  buttons: (LinkItem & { node?: ReactNode })[];
   tone?: "teal" | "sand";
   ek?: string;
 }) {
@@ -399,7 +402,7 @@ export function Cta({
                   : `${btn} ${i === 0 ? "border-teal-700 bg-teal-700 text-white hover:bg-teal-500" : "border-teal-700 text-teal-700 hover:bg-white"}`
               }
             >
-              {tt(ek, `${i}.button`, b.label)}
+              {b.node ?? tt(ek, `${i}.button`, b.label)}
             </SmartLink>
           ))}
         </div>
@@ -412,9 +415,12 @@ export function Cta({
 export function Faq({
   items,
   ek,
+  dk,
 }: {
   items: { question: string; answer: string }[];
   ek?: string;
+  /** The document's FAQ array (on-page editing of review-queue drafts), e.g. "faq". */
+  dk?: string;
 }) {
   // Structured data uses the edited words too.
   const q = (i: number, s: string) => (ek ? tx(`${ek}.${i}.q`, s) : s);
@@ -426,7 +432,7 @@ export function Faq({
           <details key={i} className="group p-5">
             <summary className="cursor-pointer list-none font-bold marker:hidden">
               <span className="flex items-start justify-between gap-4">
-                <span>{tt(ek, `${i}.q`, f.question)}</span>
+                <span>{dk ? <F k={`${dk}.${i}.question`}>{f.question}</F> : tt(ek, `${i}.q`, f.question)}</span>
                 <span
                   className="text-teal-700 transition-transform group-open:rotate-45"
                   aria-hidden="true"
@@ -436,7 +442,7 @@ export function Faq({
               </span>
             </summary>
             <p className="mt-3 whitespace-pre-line text-ink-500">
-              {tt(ek, `${i}.a`, f.answer)}
+              {dk ? <F k={`${dk}.${i}.answer`}>{f.answer}</F> : tt(ek, `${i}.a`, f.answer)}
             </p>
           </details>
         ))}
@@ -619,12 +625,16 @@ export function PageHero({
   image,
   crumbs,
   ek,
+  imageKey,
 }: {
-  title: string;
-  subheading?: string;
+  /** A string, or editable words from a document (<F>). */
+  title: ReactNode;
+  subheading?: ReactNode;
   image?: Img;
   crumbs: ReactNode;
   ek?: string;
+  /** The document's upload field for this photo (on-page editing of review-queue drafts). */
+  imageKey?: string;
 }) {
   const img = image && im(ek, "image", image);
   return (
@@ -632,6 +642,7 @@ export function PageHero({
       {img && (
         <Image
           {...editImgAttrs(img)}
+          {...(imageKey ? docImgAttrs(imageKey, img) : {})}
           src={img.src}
           alt=""
           fill

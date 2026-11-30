@@ -20,7 +20,7 @@ const options: sanitizeHtml.IOptions = {
     "p", "br", "hr", "h2", "h3", "h4", "h5", "h6", "strong", "b", "em", "i", "u", "s", "sup", "sub", "small",
     "a", "ul", "ol", "li", "blockquote", "figure", "figcaption", "img", "picture", "source",
     "table", "thead", "tbody", "tfoot", "tr", "th", "td", "caption", "colgroup", "col",
-    "div", "span", "iframe", "video", "audio", "code", "pre", "mark", "abbr", "cite", "dl", "dt", "dd",
+    "div", "span", "iframe", "video", "audio", "code", "pre", "mark", "abbr", "cite", "dl", "dt", "dd", "time",
   ],
   allowedAttributes: {
     a: ["href", "title", "target", "rel", "id"],
@@ -31,12 +31,18 @@ const options: sanitizeHtml.IOptions = {
     audio: ["src", "controls", "preload"],
     table: ["tabindex"],
     th: ["colspan", "rowspan", "scope"],
+    time: ["datetime"],
     td: ["colspan", "rowspan"],
     "*": ["id", "class"],
   },
   allowedClasses: {
-    // Only our own styling hooks survive; Divi/WordPress classes are dropped.
-    "*": ["align-center", "align-left", "align-right", "lead", "note", "wp-caption"],
+    // Only our own styling hooks survive; Divi/WordPress classes are dropped. scl-* and the
+    // few plain words inside them are the Operations Desk's classes (desk-content.css).
+    "*": [
+      "align-center", "align-left", "align-right", "lead", "note", "wp-caption",
+      "scl-*", "navy", "m", "num", "new", "newtag", "pos", "done", "now", "pro", "con", "k", "stat", "attribution",
+      "oppose", "support", "mixed", "question", "suggestion", "row", "ph", "cat", "stage", "soft",
+    ],
   },
   allowedSchemes: ["http", "https", "mailto", "tel"],
   allowedIframeHostnames: IFRAME_HOSTS,

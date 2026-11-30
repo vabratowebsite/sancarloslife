@@ -5,6 +5,7 @@ import type { AdminViewServerProps } from "payload";
 
 import { isAdminUser } from "@/access/roles";
 import { mockAllowed } from "@/lib/ai/providers";
+import { placePath } from "@/lib/queries/places";
 
 import { approveItem, generateAction, rejectItem, runJobNow } from "./actions";
 import { SuggestPhotos } from "./SuggestPhotos";
@@ -13,7 +14,7 @@ const KINDS = [
   { collection: "posts", label: "Blog post", title: "title", drafts: true, path: (d: Doc) => `/${d.slug}/` },
   { collection: "desk-pages", label: "Page", title: "title", drafts: true, path: (d: Doc) => `/${d.slug}/` },
   { collection: "events", label: "Event", title: "title", drafts: false, path: (d: Doc) => `/event/${d.slug}/` },
-  { collection: "places", label: "Restaurant or shop", title: "name", drafts: true, path: () => "" },
+  { collection: "places", label: "Restaurant or shop", title: "name", drafts: true, path: (d: Doc) => placePath(d as unknown as Parameters<typeof placePath>[0]) },
   { collection: "city-projects", label: "City project", title: "title", drafts: true, path: (d: Doc) => `/city-projects/${d.slug}/` },
 ] as const;
 
@@ -174,7 +175,13 @@ export async function DeskQueue({ initPageResult, params, searchParams }: AdminV
                     )}
                     {d.review?.note && <p style={{ margin: "4px 0" }}>Note: {d.review.note}</p>}
                     <div style={{ display: "flex", gap: 8, flexWrap: "wrap", alignItems: "center", marginTop: 8 }}>
-                      <Link href={`/admin/collections/${g.collection}/${d.id}`}>Open and edit</Link>
+                      {g.path(d) && (
+                        // The draft on the real page, where its words and photos can be changed in place.
+                        <a href={`/edit/?path=${encodeURIComponent(g.path(d))}`} className="btn btn--style-primary btn--size-small" style={{ margin: 0 }}>
+                          Open on page
+                        </a>
+                      )}
+                      <Link href={`/admin/collections/${g.collection}/${d.id}`}>Open in the form editor</Link>
                       <form action={approveItem}>
                         <input type="hidden" name="collection" value={g.collection} />
                         <input type="hidden" name="id" value={String(d.id)} />

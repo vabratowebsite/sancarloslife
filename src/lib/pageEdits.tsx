@@ -23,6 +23,7 @@ import { getPayloadClient } from "@/lib/payload";
 
 export type TextEdit = { from?: string; to: string };
 export type ImageEdit = {
+  orig?: string;
   src: string;
   width: number;
   height: number;

@@ -116,3 +116,43 @@ test("rebuilt WordPress pages: module words and photos are editable", async ({ p
   await expect(page.getByText(marker)).toHaveCount(0, { timeout: 20_000 });
   await page.goto("/edit/?exit=1&path=/");
 });
+
+test("review-queue drafts: edited on the page, saved as a new draft, never published", async ({ page, browser }) => {
+  test.skip(!email || !password, "Set E2E_EDITOR_EMAIL and E2E_EDITOR_PASSWORD to run");
+  test.skip(test.info().project.name !== "desktop", "Runs once");
+  await page.request.post("/api/users/login", { data: { email, password } });
+  const slug = `e2e-draft-on-page-${Date.now()}`;
+  const summary = "A test guide that only exists as a draft, made by the end-to-end tests to check on-page editing.";
+  // Cookie-authenticated API calls must send the site's Origin (CSRF).
+  const origin = new URL(page.url() === "about:blank" ? test.info().project.use.baseURL! : page.url()).origin;
+  const created = await page.request.post("/api/desk-pages?draft=true", {
+    headers: { Origin: origin },
+    data: { title: "E2E draft on page", slug, summary, review: { state: "in-review", source: "editor" }, _status: "draft" },
+  });
+  expect(created.ok()).toBeTruthy();
+  const id = (await created.json()).doc.id as number;
+  try {
+    await page.goto(`/edit/?path=/${slug}/`);
+    const bar = page.getByRole("region", { name: "Page editor" });
+    await expect(bar).toContainText("Editing the draft: E2E draft on page");
+    await bar.getByRole("button", { name: "Edit text" }).click();
+    const marker = `Edited on the page ${Date.now()}: still a draft, waiting for approval.`;
+    await page.locator('[data-edit-key="f:summary"]').evaluate((el, text) => {
+      el.textContent = text;
+      el.dispatchEvent(new Event("input", { bubbles: true }));
+    }, marker);
+    await bar.getByRole("button", { name: "Save changes" }).click();
+    await expect(bar.getByRole("status")).toContainText("Saved as a new draft");
+
+    const latest = await (await page.request.get(`/api/desk-pages/${id}?draft=true&depth=0`, { headers: { Origin: origin } })).json();
+    expect(latest.summary).toBe(marker);
+    expect(latest.review.state).toBe("in-review");
+    // Never published, so visitors still can't see it.
+    const visitor = await browser.newPage();
+    const res = await visitor.goto(`/${slug}/`);
+    expect(res?.status()).toBe(404);
+    await visitor.close();
+  } finally {
+    await page.request.delete(`/api/desk-pages/${id}`, { headers: { Origin: origin } });
+  }
+});

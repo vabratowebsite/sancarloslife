@@ -13,6 +13,12 @@ export const reviewField: Field = {
   admin: { position: "sidebar" },
   fields: [
     {
+      // "Open on page": edit the draft's words and photos on the real page (no stored data).
+      name: "openOnPage",
+      type: "ui",
+      admin: { components: { Field: "/components/admin/OpenOnPage#OpenOnPage" } },
+    },
+    {
       name: "state",
       type: "select",
       defaultValue: "none",
