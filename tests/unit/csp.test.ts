@@ -25,6 +25,8 @@ describe("content security policy", () => {
   it("lets the Buying Buddy runtime, data API, maps and workers load", async () => {
     const csp = (await load("production")).contentSecurityPolicy();
     expect(directive(csp, "script-src")).toContain("https://d2w6u17ngtanmy.cloudfront.net");
+    // The account's widget theme stylesheet (otherwise widgets render unstyled).
+    expect(directive(csp, "style-src")).toContain("https://d2olf7uq5h0r9a.cloudfront.net");
     expect(directive(csp, "script-src")).toContain("https://www.mbb2.com");
     expect(directive(csp, "connect-src")).toContain("https://basemap.mbb2.com");
     expect(directive(csp, "worker-src")).toContain("blob:");

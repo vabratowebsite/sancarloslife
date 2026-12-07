@@ -8,11 +8,14 @@ const dev = process.env.NODE_ENV !== "production";
  * the bundle and images on CloudFront, theme and data API on www.mbb2.com,
  * MapLibre, map style, tiles and fonts on basemap.mbb2.com, terrain tiles on S3,
  * Chart.js/ApexCharts (market reports) on jsDelivr, the GreatSchools map in a frame.
+ * The account's widget theme stylesheet comes from a second CloudFront host that
+ * isn't in the bundle (the account config names it); seen live on 2026-12-07.
  */
 const BUYING_BUDDY = {
   cdn: "https://d2w6u17ngtanmy.cloudfront.net",
   api: "https://www.mbb2.com",
   basemap: "https://basemap.mbb2.com",
+  themes: "https://d2olf7uq5h0r9a.cloudfront.net",
 };
 
 /** Third parties the public site may load, by directive. */
@@ -26,8 +29,8 @@ export const CSP_SOURCES = {
     "https://cdn.jsdelivr.net/npm/chart.js@3.7.0/",
     "https://cdn.jsdelivr.net/npm/apexcharts@8.7.0/",
   ],
-  style: [BUYING_BUDDY.cdn, BUYING_BUDDY.api, BUYING_BUDDY.basemap],
-  font: [BUYING_BUDDY.cdn, BUYING_BUDDY.api, BUYING_BUDDY.basemap],
+  style: [BUYING_BUDDY.cdn, BUYING_BUDDY.api, BUYING_BUDDY.basemap, BUYING_BUDDY.themes],
+  font: [BUYING_BUDDY.cdn, BUYING_BUDDY.api, BUYING_BUDDY.basemap, BUYING_BUDDY.themes],
   frame: [
     "https://challenges.cloudflare.com",
     "https://www.youtube-nocookie.com",
@@ -51,6 +54,7 @@ export const CSP_SOURCES = {
     BUYING_BUDDY.cdn,
     BUYING_BUDDY.api,
     BUYING_BUDDY.basemap,
+    BUYING_BUDDY.themes,
     "https://s3.amazonaws.com/elevation-tiles-prod/",
   ],
 };
