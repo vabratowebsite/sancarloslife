@@ -18,7 +18,7 @@ const nextConfig: NextConfig = {
   },
   poweredByHeader: false,
   // Page bodies are read from disk at request time; ship them with the server functions.
-  outputFileTracingIncludes: { "/**": ["./src/content/pages/*.html"] },
+  outputFileTracingIncludes: { "/**": ["./src/content/pages/*.html", "./src/content/live/pages/*.json"] },
   async headers() {
     return [
       { source: "/:path*", headers: baseHeaders },

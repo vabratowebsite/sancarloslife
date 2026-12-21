@@ -1,10 +1,13 @@
 import { NextResponse, type NextRequest } from "next/server";
 
+import { liveSlugForPath } from "@/lib/live/snapshot-index";
 import { findRedirect, getRedirects } from "@/lib/redirects";
 
 /**
  * 1. Old WordPress URLs: rules from the Redirects collection (one hop, cached).
  * 2. Public pages keep WordPress-style trailing slashes (one canonical URL each).
+ * 3. Pages copied from the live WordPress site (src/content/live) are served by /live/<slug>/
+ *    at their normal URL.
  * The admin and API are excluded so Payload's requests are never redirected.
  */
 export async function proxy(request: NextRequest) {
@@ -28,6 +31,13 @@ export async function proxy(request: NextRequest) {
     url.pathname = `${pathname}/`;
     return NextResponse.redirect(url.toString(), 308);
   }
+  const live = liveSlugForPath(pathname);
+  if (live) {
+    url.pathname = `/live/${live}/`;
+    return NextResponse.rewrite(url);
+  }
+  // /live/<slug>/ itself is only an internal address (its stylesheets and fonts under /live/ are public files).
+  if (pathname.startsWith("/live/") && !/\.[a-z0-9]+$/i.test(pathname)) return new NextResponse("Not found", { status: 404 });
   return NextResponse.next();
 }
 

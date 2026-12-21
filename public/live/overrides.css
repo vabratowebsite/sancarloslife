@@ -1,0 +1,35 @@
+/* Differences from the live WordPress styles, applied after them (owner-approved accessibility fixes, 2026-12-22). */
+
+/* FitVids' own rules (the WordPress script injected them): video frames fill a box of their aspect ratio. */
+.fluid-width-video-wrapper { width: 100%; position: relative; padding: 0; }
+.fluid-width-video-wrapper iframe,
+.fluid-width-video-wrapper object,
+.fluid-width-video-wrapper embed { position: absolute; top: 0; left: 0; width: 100%; height: 100%; }
+
+/* Stand-in for live MLS listings until Buying Buddy is set up (src/components/live/LiveSlots.tsx). */
+.scl-idx-fallback { border: 2px dashed rgba(18, 170, 155, 0.5); background: #eef7f6; padding: 30px; margin: 20px 0; text-align: center; }
+.scl-idx-fallback h4 { font-family: "Bebas Neue", Helvetica, Arial, sans-serif; font-size: 26px; color: #007373; padding-bottom: 10px; }
+.scl-idx-fallback p { max-width: 640px; margin: 0 auto 14px; }
+.scl-idx-fallback .et_pb_button { display: inline-block; margin: 6px; padding: 6px 18px; background: #007373; color: #fff; border: 0; font-family: "Bebas Neue", Helvetica, Arial, sans-serif; font-size: 20px; }
+
+/* Section labels on cream backgrounds a shade darker (contrast 4.5:1, WCAG 2.2 AA). */
+.scl-label { color: #227f73 !important; }
+
+/* The Grid cards: dates, excerpts and tags a shade darker (4.5:1), tags and empty card links usable (WCAG 2.2 AA). */
+.tg-item .tg-item-date,
+.tg-item .tg-item-term,
+.tg-item .tg-cats-holder,
+.tg-item .tg-cats-holder > span { color: #6b6b6b !important; }
+.tg-item .tg-item-excerpt { color: #6b6b6b !important; }
+.tg-item .tg-cats-holder a { display: inline-block; min-height: 24px; }
+
+/* Buttons on the teal backgrounds: white text (the light teal boxes are made deeper in the copied stylesheets). */
+.et_pb_promo_button.et_pb_button { color: #ffffff !important; }
+
+/* Links inside running text are underlined so they don't rely on color alone (WCAG 1.4.1). */
+.et_pb_text_inner p a:not(.et_pb_button), .et_pb_text_inner li a:not(.et_pb_button) { text-decoration: underline; }
+
+/* Toggle titles and stacked links get a 24px target (WCAG 2.5.8). */
+details > summary { min-height: 24px; }
+body #page-container .et_pb_promo.et_pb_module .et_pb_promo_button.et_pb_button.et_pb_button { color: #ffffff !important; }
+.tg-item .tg-item-meta-data a { display: inline-block; min-height: 24px; }

@@ -135,3 +135,49 @@ const layoutOptions: sanitizeHtml.IOptions = {
 export function sanitizeLayout(html: string): string {
   return sanitizeHtml(html, layoutOptions);
 }
+
+/**
+ * HTML of pages copied from the live WordPress site (src/content/live): the Divi markup is kept
+ * whole (classes, inline styles, data attributes) so the live stylesheets apply, but scripts,
+ * event handlers, unknown frames and javascript: links are still removed.
+ */
+// sanitize-html supports allowedEmptyAttributes, but its type definitions don't list it.
+const snapshotOptions: sanitizeHtml.IOptions & { allowedEmptyAttributes: string[] } = {
+  allowedTags: [
+    ...(options.allowedTags as string[]),
+    "h1", "header", "footer", "nav", "section", "article", "aside", "main", "details", "summary",
+    "form", "input", "button", "label", "select", "option", "textarea", "fieldset", "legend",
+    "svg", "path", "g", "circle", "rect", "line", "polyline", "polygon", "use", "defs", "symbol", "title",
+  ],
+  allowedAttributes: {
+    ...(options.allowedAttributes as Record<string, string[]>),
+    a: ["href", "title", "target", "rel", "id", "aria-*", "role", "data-*", "class", "style", "tabindex"],
+    form: ["action", "method", "role", "class", "id", "aria-*", "data-*"],
+    input: ["type", "name", "value", "placeholder", "id", "class", "required", "aria-*", "autocomplete", "title", "data-*", "checked"],
+    button: ["type", "class", "id", "aria-*", "data-*", "title", "name", "value"],
+    label: ["for", "class", "id"],
+    select: ["name", "id", "class", "aria-*"],
+    option: ["value", "selected"],
+    textarea: ["name", "id", "class", "placeholder", "rows", "cols", "aria-*"],
+    svg: ["viewbox", "viewBox", "width", "height", "fill", "xmlns", "class", "aria-hidden", "role", "focusable", "style"],
+    path: ["d", "fill", "stroke", "stroke-width", "class", "fill-rule", "clip-rule"],
+    g: ["fill", "stroke", "class", "transform"],
+    circle: ["cx", "cy", "r", "fill", "stroke", "class"],
+    rect: ["x", "y", "width", "height", "rx", "ry", "fill", "class"],
+    line: ["x1", "y1", "x2", "y2", "stroke", "class"],
+    polyline: ["points", "fill", "stroke", "class"],
+    polygon: ["points", "fill", "stroke", "class"],
+    use: ["href", "xlink:href"],
+    "*": ["id", "class", "style", "role", "aria-*", "data-*", "tabindex", "title", "hidden", "lang", "dir"],
+  },
+  allowedClasses: undefined,
+  allowedSchemes: ["http", "https", "mailto", "tel"],
+  allowedIframeHostnames: IFRAME_HOSTS,
+  allowProtocolRelative: false,
+  allowedEmptyAttributes: ["alt", "hidden", "allowfullscreen", "required", "checked", "selected", "open", "value"],
+  parser: { lowerCaseAttributeNames: false },
+};
+
+export function sanitizeSnapshot(html: string): string {
+  return sanitizeHtml(html, snapshotOptions);
+}
