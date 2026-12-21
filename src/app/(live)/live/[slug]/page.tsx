@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import { notFound } from "next/navigation";
 
+import { LiveForms } from "@/components/live/LiveForms";
 import { LiveSlots, type LiveSlotData } from "@/components/live/LiveSlots";
 import { idxKey } from "@/content/idx";
 import { getLiveSnapshot, LIVE_SLUGS } from "@/lib/live/snapshot";
@@ -49,6 +50,7 @@ export default async function LivePage({ params }: PageProps<"/live/[slug]">) {
     <>
       <div className="scl-live" style={{ display: "contents" }} dangerouslySetInnerHTML={{ __html: page.html }} />
       {slots ? <LiveSlots data={slots} /> : null}
+      {page.html.includes("data-scl-form") ? <LiveForms /> : null}
     </>
   );
 }

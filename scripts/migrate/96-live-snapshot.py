@@ -397,6 +397,45 @@ def accessibility(container) -> None:
         el["style"] = contrast(el["style"])
 
 
+GFORMS = {"gform_11": "guide-buyer", "gform_12": "guide-seller", "gform_6": "photo", "gform_13": "photo",
+          "gform_15": "history", "gform_3": "contact", "gform_14": "story"}
+
+
+# Pages whose live widget is broken ("This content is currently unavailable"): the new site's own goes there.
+UNAVAILABLE_SLOTS = {
+    "how-much-house-can-i-afford-mortgage-calculator": {"data-scl-slot": "calculator"},
+    "sell-my-house": {"data-scl-slot": "valuation"},
+    "open-houses-in-san-carlos-ca": {"data-scl-slot": "idx", "data-widgets": "open-houses"},
+    "san-carlos-ca-real-estate-market-trends": {"data-scl-slot": "idx", "data-widgets": "market-report"},
+}
+
+
+def unavailable_slots(slug: str, container) -> None:
+    attrs = UNAVAILABLE_SLOTS.get(slug)
+    if not attrs:
+        return
+    for text in container.find_all(string=re.compile("This content is currently unavailable")):
+        inner = text.find_parent(class_="et_pb_code_inner") or text.parent
+        slot = BeautifulSoup("", "html.parser").new_tag("div", attrs=attrs)
+        inner.clear()
+        inner.append(slot)
+
+
+def mark_forms(container) -> None:
+    """The live forms keep their look; LiveForms (src/components/live/LiveForms.tsx) sends them to the new
+    site's form handlers instead of WordPress. Each gets data-scl-form naming what it is."""
+    for form in container.find_all("form"):
+        kind = GFORMS.get(form.get("id", ""))
+        if not kind and "mo-optin-form" in form.get("class", []):
+            kind = "subscribe"
+        if not kind:
+            continue
+        form["data-scl-form"] = kind
+        for a in ("action", "target", "enctype"):
+            form.attrs.pop(a, None)
+        form["method"] = "post"
+
+
 def fix_search(container) -> None:
     """WordPress search (/?s=) becomes the new site's search page (/search/?q=)."""
     for form in container.find_all("form"):
@@ -419,11 +458,15 @@ def snapshot(slug: str) -> dict:
         if st.string and st.string.strip():
             css.append(save_css(st.get("class", ["inline"])[0] if st.get("class") else "inline", absolutize_css(st.string, LIVE + "/")))
         st.decompose()
+    # A stylesheet listed twice keeps its last place (where it last took effect on the live page).
+    css = [c for i, c in enumerate(css) if c not in css[i + 1:]]
     clean(container)
     add_menu_extras(container)
     fitvids(container)
     idx_slots(slug, container)
+    unavailable_slots(slug, container)
     accessibility(container)
+    mark_forms(container)
     fix_search(container)
     title = soup.title.get_text(strip=True) if soup.title else ""
     return {

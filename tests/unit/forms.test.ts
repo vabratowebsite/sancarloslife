@@ -44,6 +44,13 @@ describe("form schemas", () => {
     expect(photoSubmissionSchema.safeParse({ ...base, consent: "on" }).success).toBe(true);
   });
 
+  it("guide: keeps the copy wanted and the mailing address for a printed guide", () => {
+    const r = guideRequestSchema.safeParse({ name: "Ana", email: "a@b.co", guide: "buyer", delivery: "print", address: "1 Elm St, San Carlos, CA 94070" });
+    expect(r.success && r.data.delivery).toBe("print");
+    expect(r.success && r.data.address).toBe("1 Elm St, San Carlos, CA 94070");
+    expect(guideRequestSchema.safeParse({ name: "Ana", email: "a@b.co", guide: "buyer", delivery: "fax" }).success).toBe(false);
+  });
+
   it("guide: only buyer or seller", () => {
     expect(guideRequestSchema.safeParse({ name: "Ana", email: "a@b.co", guide: "investor" }).success).toBe(false);
     expect(guideRequestSchema.safeParse({ name: "Ana", email: "a@b.co", guide: "seller" }).success).toBe(true);

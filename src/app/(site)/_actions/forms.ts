@@ -176,6 +176,9 @@ export async function requestGuide(_prev: FormState, form: FormData): Promise<Fo
         ["Email", data.email],
         ["Phone", data.phone],
         ["Timeline", data.timeline],
+        ["Copy", data.delivery === "pdf" ? "PDF" : data.delivery === "print" ? "Printed copy by mail" : "PDF and printed copy"],
+        ["Mailing address", data.address],
+        ["Message", data.message],
       ]),
     });
     await subscribe(data.email, "guides", { name: data.name });

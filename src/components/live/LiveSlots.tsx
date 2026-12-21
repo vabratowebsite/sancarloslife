@@ -3,7 +3,9 @@
 import { useEffect, useState } from "react";
 import { createPortal } from "react-dom";
 
+import { SellMyHouseForm } from "@/components/forms/SiteForms";
 import { BbWidget } from "@/components/realestate/BbWidget";
+import { MortgageCalculator } from "@/components/realestate/MortgageCalculator";
 import { IDX_SLOTS, type IdxWidget } from "@/content/idx";
 
 export type LiveSlotData = {
@@ -15,7 +17,7 @@ export type LiveSlotData = {
   email: string;
 };
 
-type Slot = { el: HTMLElement; widgets: IdxWidget[]; hood?: string };
+type Slot = { el: HTMLElement; kind: "idx" | "calculator" | "valuation"; widgets: IdxWidget[]; hood?: string };
 
 function IdxFallback({ data, hood }: { data: LiveSlotData; hood?: string }) {
   const where = hood ? data.hoods[hood]?.name ?? "this neighborhood" : "San Carlos";
@@ -65,9 +67,15 @@ function IdxSlot({ slot, data }: { slot: Slot; data: LiveSlotData }) {
   );
 }
 
+/** The new site's own widgets, styled by widgets.css (scoped Tailwind) inside the Divi page. */
+function Widget({ slot }: { slot: Slot }) {
+  return <div className="scl-widget">{slot.kind === "calculator" ? <MortgageCalculator /> : <SellMyHouseForm />}</div>;
+}
+
 /**
- * Fills the spots the live-site copies leave for the new site's own widgets (data-scl-slot): today the
- * MLS listings (Buying Buddy, replacing the WordPress site's iHomefinder).
+ * Fills the spots the live-site copies leave for the new site's own widgets (data-scl-slot): the MLS
+ * listings (Buying Buddy, replacing the WordPress site's iHomefinder), and the mortgage calculator and
+ * Sell My House form where the live site's versions no longer work.
  */
 export function LiveSlots({ data }: { data: LiveSlotData }) {
   const [slots, setSlots] = useState<Slot[]>([]);
@@ -75,14 +83,27 @@ export function LiveSlots({ data }: { data: LiveSlotData }) {
     // The spots are in the page's HTML, which exists only once this component has mounted.
     const frame = requestAnimationFrame(() =>
       setSlots(
-        [...document.querySelectorAll<HTMLElement>("[data-scl-slot='idx']")].map((el) => ({
-          el,
-          widgets: (el.dataset.widgets ?? "results").split(",").filter((w): w is IdxWidget => w in IDX_SLOTS),
-          hood: el.dataset.hood || undefined,
-        })),
+        [...document.querySelectorAll<HTMLElement>("[data-scl-slot]")].flatMap((el): Slot[] => {
+          const kind = el.dataset.sclSlot;
+          if (kind !== "idx" && kind !== "calculator" && kind !== "valuation") return [];
+          return [
+            {
+              el,
+              kind,
+              widgets: (el.dataset.widgets ?? "results").split(",").filter((w): w is IdxWidget => w in IDX_SLOTS),
+              hood: el.dataset.hood || undefined,
+            },
+          ];
+        }),
       ),
     );
     return () => cancelAnimationFrame(frame);
   }, []);
-  return <>{slots.map((slot, i) => createPortal(<IdxSlot slot={slot} data={data} />, slot.el, `idx-${i}`))}</>;
+  return (
+    <>
+      {slots.map((slot, i) =>
+        createPortal(slot.kind === "idx" ? <IdxSlot slot={slot} data={data} /> : <Widget slot={slot} />, slot.el, `slot-${i}`),
+      )}
+    </>
+  );
 }

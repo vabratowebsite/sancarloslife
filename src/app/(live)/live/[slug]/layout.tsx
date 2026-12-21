@@ -5,6 +5,8 @@ import { LiveRuntime } from "@/components/live/LiveRuntime";
 import { indexingAllowed } from "@/lib/indexing";
 import { getLiveSnapshot } from "@/lib/live/snapshot";
 
+import "./widgets.css";
+
 export const metadata: Metadata = {
   metadataBase: new URL(process.env.NEXT_PUBLIC_SITE_URL || "https://sancarloslife.com"),
   robots: indexingAllowed() ? undefined : { index: false, follow: false },

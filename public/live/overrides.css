@@ -26,10 +26,22 @@
 /* Buttons on the teal backgrounds: white text (the light teal boxes are made deeper in the copied stylesheets). */
 .et_pb_promo_button.et_pb_button { color: #ffffff !important; }
 
-/* Links inside running text are underlined so they don't rely on color alone (WCAG 1.4.1). */
-.et_pb_text_inner p a:not(.et_pb_button), .et_pb_text_inner li a:not(.et_pb_button) { text-decoration: underline; }
+/* Links whose color is too close to the text around them are underlined (WCAG 1.4.1): form consent lines
+   and the policy pages. Elsewhere the live link colors already stand out, so the look is unchanged. */
+.gform_wrapper a, .page-id-764 #main-content a, .page-id-11325 #main-content a { text-decoration: underline; }
 
 /* Toggle titles and stacked links get a 24px target (WCAG 2.5.8). */
 details > summary { min-height: 24px; }
 body #page-container .et_pb_promo.et_pb_module .et_pb_promo_button.et_pb_button.et_pb_button { color: #ffffff !important; }
 .tg-item .tg-item-meta-data a { display: inline-block; min-height: 24px; }
+
+/* Messages from the new site's form handlers (src/components/live/LiveForms.tsx), in Gravity Forms' style. */
+.scl-form-message { margin: 0 0 20px; padding: 16px 20px; border-radius: 3px; font-size: 16px; line-height: 1.5; }
+.scl-form-message:focus { outline: 2px solid #007373; outline-offset: 2px; }
+.scl-form-ok { background: #eef7f6; border: 1px solid #007373; color: #1f3d3a; }
+.scl-form-error { background: #fff4f4; border: 1px solid #c02b0a; color: #8a1f07; }
+.scl-form-error ul { margin: 8px 0 0 18px; list-style: disc; }
+.scl-turnstile { margin: 10px 0; }
+
+/* Divi's entrance animations need its script; the copies show the content straight away. */
+.et_animated { opacity: 1 !important; animation: none !important; }

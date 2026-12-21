@@ -1,0 +1,45 @@
+/*
+  The new site's own widgets on pages copied from the live site (mortgage calculator, Sell My House form):
+  Tailwind utilities for those components only, marked !important so the live Divi stylesheets around them
+  can't override them, and a small reset scoped to the widget box (no site-wide preflight: it would
+  restyle the Divi page).
+*/
+@layer theme, base, components, utilities;
+@import "tailwindcss/theme.css" layer(theme);
+@import "tailwindcss/utilities.css" layer(utilities) important source(none);
+@source "../../../../components/forms";
+@source "../../../../components/realestate/MortgageCalculator.tsx";
+@source "../../../../components/live/LiveSlots.tsx";
+@import "../../../../styles/tokens.css";
+
+@layer base {
+  .scl-widget {
+    /* The live site's fonts stand in for the new site's (next/font isn't loaded on these pages). */
+    --font-lato: "Open Sans";
+    --font-oswald: "Bebas Neue";
+    --font-playfair: "Book Antiqua";
+    font-family: var(--font-sans);
+    line-height: 1.5;
+    text-align: left;
+  }
+  .scl-widget *,
+  .scl-widget ::before,
+  .scl-widget ::after {
+    box-sizing: border-box;
+    border: 0 solid;
+    margin: 0;
+    padding: 0;
+  }
+  .scl-widget input,
+  .scl-widget select,
+  .scl-widget textarea,
+  .scl-widget button {
+    font: inherit;
+    color: inherit;
+    background-color: transparent;
+  }
+  .scl-widget ul,
+  .scl-widget ol {
+    list-style: none;
+  }
+}

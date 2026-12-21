@@ -69,6 +69,10 @@ export const guideRequestSchema = z.object({
   phone,
   guide: z.enum(["buyer", "seller"]),
   timeline: z.enum(["0-3", "3-6", "6-12", "12+", "just-looking"]).default("just-looking"),
+  // The live site's guide forms also offer a printed copy by mail.
+  delivery: z.enum(["pdf", "print", "both"]).default("pdf"),
+  address: z.string().trim().max(400).optional().or(z.literal("")),
+  message: z.string().trim().max(3000).optional().or(z.literal("")),
 });
 
 /** An optional number field: an empty input means "not given", not zero. */
