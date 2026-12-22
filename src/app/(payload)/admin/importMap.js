@@ -24,10 +24,12 @@ import { StrikethroughFeatureClient as StrikethroughFeatureClient_e70f5e05f09f93
 import { UnderlineFeatureClient as UnderlineFeatureClient_e70f5e05f09f93e00b997edb1ef0c864 } from '@payloadcms/richtext-lexical/client'
 import { BoldFeatureClient as BoldFeatureClient_e70f5e05f09f93e00b997edb1ef0c864 } from '@payloadcms/richtext-lexical/client'
 import { ItalicFeatureClient as ItalicFeatureClient_e70f5e05f09f93e00b997edb1ef0c864 } from '@payloadcms/richtext-lexical/client'
+import { CopyPhotos as CopyPhotos_7c23f0aea35e300c8de6167b39f5a10c } from '../../../components/admin/CopyPhotos'
 import { EditSiteLink as EditSiteLink_11e7719a9992b05d16b756ce1b154c0d } from '../../../components/admin/EditSiteLink'
 import { EditSiteBanner as EditSiteBanner_a7ed42b92d2d9e3598d459a0390e93dd } from '../../../components/admin/EditSiteBanner'
 import { DeskQueue as DeskQueue_a53dc7d0995995a2459ee25b51855cf4 } from '../../../components/admin/desk/DeskQueue'
 import { CollectionCards as CollectionCards_f9c02e79a4aed9a3924487c0cd4cafb1 } from '@payloadcms/next/rsc'
+import { S3ClientUploadHandler as S3ClientUploadHandler_f97aa6c64367fa259c5bc0567239ef24 } from '@payloadcms/storage-s3/client'
 
 /** @type import('payload').ImportMap */
 export const importMap = {
@@ -57,8 +59,10 @@ export const importMap = {
   "@payloadcms/richtext-lexical/client#UnderlineFeatureClient": UnderlineFeatureClient_e70f5e05f09f93e00b997edb1ef0c864,
   "@payloadcms/richtext-lexical/client#BoldFeatureClient": BoldFeatureClient_e70f5e05f09f93e00b997edb1ef0c864,
   "@payloadcms/richtext-lexical/client#ItalicFeatureClient": ItalicFeatureClient_e70f5e05f09f93e00b997edb1ef0c864,
+  "/components/admin/CopyPhotos#CopyPhotos": CopyPhotos_7c23f0aea35e300c8de6167b39f5a10c,
   "/components/admin/EditSiteLink#EditSiteLink": EditSiteLink_11e7719a9992b05d16b756ce1b154c0d,
   "/components/admin/EditSiteBanner#EditSiteBanner": EditSiteBanner_a7ed42b92d2d9e3598d459a0390e93dd,
   "/components/admin/desk/DeskQueue#DeskQueue": DeskQueue_a53dc7d0995995a2459ee25b51855cf4,
-  "@payloadcms/next/rsc#CollectionCards": CollectionCards_f9c02e79a4aed9a3924487c0cd4cafb1
+  "@payloadcms/next/rsc#CollectionCards": CollectionCards_f9c02e79a4aed9a3924487c0cd4cafb1,
+  "@payloadcms/storage-s3/client#S3ClientUploadHandler": S3ClientUploadHandler_f97aa6c64367fa259c5bc0567239ef24
 }

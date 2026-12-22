@@ -3,6 +3,7 @@ import "server-only";
 import { readFile } from "node:fs/promises";
 import path from "node:path";
 
+import { toPhotoPaths } from "@/lib/photos/paths";
 import { sanitize } from "@/lib/sanitize";
 
 const DIR = path.join(process.cwd(), "src/content/pages");
@@ -11,7 +12,7 @@ const DIR = path.join(process.cwd(), "src/content/pages");
 export async function loadPageHtml(slug: string): Promise<string | null> {
   if (!/^[a-z0-9-]+$/.test(slug)) return null;
   try {
-    return sanitize(await readFile(path.join(DIR, `${slug}.html`), "utf8"));
+    return toPhotoPaths(sanitize(await readFile(path.join(DIR, `${slug}.html`), "utf8")));
   } catch {
     return null;
   }

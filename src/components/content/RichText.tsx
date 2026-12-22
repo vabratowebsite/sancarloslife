@@ -2,6 +2,7 @@ import type { SerializedEditorState } from "@payloadcms/richtext-lexical/lexical
 import { RichText as LexicalRichText, type JSXConvertersFunction } from "@payloadcms/richtext-lexical/react";
 
 import { markHtml, markRichText } from "@/lib/docEdits/render";
+import { toPhotoPaths } from "@/lib/photos/paths";
 import { sanitize } from "@/lib/sanitize";
 
 const converters: JSXConvertersFunction = ({ defaultConverters }) => ({
@@ -21,7 +22,7 @@ const converters: JSXConvertersFunction = ({ defaultConverters }) => ({
   blocks: {
     // WordPress HTML carried over by the migration, always sanitized.
     rawHtml: ({ node }: { node: { fields: unknown; $hk?: string } }) => {
-      const html = sanitize(String((node.fields as { html?: string }).html ?? ""));
+      const html = toPhotoPaths(sanitize(String((node.fields as { html?: string }).html ?? "")));
       return <div dangerouslySetInnerHTML={{ __html: node.$hk ? markHtml(html, node.$hk) : html }} />;
     },
   },

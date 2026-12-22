@@ -8,6 +8,9 @@ importers:
 
   .:
     dependencies:
+      '@aws-sdk/client-s3':
+        specifier: 3.1175.0
+        version: 3.1175.0
       '@buyingbuddy/react':
         specifier: 0.3.4
         version: 0.3.4(react-dom@19.3.1(react@19.3.1))(react@19.3.1)

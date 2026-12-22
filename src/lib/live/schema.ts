@@ -1,3 +1,4 @@
+import { toPhotoPaths } from "@/lib/photos/paths";
 import { absolute, SITE_URL } from "@/lib/seo";
 
 /**
@@ -50,6 +51,12 @@ const pageType = (slug: string) =>
         ? "CollectionPage"
         : "WebPage";
 
+/** The photo's address on this site (the old uploads folder goes away with WordPress). */
+const photoUrl = (u: string) => {
+  const p = toPhotoPaths(u);
+  return p.startsWith("/") ? absolute(p) : p;
+};
+
 const plain = (s: string) => s.replace(/\s*[|–-]\s*San Carlos Life\s*$/i, "").trim();
 
 export function buildLiveJsonLd(page: Page, opts: { parents: { name: string; path: string }[]; extra?: unknown }) {
@@ -58,7 +65,7 @@ export function buildLiveJsonLd(page: Page, opts: { parents: { name: string; pat
   const url = absolute(page.path);
   const pageId = `${url}#webpage`;
   const name = plain(page.title) || meta.name;
-  const image = meta.image ? { "@type": "ImageObject", url: meta.image.url, width: meta.image.width, height: meta.image.height } : undefined;
+  const image = meta.image ? { "@type": "ImageObject", url: photoUrl(meta.image.url), width: meta.image.width, height: meta.image.height } : undefined;
 
   const graph: Record<string, unknown>[] = [
     {
@@ -66,7 +73,7 @@ export function buildLiveJsonLd(page: Page, opts: { parents: { name: string; pat
       "@id": ORG,
       name: "San Carlos Life",
       url: absolute("/"),
-      ...(meta.logo ? { logo: { "@type": "ImageObject", url: meta.logo } } : {}),
+      ...(meta.logo ? { logo: { "@type": "ImageObject", url: photoUrl(meta.logo) } } : {}),
       ...(meta.sameAs?.length ? { sameAs: meta.sameAs } : {}),
     },
     {

@@ -158,6 +158,8 @@ def save_css(name: str, css: str) -> str:
         return _saved[digest]
     safe = re.sub(r"[^a-z0-9-]+", "-", name.lower()).strip("-")[:48] or "style"
     path = f"/live/css/{safe}-{digest}.css"
+    # Photos are served by this site (src/lib/photos); run scripts/photos/uses.mjs afterwards.
+    css = re.sub(r"https?://(?:www\.)?sancarloslife\.com/wp-content/uploads/(\d{4}/\d{2}/)", r"/photos/\1", css)
     (OUT_CSS / f"{safe}-{digest}.css").write_text(css)
     _saved[digest] = path
     return path

@@ -2,6 +2,7 @@ import { readFile } from "node:fs/promises";
 import path from "node:path";
 
 import type { LivePageMeta } from "@/lib/live/schema";
+import { toPhotoPaths } from "@/lib/photos/paths";
 import { sanitizeSnapshot } from "@/lib/sanitize";
 
 import { LIVE_SLUGS } from "./snapshot-index";
@@ -30,7 +31,7 @@ async function read(slug: string): Promise<LiveSnapshot | null> {
   if (!LIVE_SLUGS.includes(slug)) return null;
   const file = path.join(process.cwd(), "src/content/live/pages", `${slug}.json`);
   const data = JSON.parse(await readFile(file, "utf8")) as LiveSnapshot;
-  return { ...data, html: sanitizeSnapshot(data.html) };
+  return { ...data, html: toPhotoPaths(sanitizeSnapshot(data.html)) };
 }
 
 export function getLiveSnapshot(slug: string): Promise<LiveSnapshot | null> {
