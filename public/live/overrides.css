@@ -66,3 +66,9 @@ body #page-container .et_pb_promo.et_pb_module .et_pb_promo_button.et_pb_button.
 
 /* The timeline and testimonial grids are laid out by script; LiveRuntime keeps the reader's place itself. */
 .ctl-timeline-container, .strong-masonry { overflow-anchor: none; }
+
+/* The shrunken header: "By Vabrato Real Estate" stays on one line, so the menu never drops below the white bar on
+   smaller laptops (the live site has that flaw; owner asked for the fix, 2026-12-23). */
+.et_pb_sticky .et_pb_menu__logo,
+.et_pb_sticky .et_pb_menu__logo::after { white-space: nowrap; }
+.et_pb_sticky .et_pb_fullwidth_menu_1_tb_header .et_pb_menu__logo-wrap { min-width: 130px; }

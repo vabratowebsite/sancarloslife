@@ -11,6 +11,10 @@ import { useEffect, useMemo, useRef, useState } from "react";
 export type MapPolygon = { title: string; fill: string; hover: string; line: string; opacity: number; href: string; points: [number, number][] };
 export type MapMarker = { title: string; address?: string; lat: number; lng: number; href?: string };
 
+/** Opens the place in Google Maps, by name and address, so the reader lands on Google's own listing. */
+export const googleMapsUrl = (m: Pick<MapMarker, "title" | "address">) =>
+  `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent([m.title, m.address].filter(Boolean).join(", "))}`;
+
 const TILE = 256;
 const lon2x = (lng: number, z: number) => ((lng + 180) / 360) * TILE * 2 ** z;
 const lat2y = (lat: number, z: number) => {
@@ -179,9 +183,12 @@ export function SiteMap({ polygons, markers = [], height: fullHeight = 560, labe
               <div className="absolute bottom-8 left-1/2 z-10 max-h-64 w-60 -translate-x-1/2 overflow-y-auto rounded-card bg-white p-3 text-left text-sm shadow-card">
                 <ul className="list-none space-y-2">
                   {c.items.map((m) => (
-                    <li key={m.title} className="list-none">
+                    <li key={`${m.title}-${m.lat}-${m.lng}`} className="list-none">
                       <p className="font-bold text-ink-900">{m.href ? <a href={m.href} className="text-teal-700 underline">{m.title}</a> : m.title}</p>
                       {m.address && <p className="text-ink-500">{m.address}</p>}
+                      <a href={googleMapsUrl(m)} target="_blank" rel="noopener noreferrer" className="inline-flex min-h-6 items-center text-teal-700 underline" aria-label={`${m.title} in Google Maps (opens in a new tab)`}>
+                        Open in Google Maps
+                      </a>
                     </li>
                   ))}
                 </ul>
