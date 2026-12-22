@@ -1,5 +1,4 @@
 import { postgresAdapter } from "@payloadcms/db-postgres";
-import { s3Storage } from "@payloadcms/storage-s3";
 import path from "path";
 import { buildConfig } from "payload";
 import sharp from "sharp";
@@ -25,11 +24,12 @@ import { Posts } from "./collections/Posts";
 import { Users } from "./collections/Users";
 import { richTextEditor } from "./fields/richText";
 import { Settings } from "./globals/Settings";
+import { photoStorage } from "./lib/photos/storagePlugin";
 
 const filename = fileURLToPath(import.meta.url);
 const dirname = path.dirname(filename);
 
-// Media goes to Supabase Storage (S3-compatible) when its keys are set.
+// Media goes to Cloudflare R2 (S3-compatible) when its keys are set.
 // Without them (local development) Payload stores uploads on disk in /media.
 const useS3 = Boolean(
   process.env.S3_BUCKET && process.env.S3_ENDPOINT && process.env.S3_ACCESS_KEY_ID,
@@ -106,21 +106,5 @@ export default buildConfig({
     push: process.env.PAYLOAD_DB_PUSH === "true",
   }),
   sharp,
-  plugins: useS3
-    ? [
-        s3Storage({
-          collections: { media: true },
-          bucket: process.env.S3_BUCKET || "",
-          config: {
-            endpoint: process.env.S3_ENDPOINT,
-            region: process.env.S3_REGION || "us-west-1",
-            forcePathStyle: true,
-            credentials: {
-              accessKeyId: process.env.S3_ACCESS_KEY_ID || "",
-              secretAccessKey: process.env.S3_SECRET_ACCESS_KEY || "",
-            },
-          },
-        }),
-      ]
-    : [],
+  plugins: useS3 ? [photoStorage(process.env)] : [],
 });
