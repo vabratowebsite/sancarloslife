@@ -30,7 +30,6 @@ export default async function LiveLayout({ children, params }: LayoutProps<"/liv
         {/* eslint-disable-next-line @next/next/no-css-tags */}
         <link rel="stylesheet" href="/live/fonts.css" />
         {page.css.map((href) => (
-          // eslint-disable-next-line @next/next/no-css-tags
           <link key={href} rel="stylesheet" href={href} />
         ))}
         {/* eslint-disable-next-line @next/next/no-css-tags */}

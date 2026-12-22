@@ -39,7 +39,12 @@ LIVE_SNAPSHOT_PAGES = [
     "restaurants-and-services/all-restaurants", "restaurants-and-services/all-shops-services",
 ]
 
-SKIP_STYLE_IDS = {"wp-emoji-styles-inline-css"}
+SKIP_STYLE_IDS = {"wp-emoji-styles-inline-css",
+                  # Paid plugins whose licences don't allow republishing their files (CodeCanyon split licence).
+                  # public/live/plugin-look.css redraws what the pages use (owner, 2026-12-22: repo stays public).
+                  "the-grid-inline-css", "cool_timeline_1-styles", "ctl_common_style-inline-css"}
+SKIP_PLUGIN_DIRS = ("/plugins/the-grid/", "/plugins/cool-timeline-pro/", "/service/resources/")  # the last is iHomefinder's CSS (WP Rocket copy)
+OWN_PLUGIN_CSS = "/live/plugin-look.css"
 FRAME_HOSTS = ("www.youtube.com", "www.youtube-nocookie.com", "player.vimeo.com", "www.google.com",
                "maps.google.com", "calendar.google.com", "docs.google.com", "www.facebook.com", "www.canva.com")
 SESSION = requests.Session()
@@ -163,6 +168,8 @@ def stylesheets(soup: BeautifulSoup) -> list[str]:
             url = urllib.parse.urljoin(LIVE + "/", "https:" + href if href.startswith("//") else href)
             if urllib.parse.urlparse(url).hostname != "sancarloslife.com":
                 continue  # third-party widgets (iHomefinder) the new site replaces
+            if any(d in url for d in SKIP_PLUGIN_DIRS):
+                continue
             name = Path(urllib.parse.urlparse(url).path).stem
             out.append(save_css(name, absolutize_css(fetch(url), url)))
         else:
@@ -455,9 +462,14 @@ def snapshot(slug: str) -> dict:
     apply_module_data(soup, container)
     # <style> blocks inside the content (The Grid's per-grid styles) become page stylesheets too.
     for st in container.find_all("style"):
+        if st.find_parent(class_="tg-grid-wrapper") or "tg-grid-styles" in (st.get("class") or []):
+            st.decompose()  # The Grid's generated styles: see OWN_PLUGIN_CSS
+            continue
         if st.string and st.string.strip():
             css.append(save_css(st.get("class", ["inline"])[0] if st.get("class") else "inline", absolutize_css(st.string, LIVE + "/")))
         st.decompose()
+    if container.select_one(".tg-grid-wrapper, .cool-timeline-wrapper, [class*='ctl-']"):
+        css.append(OWN_PLUGIN_CSS)
     # A stylesheet listed twice keeps its last place (where it last took effect on the live page).
     css = [c for i, c in enumerate(css) if c not in css[i + 1:]]
     clean(container)

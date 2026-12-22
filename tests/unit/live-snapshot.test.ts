@@ -25,7 +25,10 @@ describe("snapshot files", () => {
   it.each(LIVE_SLUGS)("%s has its stylesheets and no copied MLS listings", (slug) => {
     const page = JSON.parse(readFileSync(path.join(dir, `${slug}.json`), "utf8")) as { css: string[]; html: string };
     expect(page.css.length).toBeGreaterThan(0);
-    for (const href of page.css) expect(href).toMatch(/^\/live\/css\/[\w.-]+\.css$/);
+    // Copied stylesheets, plus our own stand-in for The Grid and Cool Timeline Pro (their CSS isn't ours to publish).
+    for (const href of page.css) expect(href).toMatch(/^\/live\/(?:css\/[\w.-]+|plugin-look)\.css$/);
+    expect(page.css.some((href) => /the-grid|cool-timeline|ctl[_-]common|ctl-compact/i.test(href))).toBe(false);
+    if (/class="[^"]*\b(?:tg-grid-wrapper|cool-timeline-wrapper)\b/.test(page.html)) expect(page.css).toContain("/live/plugin-look.css");
     // iHomefinder's listing markup (live MLS data) is replaced by slots.
     expect(page.html).not.toMatch(/class="[^"]*ihf-(?:results|gallery|listing)/);
     expect(page.html).not.toMatch(/<script/i);

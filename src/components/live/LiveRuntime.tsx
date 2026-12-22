@@ -274,19 +274,38 @@ function atWidth(json: string | undefined, fallback: number) {
  */
 function theGrid(holder: HTMLElement) {
   const d = holder.dataset;
-  const items = [...holder.querySelectorAll<HTMLElement>(":scope > .tg-item")];
+  const items = [...holder.querySelectorAll<HTMLElement>(":scope > .tg-item")].filter((it) => !it.hidden);
   const slider = holder.parentElement as HTMLElement;
   const wrapper = holder.closest<HTMLElement>(".tg-grid-wrapper");
   if (!items.length || !wrapper) return;
+  if (d.fullwidth === "1") {
+    // Full-width grids span the whole window, whatever column they sit in.
+    wrapper.style.left = "0px";
+    const offset = wrapper.getBoundingClientRect().left;
+    Object.assign(wrapper.style, { position: "relative", left: `${-offset}px`, width: `${document.documentElement.clientWidth}px` });
+    if (slider !== wrapper) slider.style.padding = "0px";
+  }
   const cols = Math.max(1, atWidth(d.cols, 1));
   const gutter = atWidth(d.gutters, 0);
-  const W = wrapper.clientWidth;
+  const W = slider.clientWidth - parseFloat(getComputedStyle(slider).paddingLeft) - parseFloat(getComputedStyle(slider).paddingRight);
   const itemW = (W - gutter * (cols - 1)) / cols;
   const fixedH = d.style === "grid" ? itemW / (parseFloat(d.ratio || "1") || 1) : 0;
   items.forEach((it) => {
     Object.assign(it.style, { position: "absolute", width: `${itemW}px`, height: fixedH ? `${fixedH}px` : "", opacity: "1", visibility: "visible" });
   });
   const horizontal = d.layout === "horizontal";
+  if (!horizontal && d.fitrows === "1") {
+    // "Fit rows": cards fill each row left to right; the next row starts below the row's tallest card.
+    let top = 0;
+    for (let i = 0; i < items.length; i += cols) {
+      const row = items.slice(i, i + cols);
+      row.forEach((it, c) => Object.assign(it.style, { left: `${c * (itemW + gutter)}px`, top: `${top}px` }));
+      top += Math.max(...row.map((it) => it.offsetHeight)) + gutter;
+    }
+    holder.style.height = `${Math.max(0, top - gutter)}px`;
+    holder.style.position = "relative";
+    return;
+  }
   if (!horizontal) {
     const heights = new Array(cols).fill(0);
     for (const it of items) {
@@ -339,6 +358,206 @@ function theGrid(holder: HTMLElement) {
     }
   }
   show();
+}
+
+/**
+ * The Grid's controls above a grid: the category dropdown or buttons filter the cards, the search box
+ * matches card text, the sort dropdown orders cards by title. The grid is laid out again after each change.
+ */
+function gridControls(off: (() => void)[], relayout: () => void) {
+  document.querySelectorAll<HTMLElement>(".tg-grid-wrapper").forEach((wrapper) => {
+    const holder = wrapper.querySelector<HTMLElement>(".tg-grid-holder");
+    if (!holder || wrapper.dataset.sclControls) return;
+    wrapper.dataset.sclControls = "1";
+    const items = () => [...holder.querySelectorAll<HTMLElement>(":scope > .tg-item")];
+    let filter = "*";
+    let query = "";
+    const apply = () => {
+      const words = query.toLowerCase().split(/\s+/).filter(Boolean);
+      for (const it of items()) {
+        const inFilter = filter === "*" || filter.split(/[ ,]+/).some((c) => c && it.matches(c));
+        const text = (it.textContent || "").toLowerCase();
+        it.hidden = !(inFilter && words.every((w) => text.includes(w)));
+      }
+      holder.dataset.sclPage = "0";
+      relayout();
+    };
+    // Dropdowns (filter and sort): open on click or Enter, close on Escape or a click elsewhere.
+    wrapper.querySelectorAll<HTMLElement>(".tg-dropdown-holder").forEach((dd) => {
+      const title = dd.querySelector<HTMLElement>(".tg-dropdown-title");
+      dd.setAttribute("role", "button");
+      dd.setAttribute("tabindex", "0");
+      dd.setAttribute("aria-haspopup", "listbox");
+      dd.setAttribute("aria-expanded", "false");
+      if (title) dd.setAttribute("aria-label", title.textContent?.trim() || "Options");
+      dd.querySelectorAll<HTMLElement>(".tg-dropdown-item").forEach((li) => {
+        li.setAttribute("role", "option");
+        li.setAttribute("tabindex", "-1");
+      });
+      const set = (open: boolean) => dd.setAttribute("aria-expanded", String(open));
+      const onClick = (e: Event) => {
+        const li = (e.target as Element).closest<HTMLElement>(".tg-dropdown-item");
+        if (li) choose(dd, li);
+        set(!li && dd.getAttribute("aria-expanded") !== "true");
+      };
+      const onKey = (e: KeyboardEvent) => {
+        const open = dd.getAttribute("aria-expanded") === "true";
+        const list = [...dd.querySelectorAll<HTMLElement>(".tg-dropdown-item")];
+        const at = list.indexOf(document.activeElement as HTMLElement);
+        if (e.key === "Escape") return set(false), dd.focus();
+        if (e.key === "ArrowDown" || e.key === "ArrowUp") {
+          e.preventDefault();
+          set(true);
+          list[Math.min(list.length - 1, Math.max(0, at + (e.key === "ArrowDown" ? 1 : -1)))]?.focus();
+        } else if (e.key === "Enter" || e.key === " ") {
+          e.preventDefault();
+          if (open && at >= 0) {
+            choose(dd, list[at]);
+            set(false);
+            dd.focus();
+          } else set(!open);
+        }
+      };
+      const outside = (e: Event) => {
+        if (!dd.contains(e.target as Node)) set(false);
+      };
+      dd.addEventListener("click", onClick);
+      dd.addEventListener("keydown", onKey);
+      document.addEventListener("click", outside);
+      off.push(() => document.removeEventListener("click", outside));
+    });
+    const choose = (dd: HTMLElement, li: HTMLElement) => {
+      if (li.classList.contains("tg-filter")) {
+        dd.querySelectorAll(".tg-filter").forEach((f) => f.classList.toggle("tg-filter-active", f === li));
+        filter = li.dataset.filter || "*";
+        const title = dd.querySelector(".tg-dropdown-title");
+        if (title && !title.getAttribute("data-scl-label")) title.setAttribute("data-scl-label", title.textContent || "");
+        if (title) title.textContent = filter === "*" ? title.getAttribute("data-scl-label") || "" : li.textContent?.trim() || "";
+        apply();
+      } else if (li.dataset.value) {
+        const value = dd.querySelector(".tg-dropdown-value");
+        if (value) value.textContent = li.textContent?.trim() || "";
+        sort();
+      }
+    };
+    // Filter buttons outside a dropdown (the blog's category buttons).
+    wrapper.querySelectorAll<HTMLElement>(".tg-filter:not(.tg-dropdown-item)").forEach((btn) => {
+      btn.setAttribute("role", "button");
+      btn.setAttribute("tabindex", "0");
+      const go = (e: Event) => {
+        if (e instanceof KeyboardEvent && e.key !== "Enter" && e.key !== " ") return;
+        e.preventDefault();
+        wrapper.querySelectorAll(".tg-filter:not(.tg-dropdown-item)").forEach((f) => f.classList.toggle("tg-filter-active", f === btn));
+        filter = btn.dataset.filter || "*";
+        apply();
+      };
+      btn.addEventListener("click", go);
+      btn.addEventListener("keydown", go);
+    });
+    // Sort by title, flipped by the arrow button.
+    const order = wrapper.querySelector<HTMLElement>(".tg-sorter-order");
+    const sort = () => {
+      const asc = order?.dataset.asc === "true";
+      const title = (it: HTMLElement) => (it.querySelector(".tg-item-title, .tg-item-meta-data")?.textContent || "").trim().toLowerCase();
+      items()
+        .sort((a, b) => (asc ? title(a).localeCompare(title(b)) : title(b).localeCompare(title(a))))
+        .forEach((it) => holder.appendChild(it));
+      relayout();
+    };
+    if (order) {
+      order.setAttribute("role", "button");
+      order.setAttribute("tabindex", "0");
+      order.setAttribute("aria-label", "Reverse the order");
+      const flip = (e: Event) => {
+        if (e instanceof KeyboardEvent && e.key !== "Enter" && e.key !== " ") return;
+        e.preventDefault();
+        order.dataset.asc = order.dataset.asc === "true" ? "false" : "true";
+        sort();
+      };
+      order.addEventListener("click", flip);
+      order.addEventListener("keydown", flip);
+    }
+    // Search box: matches every word typed, anywhere in a card's text.
+    const input = wrapper.querySelector<HTMLInputElement>("input.tg-search");
+    const clear = wrapper.querySelector<HTMLElement>(".tg-search-clear");
+    if (input) {
+      if (!input.getAttribute("aria-label")) input.setAttribute("aria-label", "Search these listings");
+      const onInput = () => {
+        query = input.value;
+        apply();
+      };
+      input.addEventListener("input", onInput);
+      clear?.addEventListener("click", () => {
+        input.value = "";
+        onInput();
+      });
+    }
+  });
+}
+
+/**
+ * Cool Timeline's horizontal layout (events page): a row of stories, three at a time on wide screens,
+ * moved by the arrow buttons and every few seconds on its own. It stops while the pointer or focus is on it
+ * and does not move by itself for visitors who ask for reduced motion.
+ */
+function horizontalTimelines(off: (() => void)[]) {
+  document.querySelectorAll<HTMLElement>(".ctl-horizontal-wrapper").forEach((root) => {
+    const container = root.querySelector<HTMLElement>(".ctl-slider-container");
+    const track = root.querySelector<HTMLElement>(".ctl-slider-wrapper");
+    if (!container || !track || root.dataset.sclSlider) return;
+    root.dataset.sclSlider = "1";
+    const slides = [...track.querySelectorAll<HTMLElement>(":scope > .ctl-story")];
+    const prev = root.querySelector<HTMLElement>(".ctl-button-prev");
+    const next = root.querySelector<HTMLElement>(".ctl-button-next");
+    const most = Math.max(1, Number(root.dataset.items) || 3);
+    let index = Math.max(0, Number(root.dataset.startOn) || 0);
+    const perView = () => (window.innerWidth < 768 ? 1 : window.innerWidth < 1024 ? Math.min(2, most) : most);
+    const layout = () => {
+      const n = perView();
+      const w = container.clientWidth / n;
+      slides.forEach((s) => (s.style.width = `${w}px`));
+      index = Math.min(index, Math.max(0, slides.length - n));
+      track.style.transform = `translate3d(${-index * w}px, 0, 0)`;
+      prev?.setAttribute("aria-disabled", String(index === 0));
+      next?.setAttribute("aria-disabled", String(index >= slides.length - n));
+      slides.forEach((s, i) => s.toggleAttribute("inert", i < index || i >= index + n));
+      // As tall as the stories in view (Swiper's "auto height").
+      const shown = slides.slice(index, index + n);
+      const tallest = Math.max(0, ...shown.map((s) => s.offsetHeight + parseFloat(getComputedStyle(s).marginTop) + parseFloat(getComputedStyle(s).marginBottom)));
+      container.style.height = tallest ? `${tallest}px` : "";
+    };
+    const go = (step: number) => {
+      const last = Math.max(0, slides.length - perView());
+      index = index + step > last ? 0 : index + step < 0 ? last : index + step;
+      layout();
+    };
+    for (const [el, step] of [[prev, -1], [next, 1]] as const) {
+      if (!el) continue;
+      const press = (e: Event) => {
+        if (e instanceof KeyboardEvent && e.key !== "Enter" && e.key !== " ") return;
+        e.preventDefault();
+        go(step);
+      };
+      el.addEventListener("click", press);
+      el.addEventListener("keydown", press);
+    }
+    let paused = false;
+    const pause = () => (paused = true);
+    const resume = () => (paused = false);
+    root.addEventListener("mouseenter", pause);
+    root.addEventListener("mouseleave", resume);
+    root.addEventListener("focusin", pause);
+    root.addEventListener("focusout", resume);
+    const still = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+    const timer = root.dataset.autoplay === "true" && !still ? window.setInterval(() => paused || go(1), Number(root.dataset.autoplaySpeed) || 4000) : 0;
+    layout();
+    window.addEventListener("resize", layout);
+    root.querySelectorAll("img").forEach((img) => img.addEventListener("load", layout));
+    off.push(() => {
+      window.clearInterval(timer);
+      window.removeEventListener("resize", layout);
+    });
+  });
 }
 
 function masonry(off: (() => void)[]) {
@@ -440,8 +659,10 @@ function sliders(off: (() => void)[]) {
       });
       video.appendChild(strip);
       const size = () => {
+        // The strip is as tall as its thumbnails (Divi draws them at 4:3).
         const w = carouselItems[0]?.offsetWidth ?? 0;
-        (strip.firstElementChild as HTMLElement).style.height = `${w * 0.5625}px`;
+        const h = (group as HTMLElement).offsetHeight || w * 0.75;
+        (strip.firstElementChild as HTMLElement).style.height = `${h}px`;
       };
       size();
       window.addEventListener("resize", size);
@@ -471,7 +692,10 @@ export function LiveRuntime() {
     moduleLinks(off);
     sticky(off);
     sliders(off);
-    readMore(off, masonry(off));
+    horizontalTimelines(off);
+    const relayout = masonry(off);
+    gridControls(off, relayout);
+    readMore(off, relayout);
     return () => off.forEach((f) => f());
   }, []);
   return null;
