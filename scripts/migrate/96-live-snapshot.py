@@ -104,6 +104,9 @@ def local_font(url: str) -> str:
     return _fonts[clean_url] + frag
 
 
+BOOK_ANTIQUA_STYLES = '\n@font-face{font-family:\'Book Antiqua\';font-weight:700;font-style:normal;font-display:swap;src:local("Book Antiqua Bold"),local("Palatino Linotype Bold"),url(/live/fonts/texgyrepagella-bold.woff2) format(\'woff2\');ascent-override:92.34%;descent-override:28.22%;line-gap-override:0%}\n@font-face{font-family:\'Book Antiqua\';font-weight:400;font-style:italic;font-display:swap;src:local("Book Antiqua Italic"),local("Palatino Linotype Italic"),url(/live/fonts/texgyrepagella-italic.woff2) format(\'woff2\');ascent-override:92.34%;descent-override:28.22%;line-gap-override:0%}\n@font-face{font-family:\'Book Antiqua\';font-weight:700;font-style:italic;font-display:swap;src:local("Book Antiqua Bold Italic"),local("Palatino Linotype Bold Italic"),url(/live/fonts/texgyrepagella-bolditalic.woff2) format(\'woff2\');ascent-override:92.34%;descent-override:28.22%;line-gap-override:0%}\n'
+
+
 def absolutize_css(css: str, base: str) -> str:
     def fix(m):
         q, u = m.group(1), m.group(2).strip()
@@ -120,9 +123,13 @@ def absolutize_css(css: str, base: str) -> str:
     # Book Antiqua is a licensed font the WordPress site hosts itself; the new site uses the visitor's copy,
     # else TeX Gyre Pagella (a free Palatino design with the same shapes and widths, GUST Font License), with
     # Book Antiqua's vertical metrics so lines sit at the same height.
-    css = re.sub(r'(@font-face\s*\{[^}]*font-family:\s*"Book Antiqua"[^}]*?)src:[^;}]+;?',
+    css, faces = re.subn(r'(@font-face\s*\{[^}]*font-family:\s*"Book Antiqua"[^}]*?)src:[^;}]+;?',
                  r'\1src: local("Book Antiqua"), local("BookAntiqua"), local("Palatino Linotype"), url(/live/fonts/texgyrepagella-regular.woff2) format("woff2"); '
                  r'ascent-override: 92.34%; descent-override: 28.22%; line-gap-override: 0%;', css)
+    # Only where a page declares the font: bold and italic Pagella too, so headings don't use a synthesised bold.
+    # Pages that don't declare it use whatever the visitor's computer has, exactly as on the live site.
+    if faces:
+        css += BOOK_ANTIQUA_STYLES
     css = contrast(css)
     return css.replace("http://sancarloslife.com", LIVE)
 
@@ -404,6 +411,100 @@ def accessibility(container) -> None:
         el["style"] = contrast(el["style"])
 
 
+def text_of(el) -> str:
+    return re.sub(r"\s+", " ", el.get_text(" ", strip=True)).strip()
+
+
+def headings(slug: str, container, name: str) -> None:
+    """One main heading per page for search engines and screen readers, without changing the look.
+    Pages with none get a visually hidden h1 naming the page. Repeated h1s with the same words are the
+    desktop and phone copies of one heading (only one shows at a time) and stay; any other extra h1 is
+    announced as a level-2 heading."""
+    h1s = container.find_all("h1")
+    if not h1s:
+        main = container.find(id="main-content") or container
+        h1 = BeautifulSoup("", "html.parser").new_tag("h1", attrs={"class": "scl-sr-only"})
+        h1.string = name
+        main.insert(0, h1)
+        return
+    first = text_of(h1s[0]).lower()
+    for h in h1s[1:]:
+        if text_of(h).lower() != first:
+            h["role"] = "heading"
+            h["aria-level"] = "2"
+
+
+AGENT_RE = re.compile(r"License \| CA DRE Lic\. # (\d+)(?: \| GC Lic\. # (\d+))? Call \| ([\d.() -]+?) Email \| (\S+@\S+)")
+
+
+def agents_on(container) -> list[dict]:
+    """The agent profiles on the Viv & Mark page: a name heading, a "Broker…" title line, then the licence
+    number, phone and email further down."""
+    found = []
+    full = text_of(container)
+    for p in container.find_all("p"):
+        title = text_of(p)
+        if not title.startswith("Broker"):
+            continue
+        h = p.find_previous("h3")
+        start = full.find(title)
+        m = AGENT_RE.search(full, start) if h and start >= 0 else None
+        if m:
+            found.append({"name": text_of(h).title(), "jobTitle": re.sub(r"\s*/\s*", " / ", title),
+                          "dre": m.group(1), **({"gc": m.group(2)} if m.group(2) else {}),
+                          "telephone": m.group(3).strip(), "email": m.group(4)})
+    return found
+
+
+def page_meta(soup, container, slug: str, name: str) -> dict:
+    """Facts for the page's structured data, all taken from the live page: its dates, description and
+    share image (Rank Math's schema), questions it answers in toggles, the agents it profiles, the logo
+    and the social links in its footer. src/lib/live/schema.ts turns them into JSON-LD."""
+    meta: dict = {"name": name}
+    nodes = []
+    for sc in soup.find_all("script", type="application/ld+json"):
+        try:
+            data = json.loads(sc.string or "")
+        except ValueError:
+            continue
+        nodes += data.get("@graph", [data]) if isinstance(data, dict) else data
+    types = lambda n: n.get("@type") if isinstance(n.get("@type"), list) else [n.get("@type")]
+    page = next((n for n in nodes if "WebPage" in types(n)), {})
+    article = next((n for n in nodes if {"Article", "BlogPosting", "NewsArticle"} & set(types(n))), None)
+    for k in ("datePublished", "dateModified"):
+        if page.get(k):
+            meta[k] = page[k]
+    desc = soup.find("meta", attrs={"name": "description"})
+    meta["description"] = (desc.get("content") if desc else None) or (article or {}).get("description") or ""
+    img_id = (page.get("primaryImageOfPage") or {}).get("@id")
+    img = next((n for n in nodes if n.get("@id") == img_id and n.get("url")), None)
+    if img:
+        meta["image"] = {"url": img["url"], "width": int(img.get("width") or 0), "height": int(img.get("height") or 0)}
+    meta["article"] = bool(article)
+    if article and article.get("keywords"):
+        meta["keywords"] = article["keywords"]
+    faq = []
+    for t in container.select(".et_pb_toggle, .et_pb_accordion_item"):
+        q, a = t.select_one(".et_pb_toggle_title"), t.select_one(".et_pb_toggle_content")
+        if q and a and text_of(q).endswith("?") and text_of(a):
+            faq.append({"q": text_of(q), "a": text_of(a)})
+    if len(faq) >= 2:
+        meta["faq"] = faq
+    agents = agents_on(container)
+    if agents:
+        meta["agents"] = agents
+    logo = container.find("img", src=re.compile(r"/logo\.(png|jpe?g|svg|webp)$"))
+    if logo:
+        meta["logo"] = logo["src"]
+    social = []
+    for a in container.find_all("a", href=True):
+        host = (urllib.parse.urlparse(a["href"]).hostname or "").removeprefix("www.")
+        if host in SOCIAL and a["href"] not in social:
+            social.append(a["href"])
+    meta["sameAs"] = social
+    return meta
+
+
 GFORMS = {"gform_11": "guide-buyer", "gform_12": "guide-seller", "gform_6": "photo", "gform_13": "photo",
           "gform_15": "history", "gform_3": "contact", "gform_14": "story"}
 
@@ -481,12 +582,17 @@ def snapshot(slug: str) -> dict:
     mark_forms(container)
     fix_search(container)
     title = soup.title.get_text(strip=True) if soup.title else ""
+    first_h1 = container.find("h1")
+    name = text_of(first_h1) if first_h1 else re.sub(r"\s*[|–-]\s*San Carlos Life\s*$", "", title, flags=re.I)
+    meta = page_meta(soup, container, slug, name)
+    headings(slug, container, name)
     return {
         "slug": slug,
         "path": path,
         "title": title,
         "bodyClass": " ".join(soup.body.get("class", [])),
         "css": css,
+        "meta": meta,
         "html": str(container),
     }
 

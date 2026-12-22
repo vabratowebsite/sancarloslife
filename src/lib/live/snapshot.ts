@@ -1,6 +1,7 @@
 import { readFile } from "node:fs/promises";
 import path from "node:path";
 
+import type { LivePageMeta } from "@/lib/live/schema";
 import { sanitizeSnapshot } from "@/lib/sanitize";
 
 import { LIVE_SLUGS } from "./snapshot-index";
@@ -16,6 +17,8 @@ export type LiveSnapshot = {
   title: string;
   bodyClass: string;
   css: string[];
+  /** Facts for the page's structured data (see src/lib/live/schema.ts). */
+  meta?: LivePageMeta;
   html: string;
 };
 

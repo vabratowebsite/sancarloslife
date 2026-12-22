@@ -3,10 +3,12 @@ import { notFound } from "next/navigation";
 
 import { LiveForms } from "@/components/live/LiveForms";
 import { LiveSlots, type LiveSlotData } from "@/components/live/LiveSlots";
+import { JsonLd } from "@/components/seo/JsonLd";
 import { idxKey } from "@/content/idx";
 import { getLiveSnapshot, LIVE_SLUGS } from "@/lib/live/snapshot";
 import { metadataFromPage } from "@/lib/pageMeta";
-import { getNeighborhoodBySlug } from "@/lib/queries/pages";
+import { buildLiveJsonLd } from "@/lib/live/schema";
+import { getNeighborhoodBySlug, getPageSeo } from "@/lib/queries/pages";
 import { getSettings } from "@/lib/queries/settings";
 
 export const dynamicParams = false;
@@ -40,14 +42,26 @@ async function slotData(html: string): Promise<LiveSlotData | null> {
   };
 }
 
+/** The breadcrumb trail above a nested page ("a__b" → the snapshot of "a"). */
+async function parentPages(slug: string) {
+  const parts = slug.split("__").slice(0, -1);
+  const out: { name: string; path: string }[] = [];
+  for (let i = 0; i < parts.length; i++) {
+    const parent = await getLiveSnapshot(parts.slice(0, i + 1).join("__"));
+    if (parent) out.push({ name: parent.meta?.name || parent.title, path: parent.path });
+  }
+  return out;
+}
+
 export default async function LivePage({ params }: PageProps<"/live/[slug]">) {
   const { slug } = await params;
   const page = await getLiveSnapshot(slug);
   if (!page) notFound();
-  const slots = await slotData(page.html);
+  const [slots, seo, parents] = await Promise.all([slotData(page.html), getPageSeo(publicSlug(slug)), parentPages(slug)]);
   // The HTML is the live page's #page-container (header, content and footer), sanitized.
   return (
     <>
+      <JsonLd data={buildLiveJsonLd(page, { parents, extra: seo?.jsonLd })} />
       <div className="scl-live" style={{ display: "contents" }} dangerouslySetInnerHTML={{ __html: page.html }} />
       {slots ? <LiveSlots data={slots} /> : null}
       {page.html.includes("data-scl-form") ? <LiveForms /> : null}

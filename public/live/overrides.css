@@ -48,3 +48,6 @@ body #page-container .et_pb_promo.et_pb_module .et_pb_promo_button.et_pb_button.
 
 /* Divi's entrance animations need its script; the copies show the content straight away. */
 .et_animated { opacity: 1 !important; animation: none !important; }
+
+/* A page heading only screen readers and search engines read (pages whose live design has none). */
+.scl-sr-only { position: absolute !important; width: 1px !important; height: 1px !important; padding: 0 !important; margin: -1px !important; overflow: hidden !important; clip: rect(0, 0, 0, 0) !important; white-space: nowrap !important; border: 0 !important; }
