@@ -74,6 +74,7 @@ export interface Config {
     'desk-pages': DeskPage;
     'desk-jobs': DeskJob;
     'desk-runs': DeskRun;
+    'link-opportunities': LinkOpportunity;
     'ai-prompts': AiPrompt;
     'ai-connections': AiConnection;
     'oauth-clients': OauthClient;
@@ -108,6 +109,7 @@ export interface Config {
     'desk-pages': DeskPagesSelect<false> | DeskPagesSelect<true>;
     'desk-jobs': DeskJobsSelect<false> | DeskJobsSelect<true>;
     'desk-runs': DeskRunsSelect<false> | DeskRunsSelect<true>;
+    'link-opportunities': LinkOpportunitiesSelect<false> | LinkOpportunitiesSelect<true>;
     'ai-prompts': AiPromptsSelect<false> | AiPromptsSelect<true>;
     'ai-connections': AiConnectionsSelect<false> | AiConnectionsSelect<true>;
     'oauth-clients': OauthClientsSelect<false> | OauthClientsSelect<true>;
@@ -758,6 +760,61 @@ export interface DeskRun {
     | number
     | boolean
     | null;
+  updatedAt: string;
+  createdAt: string;
+}
+/**
+ * Places that could link to San Carlos Life, found each week with a drafted message. Read the page, edit the message, send it from your own email, then mark it Sent. Nothing here is sent automatically.
+ *
+ * This interface was referenced by `Config`'s JSON-Schema
+ * via the `definition` "link-opportunities".
+ */
+export interface LinkOpportunity {
+  id: number;
+  /**
+   * Who runs the page (e.g. San Carlos Chamber of Commerce)
+   */
+  site: string;
+  kind: 'unlinked-mention' | 'broken-link' | 'listing' | 'featured-business' | 'press-request' | 'resource-page';
+  status: 'new' | 'sent' | 'won' | 'lost' | 'skip';
+  /**
+   * The page where the link would go
+   */
+  url: string;
+  key?: string | null;
+  /**
+   * Our page to link to, e.g. /hometown-days/
+   */
+  ourPage?: string | null;
+  /**
+   * What was found and where (quoted from the page)
+   */
+  evidence: string;
+  contact?: {
+    name?: string | null;
+    email?: string | null;
+    /**
+     * Contact form, if there's no email
+     */
+    formUrl?: string | null;
+  };
+  draftSubject?: string | null;
+  /**
+   * Edit before sending. Send it yourself; mark Sent here.
+   */
+  draftBody?: string | null;
+  /**
+   * Reporter requests: answer before this
+   */
+  deadline?: string | null;
+  foundAt: string;
+  foundBy?: ('claude' | 'editor') | null;
+  sentAt?: string | null;
+  /**
+   * When the link was checked and found on their page
+   */
+  linkSeenAt?: string | null;
+  notes?: string | null;
   updatedAt: string;
   createdAt: string;
 }
@@ -1788,6 +1845,10 @@ export interface PayloadLockedDocument {
         value: number | DeskRun;
       } | null)
     | ({
+        relationTo: 'link-opportunities';
+        value: number | LinkOpportunity;
+      } | null)
+    | ({
         relationTo: 'ai-prompts';
         value: number | AiPrompt;
       } | null)
@@ -2103,6 +2164,36 @@ export interface DeskRunsSelect<T extends boolean = true> {
   summary?: T;
   checked?: T;
   drafted?: T;
+  notes?: T;
+  updatedAt?: T;
+  createdAt?: T;
+}
+/**
+ * This interface was referenced by `Config`'s JSON-Schema
+ * via the `definition` "link-opportunities_select".
+ */
+export interface LinkOpportunitiesSelect<T extends boolean = true> {
+  site?: T;
+  kind?: T;
+  status?: T;
+  url?: T;
+  key?: T;
+  ourPage?: T;
+  evidence?: T;
+  contact?:
+    | T
+    | {
+        name?: T;
+        email?: T;
+        formUrl?: T;
+      };
+  draftSubject?: T;
+  draftBody?: T;
+  deadline?: T;
+  foundAt?: T;
+  foundBy?: T;
+  sentAt?: T;
+  linkSeenAt?: T;
   notes?: T;
   updatedAt?: T;
   createdAt?: T;

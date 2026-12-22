@@ -9,6 +9,7 @@ import { loadPageHtml } from "@/content/pages/load";
 import { buildDraft } from "@/lib/ai/draft";
 import { FORMATS, type FormatKey } from "@/lib/ai/formats";
 import { lexicalToText } from "@/lib/ai/lexical";
+import { linkKey, OPPORTUNITY_KINDS, opportunityInput } from "@/lib/links/opportunity";
 import { attachPhoto, AttachError } from "@/lib/media/attach";
 import { importPhotoFromUrl, PhotoError } from "@/lib/media/fromUrl";
 import { fromPexels, fromSourcePages, searchQuery } from "@/lib/media/suggest";
@@ -309,6 +310,87 @@ export const TOOLS: Tool[] = [
         stock,
         notes: [...src.errors, stockNote].filter(Boolean),
       };
+    },
+  },
+  {
+    name: "list_link_opportunities",
+    title: "List link opportunities",
+    description:
+      "List backlink opportunities already recorded (newest first), so a link run doesn't add the same page twice or pitch a site that already declined. Filter by kind, status or site.",
+    inputSchema: {
+      type: "object",
+      properties: {
+        kind: { type: "string", enum: [...OPPORTUNITY_KINDS] },
+        status: { type: "string", enum: ["new", "sent", "won", "lost", "skip"] },
+        site: { type: "string", description: "Part of the site name or address" },
+        limit: { type: "number", description: "Up to 200 (default 100)" },
+      },
+    },
+    annotations: { readOnlyHint: true },
+    run: async (args, { payload, user }) => {
+      needStaff(user);
+      const a = parse(
+        z.object({
+          kind: z.enum(OPPORTUNITY_KINDS).optional(),
+          status: z.enum(["new", "sent", "won", "lost", "skip"]).optional(),
+          site: z.string().max(200).optional(),
+          limit: z.number().int().min(1).max(200).optional(),
+        }),
+        args,
+      );
+      const and: Where[] = [];
+      if (a.kind) and.push({ kind: { equals: a.kind } });
+      if (a.status) and.push({ status: { equals: a.status } });
+      if (a.site) and.push({ or: [{ site: { like: a.site } }, { url: { like: a.site } }] });
+      const res = await payload.find({
+        collection: "link-opportunities",
+        where: and.length ? { and } : undefined,
+        limit: a.limit ?? 100,
+        sort: "-foundAt",
+        depth: 0,
+        user,
+        overrideAccess: false,
+      });
+      return {
+        total: res.totalDocs,
+        items: res.docs.map((d) => ({ id: d.id, kind: d.kind, status: d.status, site: d.site, url: d.url, ourPage: d.ourPage, foundAt: d.foundAt })),
+      };
+    },
+  },
+  {
+    name: "submit_link_opportunity",
+    title: "Record a link opportunity",
+    description:
+      "Record one place that could link to San Carlos Life, with a drafted message for a person to send. Kinds: unlinked-mention (names San Carlos Life, Viv & Mark or our guides without linking), broken-link (a local page's dead link where one of our pages fits), listing (a business or community directory), featured-business (a business we feature that could link to its page), press-request (a reporter looking for a local source), resource-page (a local useful-links page). Only public, relevant, local or real-estate sites: never link farms, paid links, comment spam, forums or sites that sell links. Quote what you found in `evidence`. Write the draft as Viv & Mark of San Carlos Life: short, friendly, specific to the page, no pressure, nothing offered in return for a link. Nothing is sent: a person reviews it in the admin. The same page and kind is only recorded once.",
+    inputSchema: {
+      type: "object",
+      properties: {
+        kind: { type: "string", enum: [...OPPORTUNITY_KINDS] },
+        url: { type: "string", description: "The page where the link would go (https)" },
+        site: { type: "string", description: "Who runs it" },
+        ourPage: { type: "string", description: "Our page to link to, as a path: /hometown-days/" },
+        evidence: { type: "string", description: "What you found there, quoted" },
+        contact: { type: "object", properties: { name: { type: "string" }, email: { type: "string" }, formUrl: { type: "string" } } },
+        draftSubject: { type: "string" },
+        draftBody: { type: "string" },
+        deadline: { type: "string", description: "Reporter requests: ISO date-time to answer by" },
+      },
+      required: ["kind", "url", "site", "evidence"],
+    },
+    annotations: { readOnlyHint: false, destructiveHint: false, idempotentHint: true },
+    run: async (args, { payload, user }) => {
+      needStaff(user);
+      const a = parse(opportunityInput, args);
+      const key = linkKey(a.kind, a.url);
+      const existing = await payload.find({ collection: "link-opportunities", where: { key: { equals: key } }, limit: 1, depth: 0, user, overrideAccess: false });
+      if (existing.docs[0]) return { id: existing.docs[0].id, duplicate: true, status: existing.docs[0].status };
+      const doc = await payload.create({
+        collection: "link-opportunities",
+        data: { ...a, key, status: "new", foundAt: new Date().toISOString(), foundBy: "claude" },
+        user,
+        overrideAccess: false,
+      });
+      return { id: doc.id, duplicate: false };
     },
   },
   {
