@@ -15,6 +15,19 @@ export type MapMarker = { title: string; address?: string; lat: number; lng: num
 export const googleMapsUrl = (m: Pick<MapMarker, "title" | "address">) =>
   `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent([m.title, m.address].filter(Boolean).join(", "))}`;
 
+/** Where a pin's list opens: toward the roomier half of the map, and never past its edges. */
+export function popupPlace(pin: { x: number; y: number }, width: number, height: number) {
+  const half = 120; // half of w-60
+  const edge = 8;
+  const middle = Math.min(Math.max(pin.x, half + edge), width - half - edge);
+  const up = pin.y > height / 2;
+  return {
+    left: `calc(50% + ${Math.round(middle - pin.x - half)}px)`,
+    maxHeight: Math.round(Math.min(256, (up ? pin.y - 32 : height - pin.y) - edge * 2)),
+    ...(up ? { bottom: 32 } : { top: 32 }),
+  };
+}
+
 const TILE = 256;
 const lon2x = (lng: number, z: number) => ((lng + 180) / 360) * TILE * 2 ** z;
 const lat2y = (lat: number, z: number) => {
@@ -169,7 +182,7 @@ export function SiteMap({ polygons, markers = [], height: fullHeight = 560, labe
             })}
         </svg>
         {clusters.map((c, i) => (
-          <div key={i} className="absolute" style={{ left: c.x, top: c.y, transform: "translate(-50%, -100%)" }}>
+          <div key={i} className="absolute" style={{ left: c.x, top: c.y, transform: "translate(-50%, -100%)", zIndex: open === i ? 20 : undefined }}>
             <button
               type="button"
               className="grid h-6 min-w-6 place-items-center rounded-full border-2 border-white bg-teal-700 px-1 text-[11px] font-bold leading-none text-white shadow-card focus:outline-none focus-visible:ring-2 focus-visible:ring-ink-900"
@@ -180,7 +193,7 @@ export function SiteMap({ polygons, markers = [], height: fullHeight = 560, labe
               {c.items.length === 1 ? "•" : c.items.length}
             </button>
             {open === i && (
-              <div className="absolute bottom-8 left-1/2 z-10 max-h-64 w-60 -translate-x-1/2 overflow-y-auto rounded-card bg-white p-3 text-left text-sm shadow-card">
+              <div className="absolute z-10 w-60 overflow-y-auto rounded-card bg-white p-3 text-left text-sm shadow-card" style={popupPlace(c, width, height)}>
                 <ul className="list-none space-y-2">
                   {c.items.map((m) => (
                     <li key={`${m.title}-${m.lat}-${m.lng}`} className="list-none">
