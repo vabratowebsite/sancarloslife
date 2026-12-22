@@ -1,0 +1,5 @@
+
+@media only screen and (max-width: 767px) { .et-pb-parallax-hidden-phone { display: none !important; } }
+@media only screen and (max-width: 980px) { .et-pb-parallax-hidden-tablet { display: none !important; } }
+
+/*# sourceURL=module-style-static-background-parallax-inline-css */

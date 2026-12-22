@@ -1,0 +1,217 @@
+/* Restored from Divi Child Additional CSS (custom_css post 13102, last edited 2025-10-27).
+   The child theme stopped loading when parent "divi" 5.18.1 was activated on 2026-11-01. */
+html, body {
+    width: 100% !important;
+    max-width: 100%;
+	overflow-x:hidden}
+
+.container, .content, .site {
+    max-width: 100%;
+}
+
+div::-webkit-scrollbar {
+  display: none;
+}
+
+a {color:#007373}
+
+h3 {font: 39px "Book Antiqua", san-serif; text-transform: uppercase;}
+@media (max-width:480px) {
+	h3 {font-size:33px !important}
+}
+
+.label { font: 20px "Bebas Neue", san-serif !important; text-transform: uppercase;}
+
+.blue {color: #0F806F; }
+
+/*Table for Art and Wine Faire*/
+table.art-and-wine-table {
+	margin-top: -77vh !important;
+	 table-layout: fixed;
+}
+
+.art-and-wine-table th:first-child, .art-and-wine-table td:first-child {
+	width: 149px;
+  max-width: 114px;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap; /* remove if you prefer wrapping */
+}
+@media (max-width: 599.98px) {
+  .art-and-wine-table tr > *:nth-child(4),
+  .art-and-wine-table tr > *:nth-child(5) {
+    display: none !important;
+  }
+}
+
+table#artandwinedesktop { display: table !important;
+  width: 100% !important;
+  max-width: 100%;}
+table#artandwinemobile  { display: none !important; }
+
+@media (max-width: 599.98px) {
+  table#artandwinedesktop { display: none !important; }
+  table#artandwinemobile  { display: table !important;
+	  width: 100% !important;
+  min-width: 100%;
+  max-width: 100%;
+  table-layout: fixed;
+  margin: 0 auto; /* center if container is wider */
+}
+}
+
+/*Search Icon In menu*/
+.search-icon-menu a {
+font-family: ‘ETmodules’;
+font-weight:bold;
+font-size: 21px!important;
+color:#007373 !important;
+margin-bottom:10px;
+}
+
+.search-icon-menu a:hover {
+color: #007373!important;
+}
+
+/*Responsive Menu Logo and Nav*/
+.et_pb_menu__logo ::after {content:"By Vabrato Real Estate";display: flex; justify-content: center;font-size:11px; color:black}
+@media (max-width:768px) and (min-width: 481px) {
+.et_pb_menu__logo-wrap {display:inline-block !important;;width:42% !important;max-width:42% !important}
+.et_pb_menu__wrap
+{display:inline-block!important;margin-left:45% !important}
+		.mobile_menu_bar {margin-top:7px !important}
+}
+.et-menu {margin-top:-10px;}
+@media (max-width:480px) {
+.et_pb_menu__logo-wrap {display:inline-block !important;width:77% !important;max-width:77% !important;}
+.et_pb_menu__wrap
+{display:inline-block!important; margin-left:10px!important}
+	.mobile_menu_bar {margin-top:7px !important}
+}
+.et_pb_fullwidth_menu ul li a {font-weight:100 !important}
+
+/***Collapsible Mobile Menu Fix***/
+.et_pb_menu .et_mobile_menu .menu-item-has-children > a,
+#main-header .et_mobile_menu .menu-item-has-children > a {
+    background-color: transparent;
+    position: relative;
+}
+.et_pb_menu .et_mobile_menu .menu-item-has-children > a:after, #main-header .et_mobile_menu .menu-item-has-children > a:after {
+    font-family: 'ETmodules';
+    text-align: center;
+    speak: none;
+    font-weight: 600;
+    font-variant: normal;
+    text-transform: none;
+    -webkit-font-smoothing: antialiased;
+    position: absolute;
+    font-size: 18px;
+    content: '4c';
+    top: 11px;
+    right: 13px;
+}
+.et_pb_menu .et_mobile_menu .menu-item-has-children.visible > a:after,
+#main-header .et_mobile_menu .menu-item-has-children.visible > a:after {
+    content: '4d';
+}
+.et_pb_menu .et_mobile_menu ul.sub-menu,
+#main-header .et_mobile_menu ul.sub-menu,
+.et-db #et-boc .et-l .et_pb_menu .et_mobile_menu li ul.sub-menu {
+    display: none !important;
+    visibility: hidden !important;
+    transition: all 1.5s ease-in-out;
+}
+.et_pb_menu .et_mobile_menu li.visible > ul.sub-menu,
+#main-header .et_mobile_menu li.visible > ul.sub-menu,
+.et-db #et-boc .et-l #main-header .et_mobile_menu li.visible > ul.sub-menu,
+.et-db #et-boc .et-l .et_pb_fullwidth_menu .et_mobile_menu li.visible > ul.sub-menu,
+.et-db #et-boc .et-l .et_pb_menu .et_mobile_menu li.visible > ul.sub-menu {
+    display: block !important;
+    visibility: visible !important;
+}
+
+/***Scrolling Mobile Menu Fix***/
+.et_mobile_menu {   
+    overflow-y:scroll!important;
+    max-height:80vh!important;
+    -overflow-scrolling:touch!important;
+    -webkit-overflow-scrolling:touch!important;
+}
+
+/***SVG Logo not showing in FF***/
+@-moz-document url-prefix() {
+  .et_pb_menu__logo img[src$=".svg"] {
+width:245px}
+}
+
+#menu-item-11131, #menu-item-11132, #menu-item-19312 {position:absolute}
+#menu-item-11131 {right:0px}
+#menu-item-11132 {right:40px}
+#menu-item-19312 {right:80px}
+
+#main-header {
+  border-bottom: 3px solid #13a89e;
+  box-shadow: 0 6px 0 rgba(0,0,0,.1) !important;
+  position: -webkit-sticky !important;
+  position: sticky !important;
+  top: 0 !important;
+}
+
+/**Divi Side by side columns in mobile**/
+@media (max-width: 767px) {
+  .side-by-side-mobile .et_pb_column {
+    width: 50% !important;
+    float: left !important;
+    clear: none !important;
+  }
+}
+
+/******SIDE BAR**********/
+.mobilelowermenu .et_pb_column {max-width:25% !important;}
+
+/*Immovable Sidebar Vabrato Advert*/
+
+#sidebar{
+	position: sticky; 
+	top: 114px;}
+
+body.et_right_sidebar {overflow-x:visible}
+
+.et_pb_gutter.et_pb_gutters2 #sidebar{padding:14px;}
+
+.sancarloslifequote {
+	line-height:1.5em !important;
+padding-top:14px !important }
+
+.stickyads {
+	position: sticky; 
+	top: 121px; }
+
+.vabratosidebartitle {text-align:center;margin-top:-21px;margin-bottom:-21px}
+
+.sc-cta{font-family: system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial, "Apple Color Emoji","Segoe UI Emoji"; color:#122025}
+.sc-cta *{box-sizing:border-box}
+.sc-cta .card{background:#eaf6f6; border:1px solid #cfe8e8; border-radius:7px; overflow:hidden; box-shadow:0 14px 30px rgba(0,0,0,.08)}
+.sc-cta .media{position:relative; height:170px; background:#c1e6e4}
+.sc-cta .media img{width:100%; height:100%; object-fit:cover; display:block}
+.sc-cta .content{padding:18px}
+.sc-cta p{margin:.25rem 0 .75rem; color:#3b5b60; font-size:.98rem}
+.sc-cta .badges{display:flex; gap:8px; flex-wrap:wrap; margin:.25rem 0 .75rem}
+.sc-cta .badge{background:#ffffff; color:#0a4f4f; border:1px solid #bfe3e3; padding:.35rem .55rem; border-radius:999px; font-size:.82rem; font-weight:700}
+
+.sc-cta .btn{display:inline-flex; align-items:center; justify-content:center; gap:.5rem; min-height:48px; padding:.85rem 1rem; border-radius:7px; border:2px solid transparent; cursor:pointer; text-decoration:none; font-weight:800; letter-spacing:.2px; box-shadow:0 8px 18px rgba(0,0,0,.08)}
+.sc-cta .btn:focus-visible{outline:3px solid #ffbf47; outline-offset:2px}
+.sc-cta .btn-primary{background:#006d6f; color:#fff}
+.sc-cta .btn-primary:hover{background:#004e50}
+.sc-cta .btn-tonal{background:#dff3f3; color:#004e50; border-color:#bfe3e3}
+.sc-cta .btn-quiet{background:transparent; color:#004e50; border-color:#004e50}
+.sc-cta .tiny{font-size:.8rem; color:#496a70; margin-top:.35rem}
+.sc-cta svg{width:1.1rem; height:1.1rem; flex:0 0 1.1rem}
+
+#block-62 .wp-block-buttons {	font-family: 'Bebas Neue', Arial,sans-serif;}
+
+.title-section { color: #111; font: 500 30px "Bebas Neue", san-serif; text-transform: uppercase;}
+.sub-title-section { color: #00a1a8; font: italic 400 23px "Bebas Neue", san-serif;}
+.text { font-size: 20px;}
+
+body.postid-18142 {overflow-x:visible;}
