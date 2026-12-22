@@ -2,8 +2,9 @@ import Image from "next/image";
 import Link from "next/link";
 
 import { Breadcrumbs } from "@/components/content/Breadcrumbs";
+import { DeskPublisher } from "@/components/content/DeskPublisher";
 import { PostCard } from "@/components/content/PostCard";
-import { RichText } from "@/components/content/RichText";
+import { isDeskMade, RichText } from "@/components/content/RichText";
 import { SidebarCta } from "@/components/layout/SidebarCta";
 import { JsonLd } from "@/components/seo/JsonLd";
 import { DocMarker, docImgAttrs, editableDoc, F } from "@/lib/docEdits/render";
@@ -82,6 +83,11 @@ export async function PostView({ post }: { post: Post }) {
           </figure>
         )}
         <RichText data={post.body} className="mt-8" editPath="body" />
+        {isDeskMade(post.body) && (
+          <div className="scl-desk">
+            <DeskPublisher />
+          </div>
+        )}
 
         {isRealEstate && (
           <div className="mt-10 flex flex-col items-start justify-between gap-4 rounded-card bg-teal-700 p-6 text-white sm:flex-row sm:items-center">

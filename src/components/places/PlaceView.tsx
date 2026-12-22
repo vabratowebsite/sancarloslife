@@ -226,6 +226,7 @@ export async function PlaceView({ place }: { place: Place }) {
       {/* Photo mosaic: one large photo and up to four smaller ones; phones show three. */}
       {mosaic.length ? (
         <div
+          data-lightbox-group
           className={`relative mt-5 grid gap-1.5 overflow-hidden rounded-card ${
             mosaic.length === 1 ? "grid-cols-1" : "grid-cols-2 md:grid-cols-[2fr_1fr_1fr] md:grid-rows-2"
           }`}
@@ -363,7 +364,7 @@ export async function PlaceView({ place }: { place: Place }) {
 
           {items.length ? (
             <Section id="items" title={itemsTitle}>
-              <ul className="divide-y divide-ink-500/15 border-y border-ink-500/15">
+              <ul data-lightbox-group className="divide-y divide-ink-500/15 border-y border-ink-500/15">
                 {items.map((x) => {
                   const img = mediaSrc(media(x.image), "card");
                   return (
@@ -395,7 +396,7 @@ export async function PlaceView({ place }: { place: Place }) {
 
           {gallery.length > 1 ? (
             <Section id="photos" title="Photos">
-              <ul className="grid grid-cols-2 gap-2 md:grid-cols-3">
+              <ul data-lightbox-group className="grid grid-cols-2 gap-2 md:grid-cols-3">
                 {gallery.map((p) => {
                   const img = mediaSrc(p.m, "card")!;
                   return (

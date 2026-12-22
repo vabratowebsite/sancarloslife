@@ -10,6 +10,7 @@
 @source "../../../../components/forms";
 @source "../../../../components/realestate/MortgageCalculator.tsx";
 @source "../../../../components/live/LiveSlots.tsx";
+@source "../../../../components/divi/SiteMap.tsx";
 @import "../../../../styles/tokens.css";
 
 @layer base {

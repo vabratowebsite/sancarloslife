@@ -51,3 +51,18 @@ body #page-container .et_pb_promo.et_pb_module .et_pb_promo_button.et_pb_button.
 
 /* A page heading only screen readers and search engines read (pages whose live design has none). */
 .scl-sr-only { position: absolute !important; width: 1px !important; height: 1px !important; padding: 0 !important; margin: -1px !important; overflow: hidden !important; clip: rect(0, 0, 0, 0) !important; white-space: nowrap !important; border: 0 !important; }
+
+/* Maps: our own SiteMap is drawn inside the plugin's box (LiveMaps.tsx); the plugin's controls have nothing to do. */
+.wpgmza_map { height: auto !important; min-height: 0; }
+.wpgmza_map li::before { content: none !important; }
+.wpgmza-marker-listing-category-filter, .wpgmza_marker_list_class, .wpgmza-directions-box { display: none !important; }
+
+/* History on phones: each story uses the full width, so a photo's text isn't squeezed into a narrow strip. */
+@media (max-width: 767px) {
+  .ctl-compact-wrapper .ctl-story, .ctl-compact-wrapper .ctl-story.ctl-story-left, .ctl-compact-wrapper .ctl-story.ctl-story-right { width: calc(100% - 26px) !important; margin-left: 24px !important; }
+  .ctl-compact-wrapper .ctl-story .ctl-icondot, .ctl-compact-wrapper .ctl-story-left .ctl-icondot, .ctl-compact-wrapper .ctl-story-right .ctl-icondot { left: -23.8px !important; }
+  .ctl-compact-wrapper { width: auto !important; margin-left: -36px !important; margin-right: -36px !important; }
+}
+
+/* The timeline and testimonial grids are laid out by script; LiveRuntime keeps the reader's place itself. */
+.ctl-timeline-container, .strong-masonry { overflow-anchor: none; }

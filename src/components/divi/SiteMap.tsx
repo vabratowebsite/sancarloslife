@@ -18,9 +18,12 @@ const lat2y = (lat: number, z: number) => {
   return ((1 - Math.log(Math.tan(r) + 1 / Math.cos(r)) / Math.PI) / 2) * TILE * 2 ** z;
 };
 
-export function SiteMap({ polygons, markers = [], height = 560, label }: { polygons: MapPolygon[]; markers?: MapMarker[]; height?: number; label: string }) {
+export function SiteMap({ polygons, markers = [], height: fullHeight = 560, label }: { polygons: MapPolygon[]; markers?: MapMarker[]; height?: number; label: string }) {
   const box = useRef<HTMLDivElement>(null);
   const [width, setWidth] = useState(1100);
+  // Phones get a squarer frame, so the shapes fill it.
+  const phone = width < 560;
+  const height = phone ? Math.min(fullHeight, Math.round(width * 1.05)) : fullHeight;
   const [hover, setHover] = useState<string | null>(null);
   const [open, setOpen] = useState<number | null>(null);
 
@@ -31,13 +34,12 @@ export function SiteMap({ polygons, markers = [], height = 560, label }: { polyg
     return { n: Math.max(...lats), s: Math.min(...lats), e: Math.max(...lngs), w: Math.min(...lngs) };
   }, [polygons, markers]);
 
+  /** The closest zoom that shows everything with a margin; in between whole levels the tiles are scaled. */
   const fitZoom = useMemo(() => {
-    for (let z = 17; z > 10; z--) {
-      const w = lon2x(bounds.e, z) - lon2x(bounds.w, z);
-      const h = lat2y(bounds.s, z) - lat2y(bounds.n, z);
-      if (w < width * 0.92 && h < height * 0.9) return z;
-    }
-    return 11;
+    const w = lon2x(bounds.e, 0) - lon2x(bounds.w, 0);
+    const h = lat2y(bounds.s, 0) - lat2y(bounds.n, 0);
+    const z = Math.min(Math.log2((width * 0.9) / (w || 1e-9)), Math.log2((height * 0.84) / (h || 1e-9)));
+    return Math.min(16, Math.max(11, Math.floor(z * 4) / 4));
   }, [bounds, width, height]);
 
   const [zoom, setZoom] = useState<number | null>(null);
@@ -63,10 +65,12 @@ export function SiteMap({ polygons, markers = [], height = 560, label }: { polyg
   const px = (lat: number, lng: number) => [Math.round((lon2x(lng, z) - left) * 10) / 10, Math.round((lat2y(lat, z) - top) * 10) / 10] as const;
 
   const tiles: { x: number; y: number; key: string }[] = [];
-  const max = 2 ** z;
-  for (let tx = Math.floor(left / TILE); tx <= Math.floor((left + width) / TILE); tx++)
-    for (let ty = Math.floor(top / TILE); ty <= Math.floor((top + height) / TILE); ty++)
-      if (ty >= 0 && ty < max) tiles.push({ x: tx, y: ty, key: `${z}/${tx}/${ty}` });
+  const tz = Math.round(z); // tiles exist for whole zoom levels only
+  const size = TILE * 2 ** (z - tz);
+  const max = 2 ** tz;
+  for (let tx = Math.floor(left / size); tx <= Math.floor((left + width) / size); tx++)
+    for (let ty = Math.floor(top / size); ty <= Math.floor((top + height) / size); ty++)
+      if (ty >= 0 && ty < max) tiles.push({ x: tx, y: ty, key: `${tz}/${tx}/${ty}` });
 
   const centroid = (pts: [number, number][]) => {
     const xs = pts.map((p) => px(p[0], p[1]));
@@ -74,7 +78,7 @@ export function SiteMap({ polygons, markers = [], height = 560, label }: { polyg
   };
 
   const zoomBy = (d: number) => {
-    const nz = Math.min(18, Math.max(11, z + d));
+    const nz = Math.min(18, Math.max(11, d > 0 ? Math.floor(z + 1) : Math.ceil(z - 1)));
     setOffset((o) => ({ x: o.x * 2 ** (nz - z), y: o.y * 2 ** (nz - z) }));
     setZoom(nz);
     setOpen(null);
@@ -96,7 +100,7 @@ export function SiteMap({ polygons, markers = [], height = 560, label }: { polyg
     <div className="not-prose">
       <div
         ref={box}
-        className="relative select-none overflow-hidden rounded-card border border-ink-500/20 bg-sand-100 touch-none"
+        className="relative select-none overflow-hidden rounded-card border border-ink-500/20 bg-sand-100 touch-pan-y"
         style={{ height }}
         role="group"
         aria-label={label}
@@ -110,18 +114,20 @@ export function SiteMap({ polygons, markers = [], height = 560, label }: { polyg
           if (d) setOffset({ x: d.ox + e.clientX - d.x, y: d.oy + e.clientY - d.y });
         }}
         onPointerUp={() => (drag.current = null)}
+        // A vertical swipe on a phone scrolls the page past the map instead of getting stuck on it.
+        onPointerCancel={() => (drag.current = null)}
       >
         {tiles.map((t) => (
           // eslint-disable-next-line @next/next/no-img-element
           <img
             key={t.key}
-            src={`https://tile.openstreetmap.org/${z}/${((t.x % max) + max) % max}/${t.y}.png`}
+            src={`https://tile.openstreetmap.org/${tz}/${((t.x % max) + max) % max}/${t.y}.png`}
             alt=""
-            width={TILE}
-            height={TILE}
+            width={Math.ceil(size)}
+            height={Math.ceil(size)}
             draggable={false}
             className="absolute max-w-none"
-            style={{ left: t.x * TILE - left, top: t.y * TILE - top }}
+            style={{ left: Math.round(t.x * size) - left, top: Math.round(t.y * size) - top, width: Math.ceil(size), height: Math.ceil(size) }}
           />
         ))}
         <svg className="absolute inset-0" width={width} height={height} aria-hidden={polygons.length === 0}>
@@ -152,7 +158,7 @@ export function SiteMap({ polygons, markers = [], height = 560, label }: { polyg
             polygons.map((p) => {
               const [x, y] = centroid(p.points);
               return (
-                <text key={`l-${p.title}`} x={x} y={y} textAnchor="middle" className="pointer-events-none fill-ink-900 font-heading text-[15px] uppercase tracking-wide" style={{ paintOrder: "stroke", stroke: "white", strokeWidth: 3 }}>
+                <text key={`l-${p.title}`} x={x} y={y} textAnchor="middle" className="pointer-events-none fill-ink-900 font-heading uppercase tracking-wide" style={{ fontSize: phone ? 10.5 : 15, paintOrder: "stroke", stroke: "white", strokeWidth: 3 }}>
                   {p.title}
                 </text>
               );
@@ -171,9 +177,9 @@ export function SiteMap({ polygons, markers = [], height = 560, label }: { polyg
             </button>
             {open === i && (
               <div className="absolute bottom-8 left-1/2 z-10 max-h-64 w-60 -translate-x-1/2 overflow-y-auto rounded-card bg-white p-3 text-left text-sm shadow-card">
-                <ul className="space-y-2">
+                <ul className="list-none space-y-2">
                   {c.items.map((m) => (
-                    <li key={m.title}>
+                    <li key={m.title} className="list-none">
                       <p className="font-bold text-ink-900">{m.href ? <a href={m.href} className="text-teal-700 underline">{m.title}</a> : m.title}</p>
                       {m.address && <p className="text-ink-500">{m.address}</p>}
                     </li>
@@ -191,7 +197,7 @@ export function SiteMap({ polygons, markers = [], height = 560, label }: { polyg
             −
           </button>
         </div>
-        <p className="absolute bottom-0 right-0 bg-white/80 px-2 py-0.5 text-[11px] text-ink-500">
+        <p className="absolute bottom-0 right-0 normal-case bg-white/80 px-2 py-0.5 text-[11px] text-ink-500">
           ©{" "}
           <a href="https://www.openstreetmap.org/copyright" className="underline" target="_blank" rel="noopener noreferrer">
             OpenStreetMap
@@ -200,9 +206,9 @@ export function SiteMap({ polygons, markers = [], height = 560, label }: { polyg
         </p>
       </div>
       {polygons.length > 1 && (
-        <ul className="mt-4 flex flex-wrap justify-center gap-x-5 gap-y-2 text-sm">
+        <ul className="mt-4 flex list-none flex-wrap justify-center gap-x-5 gap-y-2 text-sm">
           {polygons.map((p) => (
-            <li key={p.title}>
+            <li key={p.title} className="list-none">
               <a href={p.href} className="inline-flex min-h-6 items-center gap-2 font-heading uppercase tracking-wide text-teal-700 hover:underline">
                 <span className="inline-block h-3 w-3 rounded-sm" style={{ background: p.hover }} aria-hidden />
                 {p.title}

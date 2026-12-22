@@ -188,26 +188,47 @@
 .scl-desk .scl-cta,.scl-desk .scl-form,.scl-desk .scl-publisher{padding:22px 18px}
 }
 
-/* City project pages from the desk. The desk import turned each <section> into a plain <div>,
-   so the body's first block is the rest of the navy hero (answer, status track, chips) and
-   every later block is a section. */
+/* Page titles and city project pages from the desk. restoreDesk (src/lib/desk/restore.ts) rebuilds the
+   sections; the page draws the top of the navy hero (breadcrumb, label, title), the body the rest of it. */
 .scl-desk h1{font-family:var(--font-playfair),Georgia,serif;font-weight:400;font-size:44px}
 .scl-desk h2{font-family:var(--font-playfair),Georgia,serif;font-weight:400;font-size:30px}
 .scl-desk h3{font-family:var(--font-playfair),Georgia,serif;font-weight:400;font-size:21px}
 @media (max-width:767px){.scl-desk h1{font-size:32px}.scl-desk h2{font-size:25px}}
-.scl-project .scl-project-head{padding-bottom:22px}
-.scl-project .scl-project-head h1{margin-bottom:18px}
-.scl-project .scl-project-head .scl-updated{margin-bottom:8px}
+.scl-project .scl-project-head{padding-bottom:1px}
+.scl-project .scl-project-head h1{margin-bottom:14px}
+.scl-project .scl-project-head .scl-updated{margin-bottom:18px}
 .scl-project .scl-project-body{max-width:none;margin:0;color:var(--body);font-size:17px;line-height:1.85}
-.scl-project .scl-project-body > div > div{padding:56px 0}
-.scl-project .scl-project-body > div > div + div{border-top:1px solid var(--rule)}
-.scl-project .scl-project-body > div > div:first-child{background:var(--navy);color:#fff;padding:0 0 52px}
-.scl-project .scl-project-body > div > div:first-child ul{list-style:none;padding:0;display:flex;flex-wrap:wrap;gap:10px;margin:0}
-.scl-project .scl-project-body > div > div:first-child li{font-size:13px;line-height:1.5;padding:6px 12px;border-radius:3px;background:#fff;color:var(--navy);margin:0}
-.scl-project .scl-project-body > div > div:first-child li b{color:var(--teal-d);margin-right:4px}
-.scl-project .scl-project-body > div > div:first-child .scl-ev{color:var(--navy)}
-.scl-project .scl-project-body > div > div:first-child .scl-fn a{color:var(--teal-d)}
-.scl-project .scl-project-body > div > div:nth-child(4n){background:var(--cream)}
-.scl-project .scl-project-body > div > div:nth-child(4n+6){background:var(--mint)}
+/* The band is drawn in two pieces; the overlap keeps the page from showing between them. */
+.scl-project .scl-hero-rest{margin-top:-1px;padding-top:1px}
 .scl-project .scl-project-sources{border-top:1px solid var(--rule)}
-@media (max-width:767px){.scl-project .scl-project-body > div > div{padding:40px 0}.scl-project .scl-project-body > div > div:first-child{padding:0 0 38px}}
+
+/* Guides and articles: one readable column. */
+.scl-guide{padding:40px 0 64px}
+.scl-guide .scl-post-body > .scl-label{margin:22px 0 12px}
+.scl-guide .prose{max-width:none}
+.scl-guide-section{margin-top:44px}
+.scl-desk .scl-guide-section h2{margin:0 0 16px}
+.scl-guide h1{margin:0 0 10px}
+.scl-guide .scl-guide-date{font-size:14px;color:var(--meta);margin:0 0 26px}
+.scl-guide .scl-img img{width:100%;height:auto;border-radius:3px}
+.scl-desk .scl-faq,.scl-desk .scl-sources{margin-top:50px}
+.scl-desk .scl-sec.scl-faq{margin-top:0}
+.scl-desk h2.scl-label{font-family:var(--font-opensans),Arial,sans-serif;font-size:13px;font-weight:700;letter-spacing:3px;line-height:1.5;color:var(--teal-text);margin:0 0 6px}
+.scl-desk .scl-post-body .scl-cta{margin:48px 0 0;max-width:none}
+/* Numbered checklists keep their numbers (the desk drew a check mark on top of them). */
+.scl-desk .scl-bulletbox ol{margin:0;padding-left:22px}
+.scl-desk .scl-bulletbox ol li{padding-left:4px}
+.scl-desk .scl-bulletbox ol li::before{content:none}
+/* Four cards sit two by two instead of three and one. */
+@media (min-width:768px){.scl-desk .scl-cards:has(> :nth-child(4):last-child){grid-template-columns:repeat(2,1fr)}}
+.scl-desk .scl-post-body .scl-table td:first-child{white-space:normal}
+.scl-desk .scl-tablewrap{margin:26px 0}
+.scl-desk .prose .scl-post-body,.prose.scl-desk .scl-post-body{padding:0;max-width:none}
+.scl-desk .scl-table{display:table;margin:0}
+.scl-desk .scl-footnotes{list-style:decimal}
+.scl-desk .scl-money + p,.scl-desk .scl-voices + p{margin-top:22px}
+.scl-desk .scl-q3 > *,.scl-desk .scl-grid2 > *,.scl-desk .scl-pc > *{min-width:0}
+.scl-desk li,.scl-desk .row,.scl-desk td{overflow-wrap:anywhere}
+.scl-desk .scl-table td,.scl-desk .scl-table th{overflow-wrap:normal;white-space:normal}
+@media (min-width:768px){.scl-project .scl-table td:first-child{white-space:nowrap}}
+.scl-desk .scl-track li,.scl-desk .scl-bulletbox li,.scl-desk .scl-pc li,.scl-desk .scl-timeline li,.scl-desk .scl-footnotes li{margin-top:0;margin-bottom:0}

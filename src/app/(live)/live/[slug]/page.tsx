@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import { notFound } from "next/navigation";
 
 import { LiveForms } from "@/components/live/LiveForms";
+import { LiveMaps } from "@/components/live/LiveMaps";
 import { LiveSlots, type LiveSlotData } from "@/components/live/LiveSlots";
 import { JsonLd } from "@/components/seo/JsonLd";
 import { idxKey } from "@/content/idx";
@@ -64,6 +65,7 @@ export default async function LivePage({ params }: PageProps<"/live/[slug]">) {
       <JsonLd data={buildLiveJsonLd(page, { parents, extra: seo?.jsonLd })} />
       <div className="scl-live" style={{ display: "contents" }} dangerouslySetInnerHTML={{ __html: page.html }} />
       {slots ? <LiveSlots data={slots} /> : null}
+      {page.html.includes("wpgmza_map") ? <LiveMaps title={page.meta?.name || page.title} /> : null}
       {page.html.includes("data-scl-form") ? <LiveForms /> : null}
     </>
   );

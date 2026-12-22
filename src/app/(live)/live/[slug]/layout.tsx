@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import { notFound } from "next/navigation";
 
 import { LiveRuntime } from "@/components/live/LiveRuntime";
+import { Lightbox } from "@/components/media/Lightbox";
 import { indexingAllowed } from "@/lib/indexing";
 import { getLiveSnapshot } from "@/lib/live/snapshot";
 
@@ -38,6 +39,7 @@ export default async function LiveLayout({ children, params }: LayoutProps<"/liv
       <body className={page.bodyClass}>
         {children}
         <LiveRuntime />
+        <Lightbox />
       </body>
     </html>
   );

@@ -6,6 +6,7 @@ import { PageEditor } from "@/components/editor/PageEditor";
 import { CookieConsent } from "@/components/layout/CookieConsent";
 import { Footer } from "@/components/layout/Footer";
 import { SiteHeader } from "@/components/layout/SiteHeader";
+import { Lightbox } from "@/components/media/Lightbox";
 import { fontVariables } from "@/lib/fonts";
 import { indexingAllowed } from "@/lib/indexing";
 import { getSettings } from "@/lib/queries/settings";
@@ -37,6 +38,7 @@ export default async function SiteLayout({ children }: LayoutProps<"/">) {
         </main>
         <Footer settings={settings} />
         <CookieConsent gaId={process.env.NEXT_PUBLIC_GA_ID || undefined} />
+        <Lightbox />
         {editMode ? <PageEditor /> : <EditLauncher />}
       </body>
     </html>

@@ -3,8 +3,10 @@ import Link from "next/link";
 import { notFound } from "next/navigation";
 
 import { Breadcrumbs } from "@/components/content/Breadcrumbs";
-import { RichText } from "@/components/content/RichText";
+import { DeskPublisher } from "@/components/content/DeskPublisher";
+import { isDeskMade, RichText } from "@/components/content/RichText";
 import { JsonLd } from "@/components/seo/JsonLd";
+import { deskLabel } from "@/lib/desk/restore";
 import { DocMarker, editableDoc, F, getDraftBySlug } from "@/lib/docEdits/render";
 import { formatDate } from "@/lib/format";
 import { getCityProject } from "@/lib/queries/community";
@@ -13,8 +15,9 @@ import type { CityProject } from "@/payload-types";
 
 type Props = { params: Promise<{ slug: string }> };
 
-/** True when the project page was made in the Operations Desk (its body uses the desk's classes). */
-const isDeskBody = (body: unknown) => JSON.stringify(body ?? "").includes("scl-");
+/** The HTML of a body kept as sanitized HTML blocks. */
+const rawHtmlOf = (body: CityProject["body"]) =>
+  ((body as { root?: { children?: { fields?: { html?: string } }[] } } | null)?.root?.children ?? []).map((c) => c.fields?.html ?? "").join("");
 
 const STATUS: Record<string, string> = {
   proposed: "Proposed",
@@ -48,7 +51,11 @@ export default async function CityProjectPage({ params }: Props) {
   };
   // Project pages made in the Operations Desk keep the desk's layout: a navy band with the
   // title, then the desk's own sections (desk-content.css).
-  if (isDeskBody(p.body)) {
+  if (isDeskMade(p.body)) {
+    const html = rawHtmlOf(p.body);
+    const kicker = deskLabel(html);
+    // The desk's own quick answer (with its evidence labels) is in the body; the plain summary is for listings.
+    const bodyHasAnswer = html.includes("scl-answer");
     const label = [p.area || "San Carlos", p.status ? (STATUS[p.status] ?? p.status) : ""].filter(Boolean).join(" · ");
     return (
       <div className="scl-desk scl-project">
@@ -58,16 +65,16 @@ export default async function CityProjectPage({ params }: Props) {
             <nav className="scl-crumbs" aria-label="Breadcrumb">
               <Link href="/">Home</Link> › <Link href="/city-projects/">City Projects</Link> › <span aria-current="page">{p.title}</span>
             </nav>
-            <p className="scl-label">{label}</p>
+            <p className="scl-label">{kicker ? <>{kicker[0]} <span className="navy">{kicker[1]}</span></> : label}</p>
             <h1 id="project-title">
               <F k="title">{p.title}</F>
             </h1>
-            {p.summary ? (
+            {p.latestUpdateAt ? <p className="scl-updated">Last updated {formatDate(p.latestUpdateAt)}</p> : null}
+            {p.summary && !bodyHasAnswer ? (
               <p className="scl-answer">
                 <F k="summary">{p.summary}</F>
               </p>
             ) : null}
-            {p.latestUpdateAt ? <p className="scl-updated">Updated {formatDate(p.latestUpdateAt)}</p> : null}
           </div>
         </section>
         <RichText data={p.body} className="scl-project-body" editPath="body" />
@@ -91,6 +98,7 @@ export default async function CityProjectPage({ params }: Props) {
             </div>
           </section>
         )}
+        <DeskPublisher />
         <JsonLd data={jsonLd} />
       </div>
     );

@@ -196,13 +196,17 @@ function outer(el: HTMLElement) {
  * columns are as wide as the first item, and each item drops into the shortest column.
  */
 function placeMasonry(grid: HTMLElement, items: HTMLElement[], gutter: number) {
+  // The old height stays while items are measured, and overrides.css keeps these grids out of the browser's
+  // scroll anchoring: otherwise each photo that loads throws the reader somewhere else on the page.
   items.forEach((it) => Object.assign(it.style, { position: "", left: "", top: "", marginLeft: "", marginRight: "" }));
-  grid.style.height = "";
   if (!items.length) return;
   // Horizontal margins are left out: a centred item's "auto" margins would read as the whole row.
   const colW = items[0].offsetWidth;
   const cols = Math.max(1, Math.floor((grid.clientWidth + gutter + 1) / (colW + gutter)));
-  if (cols === 1) return;
+  if (cols === 1) {
+    grid.style.height = "";
+    return;
+  }
   const gs = getComputedStyle(grid);
   const padTop = parseFloat(gs.paddingTop);
   const padLeft = parseFloat(gs.paddingLeft);
@@ -560,12 +564,31 @@ function horizontalTimelines(off: (() => void)[]) {
   });
 }
 
+/**
+ * Runs a layout without losing the reader's place: the timeline story at the top of the screen is still
+ * there afterwards. (It matters when the script starts late, or photos arrive, while someone is reading.)
+ */
+function keepPlace(layout: () => void) {
+  const story =
+    window.scrollY > 0
+      ? [...document.querySelectorAll<HTMLElement>(".ctl-compact-wrapper .ctl-story")].find((el) => {
+          const r = el.getBoundingClientRect();
+          return r.bottom > 120 && r.top < window.innerHeight;
+        })
+      : undefined;
+  const before = story?.getBoundingClientRect().top ?? 0;
+  layout();
+  const moved = story ? story.getBoundingClientRect().top - before : 0;
+  if (Math.abs(moved) > 1) window.scrollBy({ top: moved, behavior: "instant" });
+}
+
 function masonry(off: (() => void)[]) {
-  const layout = () => {
-    document.querySelectorAll<HTMLElement>(".tg-grid-holder").forEach(theGrid);
-    document.querySelectorAll<HTMLElement>(".strong-masonry").forEach(testimonials);
-    document.querySelectorAll<HTMLElement>(".ctl-compact-wrapper .ctl-timeline-container").forEach(compactTimeline);
-  };
+  const layout = () =>
+    keepPlace(() => {
+      document.querySelectorAll<HTMLElement>(".tg-grid-holder").forEach(theGrid);
+      document.querySelectorAll<HTMLElement>(".strong-masonry").forEach(testimonials);
+      document.querySelectorAll<HTMLElement>(".ctl-compact-wrapper .ctl-timeline-container").forEach(compactTimeline);
+    });
   layout();
   // Stylesheets and photos can arrive after this runs: lay out again whenever a grid's width changes.
   let frame = 0;

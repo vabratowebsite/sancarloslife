@@ -342,7 +342,6 @@ export interface Media {
    * WordPress attachment id (migration).
    */
   wpAttachmentId?: number | null;
-  _objectKey?: string | null;
   updatedAt: string;
   createdAt: string;
   url?: string | null;
@@ -2713,7 +2712,6 @@ export interface MediaSelect<T extends boolean = true> {
   caption?: T;
   credit?: T;
   wpAttachmentId?: T;
-  _objectKey?: T;
   updatedAt?: T;
   createdAt?: T;
   url?: T;

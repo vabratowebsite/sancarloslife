@@ -82,26 +82,7 @@ function cleanDeskHtml(html: string, opts: { dropAnswer?: boolean } = {}) {
   const answer = text(answerEl?.textContent);
   if (opts.dropAnswer) root.querySelector(".scl-answer")?.remove();
 
-  // Decorative bits: kicker labels, "NEW" tags, the stage bar (the page shows the status itself).
-  root.querySelectorAll(".scl-label, .newtag, .scl-track").forEach((n) => n.remove());
-  // Update dates become bold labels.
-  root.querySelectorAll("li > time").forEach((t) => {
-    const b = doc.createElement("strong");
-    b.textContent = `${text(t.textContent)}: `;
-    t.replaceWith(b);
-  });
-  // Fact chips ("Finish: early 2027") become a list.
-  root.querySelectorAll(".scl-chips").forEach((chips) => {
-    const ul = doc.createElement("ul");
-    chips.querySelectorAll(".scl-chip").forEach((chip) => {
-      const li = doc.createElement("li");
-      li.append(...Array.from(chip.childNodes));
-      const b = li.querySelector("b, strong");
-      if (b && b.nextSibling?.nodeType === 3) b.after(doc.createTextNode(" "));
-      ul.append(li);
-    });
-    chips.replaceWith(ul);
-  });
+  // Kicker labels, the stage bar, "NEW" tags, dates and fact chips stay: restoreDesk (src/lib/desk/restore.ts) needs them.
 
   // FAQ: <details><summary>Q</summary>A</details> → <h3>Q</h3> A
   root.querySelectorAll("details").forEach((d) => {

@@ -15,6 +15,8 @@ export type StaticPage = {
   subheading?: string;
   /** Faint photo behind the heading band. */
   image?: { src: string; width: number; height: number };
+  /** Pages the Operations Desk designed: its navy hero (kicker label, date) and full-width sections. */
+  desk?: { kicker: [string, string]; updated?: string };
   /** false when the page has no body file (the template supplies the content). */
   body?: false;
 };
@@ -26,6 +28,10 @@ export const STATIC_PAGES: Record<string, StaticPage> = {
   },
   "city-projects": {
     title: "San Carlos City Projects",
+    heading: "San Carlos City Projects: What's Being Built, Planned and Decided",
+    subheading:
+      "San Carlos Life tracks major City of San Carlos projects in one place: what was decided, what it costs, who it affects, what residents told the City, and how you can take part. Each project page is updated as the City Council and Planning and Transportation Commission act, and every fact links to its source.",
+    desk: { kicker: ["City", "projects"], updated: "October 1, 2026" },
   },
   "cookie-policy": {
     title: "Cookie Policy",

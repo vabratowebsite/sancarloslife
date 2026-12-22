@@ -1,7 +1,10 @@
 import Image from "next/image";
+import Link from "next/link";
 
 import { Breadcrumbs } from "@/components/content/Breadcrumbs";
+import { DeskPublisher } from "@/components/content/DeskPublisher";
 import type { StaticPage } from "@/content/pages";
+import { restoreDesk } from "@/lib/desk/restore";
 import { editImgAttrs, ei, EditMarker, T } from "@/lib/pageEdits";
 
 /**
@@ -21,6 +24,34 @@ export function StaticPageView({
   children?: React.ReactNode;
 }) {
   const img = page.image && ei("hero.image", { ...page.image, alt: "" });
+  if (page.desk && html) {
+    return (
+      <div className="scl-desk scl-project">
+        <EditMarker />
+        <section className="scl-hero" aria-labelledby="page-title">
+          <div className="scl-wrap">
+            <nav className="scl-crumbs" aria-label="Breadcrumb">
+              <Link href="/">Home</Link> › <span aria-current="page">{page.title}</span>
+            </nav>
+            <p className="scl-label">
+              {page.desk.kicker[0]} <span className="navy">{page.desk.kicker[1]}</span>
+            </p>
+            <h1 id="page-title">
+              <T k="hero.title">{page.heading || page.title}</T>
+            </h1>
+            {page.subheading && (
+              <p className="scl-answer">
+                <T k="hero.subheading">{page.subheading}</T>
+              </p>
+            )}
+            {page.desk.updated && <p className="scl-updated">Last updated {page.desk.updated}</p>}
+          </div>
+        </section>
+        <div className="prose scl-project-body" dangerouslySetInnerHTML={{ __html: restoreDesk(html) }} />
+        <DeskPublisher />
+      </div>
+    );
+  }
   return (
     <>
       <EditMarker />
